@@ -1,0 +1,85 @@
+sources:
+- id: CRB
+  name: Core Rulebook Update 2022
+  abbreviation: CRB
+  filename: Core Rulebook Update 2022.pdf
+  publisher: Mongoose Publishing
+  year: 2021-10-22
+  status: Active
+- id: CSC
+  name: Central Supply Catalogue Update 2023
+  abbreviation: CSC
+  filename: Central Supply Catalogue Update 2023.pdf
+  publisher: Mongoose Publishing
+  year: 2022-12-22
+  status: Active
+- id: FC
+  name: Field Catalogue
+  abbreviation: FC
+  filename: Field Catalogue.pdf
+  publisher: Mongoose Publishing
+  year: 2022-04-22
+  status: Active
+- id: HG
+  name: High Guard Update 2022
+  abbreviation: HG
+  filename: High Guard.new
+  publisher: Mongoose Publishing
+  year: 2022-07-29
+  status: Active
+- id: VH
+  name: Vehicle Handbook Update 2026
+  abbreviation: VH
+  filename: Vehicle Handbook Update 2026.pdf
+  publisher: Mongoose Publishing
+  year: 2026-02-25
+  status: Active
+- id: BH
+  name: Bounty Hunter
+  abbreviation: BH
+  filename: Bounty Hunter.pdf
+  publisher: Mongoose Publishing
+  year: 2024-06-28
+  status: Active
+- id: RH
+  name: Robot Handbook
+  abbreviation: RH
+  filename: Robot Handbook.pdf
+  publisher: Mongoose Publishing
+  year: 2022-06-24
+  status: Active
+- id: ACS1
+  name: Aliens of Charted Space, Volume 1
+  abbreviation: ACS1
+  filename: Aliens of Charted Space, Volume 1.pdf
+  publisher: Mongoose Publishing
+  year: 2026-10-28
+  status: Active
+- id: ACS2
+  name: Aliens of Charted Space, Volume 2
+  abbreviation: ACS2
+  filename: Aliens of Charted Space, Volume 2.pdf
+  publisher: Mongoose Publishing
+  year: 2020-12-18
+  status: Active
+- id: ACS3
+  name: Aliens of Charted Space, Volume 3
+  abbreviation: ACS3
+  filename: Aliens of Charted Space, Volume 3.pdf
+  publisher: Mongoose Publishing
+  year: 2022-09-30
+  status: Active
+- id: ACS4
+  name: Aliens of Charted Space, Volume 4
+  abbreviation: ACS4
+  filename: Aliens of Charted Space, Volume 4.pdf
+  publisher: Mongoose Publishing
+  year: 2023-09-01
+  status: Active
+- id: C
+  name: Traveller Companion Update 2024
+  abbreviation: C
+  filename: Companion Update 2024.pdf
+  publisher: Mongoose Publishing
+  year: 2024-02-09
+  status: Active

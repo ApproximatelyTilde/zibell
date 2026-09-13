@@ -1,0 +1,59 @@
+.MGT2EListSourceBadge[data-source="ACS1" i] {
+    background-color: var(--Color1);
+    color: var(--Color15);
+}
+
+.MGT2EListSourceBadge[data-source="ACS2" i] {
+    background-color: var(--Color2);
+    color: var(--Color15);
+}
+
+.MGT2EListSourceBadge[data-source="ACS3" i] {
+    background-color: var(--Color3);
+    color: var(--Color15);
+}
+
+.MGT2EListSourceBadge[data-source="ACS4" i] {
+    background-color: var(--Color4);
+    color: var(--Color15);
+}
+
+.MGT2EListSourceBadge[data-source="BH" i] {
+    background-color: var(--Color5);
+    color: var(--Color15);
+}
+
+.MGT2EListSourceBadge[data-source="C" i] {
+    background-color: var(--Color6);
+    color: var(--Color15);
+}
+
+.MGT2EListSourceBadge[data-source="CRB" i] {
+    background-color: var(--Color9);
+    color: var(--Color15);
+}
+
+.MGT2EListSourceBadge[data-source="CSC" i] {
+    background-color: var(--Color10);
+    color: var(--Color15);
+}
+
+.MGT2EListSourceBadge[data-source="FC" i] {
+    background-color: var(--Color11);
+    color: var(--Color15);
+}
+
+.MGT2EListSourceBadge[data-source="HG" i] {
+    background-color: var(--Color12);
+    color: var(--Color15);
+}
+
+.MGT2EListSourceBadge[data-source="RHB" i] {
+    background-color: var(--Color13);
+    color: var(--Color15);
+}
+
+.MGT2EListSourceBadge[data-source="VHB" i] {
+    background-color: var(--Color14);
+    color: var(--Color15);
+}

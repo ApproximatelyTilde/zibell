@@ -1,0 +1,3331 @@
+{
+  "book": [
+    {
+      "id": "CRB",
+      "source": "CRB",
+      "name": "Core Rulebook Update 2022",
+      "abbreviation": "CRB",
+      "published": "2021-10-22",
+      "author": "Mongoose Publishing Ltd.",
+      "group": "Core",
+      "contents": [
+        {
+          "name": "Introduction",
+          "id": "ch-01",
+          "page": 3,
+          "headers": [
+            "Charted Space",
+            "Players and Travellers",
+            "The Referee",
+            "Traveller Rule Zero",
+            "Adventures and Campaigns",
+            "Campaign Ideas",
+            "Further Reading",
+            "Game Conventions",
+            "Tech Levels"
+          ]
+        },
+        {
+          "name": "Traveller Creation",
+          "id": "ch-02",
+          "page": 8,
+          "headers": [
+            "Creation Summary",
+            "Characteristics",
+            "Skills & Background Skills",
+            "Careers",
+            "Life Events, Benefits, Ageing & Injuries",
+            "Skills Packages",
+            "Aliens & Post-Career Education"
+          ]
+        },
+        {
+          "name": "Skills and Tasks",
+          "id": "ch-03",
+          "page": 58,
+          "headers": [
+            "Specialties & Task Checks",
+            "Task Difficulties, Boon/Bane, Effect, Opposed Checks, Timeframes & Task Chains",
+            "Skill Descriptions"
+          ]
+        },
+        {
+          "name": "Combat",
+          "id": "ch-04",
+          "page": 73,
+          "headers": [
+            "Initiative & The Combat Round",
+            "Significant, Minor, Free & Extended Actions",
+            "Reactions, Melee Attacks, Weapons & Damage",
+            "Weapon Traits"
+          ]
+        },
+        {
+          "name": "Encounters and Dangers",
+          "id": "ch-05",
+          "page": 80,
+          "headers": [
+            "Environmental Dangers & Hazards",
+            "Healing",
+            "Encounters, Animals & Other Characters"
+          ]
+        },
+        {
+          "name": "Equipment",
+          "id": "ch-06",
+          "page": 97,
+          "headers": [
+            "Credits, Selling Equipment, Standards of Living & Encumbrance",
+            "Armour",
+            "Augments, Communications, Computers & Software",
+            "Medical, Sensors, Survival Gear, Toolkits & Weapons"
+          ]
+        },
+        {
+          "name": "Vehicles",
+          "id": "ch-07",
+          "page": 136,
+          "headers": [
+            "Movement, Terrain, Airborne & Grav Vehicles",
+            "Vehicle Combat, Critical Hits, Collisions & Repairs"
+          ]
+        },
+        {
+          "name": "Spacecraft Operations",
+          "id": "ch-08",
+          "page": 149,
+          "headers": [
+            "Spacecraft Classification & Buying a Ship",
+            "Airlocks, Atmospheres, Docking, Landing & Power",
+            "Running Costs, Encounters, Fuel, Jump Travel, Passengers, Repairs, Sensors, Security & Travel Times"
+          ]
+        },
+        {
+          "name": "Space Combat",
+          "id": "ch-09",
+          "page": 164,
+          "headers": [
+            "Combat Rounds, Crew Duties & Initiative",
+            "Manoeuvre, Attack, Damage Scale, Critical Hits, Missiles, Dogfighting & Boarding"
+          ]
+        },
+        {
+          "name": "Spacecraft Construction",
+          "id": "ch-10",
+          "page": 176,
+          "headers": [
+            "Spacecraft Design Sequence"
+          ]
+        },
+        {
+          "name": "Common Spacecraft",
+          "id": "ch-11",
+          "page": 188,
+          "headers": [
+            "Older Ships & Outdated Spacecraft",
+            "Ships & Small Craft Directory"
+          ]
+        },
+        {
+          "name": "Psionics",
+          "id": "ch-12",
+          "page": 228,
+          "headers": [
+            "Psionic Strength, Testing & Training",
+            "Psionic Powers, Technology & Career"
+          ]
+        },
+        {
+          "name": "Trade",
+          "id": "ch-13",
+          "page": 238,
+          "headers": [
+            "Passengers, Freight & Mail",
+            "Speculative Trade & Smuggling"
+          ]
+        },
+        {
+          "name": "World and Universe Creation",
+          "id": "ch-14",
+          "page": 246,
+          "headers": [
+            "Sectors, Subsectors & Star Mapping",
+            "World Creation Codes & Trade Codes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CSC",
+      "source": "CSC",
+      "name": "Central Supply Catalogue Update 2023",
+      "abbreviation": "CSC",
+      "published": "2022-12-22",
+      "author": "Geir Lanesskog (Mongoose Publishing Ltd.)",
+      "group": "Supplement",
+      "contents": [
+        {
+          "name": "Introduction",
+          "id": "ch-01",
+          "page": 3,
+          "headers": [
+            "Overview"
+          ]
+        },
+        {
+          "name": "Equipment Availability",
+          "id": "ch-02",
+          "page": 4,
+          "headers": [
+            "Availability",
+            "The Black Market",
+            "Law Enforcement",
+            "Fabrication Chambers",
+            "Ship's Locker",
+            "Proto- and Retrotech"
+          ]
+        },
+        {
+          "name": "Armour",
+          "id": "ch-03",
+          "page": 12,
+          "headers": [
+            "Standard Armour",
+            "Archaic Armour",
+            "Anti-Energy Armour",
+            "General Modifications",
+            "Protective Suits",
+            "Civilian Suits",
+            "Military Suits",
+            "Powered Suits",
+            "Battle Dress",
+            "Battle Dress Modifications"
+          ]
+        },
+        {
+          "name": "Augments",
+          "id": "ch-04",
+          "page": 48,
+          "headers": [
+            "Options",
+            "Torso",
+            "Limbs",
+            "Head"
+          ]
+        },
+        {
+          "name": "Communications",
+          "id": "ch-05",
+          "page": 62,
+          "headers": [
+            "Retrotech Variants",
+            "Transceiver",
+            "Transceiver Options"
+          ]
+        },
+        {
+          "name": "Computers and Software",
+          "id": "ch-06",
+          "page": 66,
+          "headers": [
+            "Using Computers",
+            "Computers",
+            "Portable Computer Options",
+            "Software Packages",
+            "Expert Skill Packages"
+          ]
+        },
+        {
+          "name": "Electronics",
+          "id": "ch-07",
+          "page": 73,
+          "headers": [
+            "Vision",
+            "Gadgets and Essentials",
+            "Sensors"
+          ]
+        },
+        {
+          "name": "Home Comforts",
+          "id": "ch-08",
+          "page": 80,
+          "headers": [
+            "Home Comforts"
+          ]
+        },
+        {
+          "name": "Medical and Care Supplies",
+          "id": "ch-09",
+          "page": 88,
+          "headers": [
+            "Medical Equipment",
+            "Drugs and Pharmaceuticals",
+            "Anagathics Withdrawal",
+            "Addiction and Withdrawal"
+          ]
+        },
+        {
+          "name": "Survival Gear",
+          "id": "ch-10",
+          "page": 97,
+          "headers": [
+            "Aerial Environments",
+            "Atmospheric Protection",
+            "Arctic and Cold Environments",
+            "Desert and Arid Environments",
+            "General Survival Gear",
+            "Housing Options",
+            "Marine Environments",
+            "Mountains and Cliffs",
+            "Portable Power Systems",
+            "Vacuum Environments",
+            "Wilderness Housing"
+          ]
+        },
+        {
+          "name": "Tools",
+          "id": "ch-11",
+          "page": 125,
+          "headers": [
+            "Toolkits and Equipment"
+          ]
+        },
+        {
+          "name": "Weaponry",
+          "id": "ch-12",
+          "page": 131,
+          "headers": [
+            "New Weapon Traits",
+            "Bludgeoning Weapons",
+            "Blade Weapons",
+            "Up Close and Personal Weapons",
+            "Shields",
+            "Specialised Melee Weapons",
+            "Slug Pistols",
+            "Slug Rifles",
+            "Energy Weapons & Pistols",
+            "Energy Rifles",
+            "Archaic Weapons",
+            "Specialised Ranged Weapons",
+            "Grenade Weapons",
+            "Explosives",
+            "Portable Heavy Weapons",
+            "Artillery Weapons",
+            "Vehicle Heavy Weapons",
+            "Rockets, Missiles and Bombs"
+          ]
+        },
+        {
+          "name": "Weapon Accessories",
+          "id": "ch-13",
+          "page": 174,
+          "headers": [
+            "Weapon Accessories"
+          ]
+        },
+        {
+          "name": "Specialised Ammunition",
+          "id": "ch-14",
+          "page": 178,
+          "headers": [
+            "Ammunition-Specific Weapons",
+            "Modifications"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FC",
+      "source": "FC",
+      "name": "Field Catalogue",
+      "abbreviation": "FC",
+      "published": "2022-04-22",
+      "author": "M J Dougherty (Mongoose Publishing Ltd.)",
+      "group": "Supplement",
+      "contents": [
+        {
+          "name": "Introduction",
+          "id": "ch-01",
+          "page": 2,
+          "headers": [
+            "Introduction"
+          ]
+        },
+        {
+          "name": "Soldier Loadouts",
+          "id": "ch-02",
+          "page": 4,
+          "headers": [
+            "Revised Encumbrance"
+          ]
+        },
+        {
+          "name": "Weapon Traits",
+          "id": "ch-03",
+          "page": 6,
+          "headers": [
+            "Weapon Hazard Levels",
+            "Malfunction"
+          ]
+        },
+        {
+          "name": "Concepts and Special Circumstances",
+          "id": "ch-04",
+          "page": 9,
+          "headers": [
+            "Range Conditions",
+            "Quickdraw",
+            "Penetration",
+            "Recoil"
+          ]
+        },
+        {
+          "name": "Personal Weapon Design",
+          "id": "ch-05",
+          "page": 27,
+          "headers": [
+            "Weapon Design Process",
+            "The Advanced Weapon Design Worksheet"
+          ]
+        },
+        {
+          "name": "Personal and Light Support Weaponry",
+          "id": "ch-06",
+          "page": 65,
+          "headers": [
+            "Hand Weapons",
+            "Pistols",
+            "Rifles",
+            "Submachineguns",
+            "Shotguns",
+            "Energy Weapons"
+          ]
+        },
+        {
+          "name": "Personal Equipment",
+          "id": "ch-07",
+          "page": 127,
+          "headers": [
+            "Personal Equipment"
+          ]
+        },
+        {
+          "name": "Support Weaponry",
+          "id": "ch-08",
+          "page": 141,
+          "headers": [
+            "Support Weaponry"
+          ]
+        },
+        {
+          "name": "Support Equipment",
+          "id": "ch-09",
+          "page": 147,
+          "headers": [
+            "Personal and General Equipment"
+          ]
+        },
+        {
+          "name": "Heavy Weaponry",
+          "id": "ch-10",
+          "page": 157,
+          "headers": [
+            "Direct-Fire Weapons"
+          ]
+        },
+        {
+          "name": "Heavy Equipment",
+          "id": "ch-11",
+          "page": 168,
+          "headers": [
+            "Heavy Equipment"
+          ]
+        },
+        {
+          "name": "Vehicles",
+          "id": "ch-12",
+          "page": 175,
+          "headers": [
+            "Vehicles"
+          ]
+        },
+        {
+          "name": "Starships",
+          "id": "ch-13",
+          "page": 194,
+          "headers": [
+            "Starships"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HG",
+      "source": "HG",
+      "name": "High Guard Update 2022",
+      "abbreviation": "HG",
+      "published": "2022-07-29",
+      "author": "Christopher Griffen (Mongoose Publishing Ltd.)",
+      "group": "Supplement",
+      "contents": [
+        {
+          "name": "Introduction",
+          "id": "ch-01",
+          "page": 3,
+          "headers": [
+            "The Imperial Navy",
+            "Subsector Navies",
+            "Planetary Navies",
+            "Imperial Naval Operations"
+          ]
+        },
+        {
+          "name": "Ship Design",
+          "id": "ch-02",
+          "page": 8,
+          "headers": [
+            "Standard Designs vs. New Designs",
+            "Spacecraft Design Sequence"
+          ]
+        },
+        {
+          "name": "Weapons and Screens",
+          "id": "ch-03",
+          "page": 26,
+          "headers": [
+            "Number of Weapons",
+            "Turrets and Fixed Mounts",
+            "Barbettes",
+            "Bays",
+            "Spinal Weapons",
+            "Missiles",
+            "Torpedoes",
+            "Screens"
+          ]
+        },
+        {
+          "name": "Spacecraft Options",
+          "id": "ch-04",
+          "page": 43,
+          "headers": [
+            "Structure",
+            "Drives",
+            "Power",
+            "Fuel",
+            "Accommodations",
+            "Cargo",
+            "External Systems",
+            "Internal Systems"
+          ]
+        },
+        {
+          "name": "Space Stations",
+          "id": "ch-05",
+          "page": 64,
+          "headers": [
+            "Construction",
+            "Space Stations in Battle",
+            "Starports"
+          ]
+        },
+        {
+          "name": "Customising Ships",
+          "id": "ch-06",
+          "page": 70,
+          "headers": [
+            "Altering Tech Levels",
+            "Refitting Ships"
+          ]
+        },
+        {
+          "name": "The Ship's Computer",
+          "id": "ch-07",
+          "page": 73,
+          "headers": [
+            "Software Packages"
+          ]
+        },
+        {
+          "name": "Sensors",
+          "id": "ch-08",
+          "page": 76,
+          "headers": [
+            "Initial Detection",
+            "Stealth",
+            "Electronic Warfare"
+          ]
+        },
+        {
+          "name": "Exotic Technology",
+          "id": "ch-09",
+          "page": 79,
+          "headers": [
+            "New Drives",
+            "New Weapons",
+            "New Screens",
+            "New Options",
+            "Psionic Technology"
+          ]
+        },
+        {
+          "name": "Crew Roles",
+          "id": "ch-10",
+          "page": 85,
+          "headers": [
+            "Administrator",
+            "Astrogator",
+            "Captain",
+            "Engineer",
+            "Gunner",
+            "Maintenance",
+            "Marines and Ship's Troops",
+            "Medic",
+            "Officer",
+            "Pilot",
+            "Steward",
+            "Sensor Operator"
+          ]
+        },
+        {
+          "name": "Creating Deck Plans",
+          "id": "ch-11",
+          "page": 100,
+          "headers": [
+            "Vital Points to Remember"
+          ]
+        },
+        {
+          "name": "Fighters",
+          "id": "ch-12",
+          "page": 102,
+          "headers": [
+            "Squadrons"
+          ]
+        },
+        {
+          "name": "Fleet Battles",
+          "id": "ch-13",
+          "page": 105,
+          "headers": [
+            "Fleet Crews",
+            "Fleet Evaluation",
+            "Fleet Combat Steps",
+            "Celestial Terrain"
+          ]
+        },
+        {
+          "name": "Boarding Actions",
+          "id": "ch-14",
+          "page": 125,
+          "headers": [
+            "Conducting a Boarding Action"
+          ]
+        },
+        {
+          "name": "Spacecraft of the Third Imperium",
+          "id": "ch-15",
+          "page": 135,
+          "headers": [
+            "Deckplan Legend",
+            "Small Craft & Ships"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "VHB",
+      "source": "VHB",
+      "name": "Vehicle Handbook Update 2026",
+      "abbreviation": "VHB",
+      "published": "2026-02-25",
+      "author": "Geir Lanesskog (Mongoose Publishing Ltd.)",
+      "group": "Supplement",
+      "contents": [
+        {
+          "name": "Introduction",
+          "id": "ch-01",
+          "page": 3,
+          "headers": [
+            "Introduction"
+          ]
+        },
+        {
+          "name": "New Rules",
+          "id": "ch-02",
+          "page": 5,
+          "headers": [
+            "Rental Vehicles",
+            "Maintenance",
+            "Vehicle Combat",
+            "Vehicle Critical Hits",
+            "Called Shots",
+            "Damage and Repairs",
+            "Collisions",
+            "Sensors and Detection",
+            "Vehicle Traits",
+            "Weapon Traits",
+            "Speed Bands",
+            "Agility",
+            "Terrain",
+            "Airborne Movement",
+            "Grav Vehicles",
+            "Cruising Speed",
+            "Towing",
+            "Crew and Passenger Comfort"
+          ]
+        },
+        {
+          "name": "Vehicle Design",
+          "id": "ch-03",
+          "page": 25,
+          "headers": [
+            "Sizes and Spaces",
+            "Design Limits",
+            "Design Overview",
+            "Vehicle Types",
+            "Features",
+            "Customisation",
+            "Power Plants",
+            "Fission and Fusion Fuel",
+            "Speed Modifications",
+            "Range Modifications",
+            "Auxiliary Drives",
+            "Specialised Drives",
+            "Armour"
+          ]
+        },
+        {
+          "name": "Options",
+          "id": "ch-04",
+          "page": 57,
+          "headers": [
+            "Core Options",
+            "External Options",
+            "Active Defence",
+            "Internal Options",
+            "Other Options"
+          ]
+        },
+        {
+          "name": "Automation",
+          "id": "ch-05",
+          "page": 92,
+          "headers": [
+            "Computers",
+            "Software",
+            "Drones",
+            "Robots"
+          ]
+        },
+        {
+          "name": "Weapons",
+          "id": "ch-06",
+          "page": 101,
+          "headers": [
+            "Mounts",
+            "Fire Control",
+            "Linked Weapons",
+            "Weapon Listings",
+            "Spacecraft-Scale Weapons",
+            "Central Supply Catalogue"
+          ]
+        },
+        {
+          "name": "Modifications",
+          "id": "ch-07",
+          "page": 127,
+          "headers": [
+            "Labour",
+            "Compatibility",
+            "Changing Features",
+            "Changing Customisations",
+            "Adapting to a New World",
+            "Armour",
+            "Options",
+            "Automation",
+            "Weapons",
+            "Stripped for Parts",
+            "Fine-Tuning",
+            "Breaking the Sound Barrier"
+          ]
+        },
+        {
+          "name": "Biotech",
+          "id": "ch-08",
+          "page": 131,
+          "headers": [
+            "Using Biotech",
+            "Factors to Consider",
+            "Mechanic vs Medics",
+            "Repairs vs Healing",
+            "Designing Biotech Vehicles",
+            "Biotech Weapon Systems",
+            "Other Factors",
+            "Final Thoughts"
+          ]
+        },
+        {
+          "name": "Vehicle Catalogue",
+          "id": "ch-09",
+          "page": 139,
+          "headers": [
+            "Vehicle Catalogue"
+          ]
+        },
+        {
+          "name": "Appendices",
+          "id": "ch-10",
+          "page": 176,
+          "headers": [
+            "Appendix I: Vehicle Design Example",
+            "Appendix II: Trains & Rail Networks",
+            "Appendix III: Worksheets & Templates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BH",
+      "source": "BH",
+      "name": "Bounty Hunter",
+      "abbreviation": "BH",
+      "published": "2024-01-01",
+      "author": "Darrin Drader, David Guymer & Matthew Sprange (Mongoose Publishing Ltd.)",
+      "group": "Supplement",
+      "contents": [
+        {
+          "name": "Introduction",
+          "id": "ch-01",
+          "page": 3,
+          "headers": [
+            "The Science Fiction Bounty Hunter",
+            "Bounty Hunter Travellers",
+            "Definitions",
+            "Refereeing Bounty Hunters"
+          ]
+        },
+        {
+          "name": "Becoming a Bounty Hunter",
+          "id": "ch-02",
+          "page": 5,
+          "headers": [
+            "Bounty Hunter Benefits",
+            "Career: Bounty Hunter"
+          ]
+        },
+        {
+          "name": "Reputation",
+          "id": "ch-03",
+          "page": 8,
+          "headers": [
+            "Using Reputation",
+            "Roleplaying Reputation",
+            "Reputation and Negotiation"
+          ]
+        },
+        {
+          "name": "Being a Bounty Hunter",
+          "id": "ch-04",
+          "page": 11,
+          "headers": [
+            "The Independent",
+            "Guilds",
+            "Corporations",
+            "Patrons",
+            "Timeline Incentives",
+            "Tracking",
+            "Dead or Alive"
+          ]
+        },
+        {
+          "name": "Contract Work",
+          "id": "ch-05",
+          "page": 18,
+          "headers": [
+            "The Contract",
+            "Negotiating the Contract",
+            "Contract Generator"
+          ]
+        },
+        {
+          "name": "Contracts",
+          "id": "ch-06",
+          "page": 28,
+          "headers": [
+            "Low Priority Contracts",
+            "Mid Priority Contracts",
+            "High Priority Contracts",
+            "Critical Priority Contracts"
+          ]
+        },
+        {
+          "name": "Refereeing Bounty Hunting Campaigns",
+          "id": "ch-07",
+          "page": 78,
+          "headers": [
+            "The Moral Quandary",
+            "Truly a Villain",
+            "Space Western",
+            "The Seedy Underworld",
+            "Recurring Characters"
+          ]
+        },
+        {
+          "name": "Interactions Between Bounty Hunters",
+          "id": "ch-08",
+          "page": 83,
+          "headers": [
+            "Interactions Between Bounty Hunters"
+          ]
+        },
+        {
+          "name": "Equipment",
+          "id": "ch-09",
+          "page": 84,
+          "headers": [
+            "Equipment",
+            "Bounty Hunter Identification"
+          ]
+        },
+        {
+          "name": "Vehicles",
+          "id": "ch-10",
+          "page": 90,
+          "headers": [
+            "Cryo-Truck",
+            "Exfil Ornithopter",
+            "Stealth G/Bike",
+            "Submersible Command Hub",
+            "Transport Bus"
+          ]
+        },
+        {
+          "name": "High Guard: Bounty Hunter",
+          "id": "ch-11",
+          "page": 95,
+          "headers": [
+            "Coyote",
+            "Montreal",
+            "Poignard",
+            "Budget Bounty",
+            "Retrofit Launch",
+            "Retrofit Pinnace"
+          ]
+        },
+        {
+          "name": "Agencies",
+          "id": "ch-12",
+          "page": 109,
+          "headers": [
+            "Horizon Bounties",
+            "Shadowsun",
+            "Outward March",
+            "Quorum",
+            "Standard Galactic Bank",
+            "Vigil",
+            "Order of the Dove and Thorn"
+          ]
+        },
+        {
+          "name": "Safe Houses, Hideouts and Bases of Operation",
+          "id": "ch-13",
+          "page": 120,
+          "headers": [
+            "C0N-TAL",
+            "SMH-LZY-55N",
+            "Rakkar the Sly’s Corsair Base",
+            "Oblang and Blint’s",
+            "Idill Downport"
+          ]
+        },
+        {
+          "name": "Scoundrels Gallery",
+          "id": "ch-14",
+          "page": 140,
+          "headers": [
+            "Renowned Bounty Hunters",
+            "Contacts and Adversaries"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RHB",
+      "source": "RHB",
+      "name": "Robot Handbook",
+      "abbreviation": "RHB",
+      "published": "2022-06-24",
+      "author": "Geir Lanesskog (Mongoose Publishing Ltd.)",
+      "group": "Supplement",
+      "contents": [
+        {
+          "id": "ch-01",
+          "name": "Introduction",
+          "page": 2,
+          "headers": [
+            "History of Robots",
+            "Robots Across Charted Space",
+            "Robot Brains"
+          ]
+        },
+        {
+          "id": "ch-02",
+          "name": "Robot Design",
+          "page": 6,
+          "headers": [
+            "Design Overview",
+            "Robot Traits",
+            "Design Worksheets",
+            "Example Robot Designs"
+          ]
+        },
+        {
+          "id": "ch-03",
+          "name": "Chassis",
+          "page": 13,
+          "headers": [
+            "Size",
+            "Size, Slots, Spaces and Tons"
+          ]
+        },
+        {
+          "id": "ch-04",
+          "name": "Locomotion",
+          "page": 16,
+          "headers": [
+            "Robot Locomotion",
+            "Locomotion Special Characteristics",
+            "Locomotion Traits"
+          ]
+        },
+        {
+          "id": "ch-05",
+          "name": "Chassis Options",
+          "page": 19,
+          "headers": [
+            "Armour",
+            "Endurance",
+            "Resiliency"
+          ]
+        },
+        {
+          "id": "ch-06",
+          "name": "Locomotion Modifications",
+          "page": 22,
+          "headers": [
+            "Agility",
+            "Vehicle Speed Movement",
+            "Secondary Locomotion",
+            "Final Endurance"
+          ]
+        },
+        {
+          "id": "ch-07",
+          "name": "Manipulators",
+          "page": 25,
+          "headers": [
+            "Additional Manipulators",
+            "Altered Base Manipulators",
+            "Altered Characteristics",
+            "Walker Legs as Manipulators",
+            "Vehicle Robot Manipulators"
+          ]
+        },
+        {
+          "id": "ch-08",
+          "name": "Default Suite",
+          "page": 29,
+          "headers": [
+            "Default Suite"
+          ]
+        },
+        {
+          "id": "ch-09",
+          "name": "Zero-Slot Options",
+          "page": 31,
+          "headers": [
+            "Chassis Surface",
+            "Communications",
+            "Miscellaneous",
+            "Sensors"
+          ]
+        },
+        {
+          "id": "ch-10",
+          "name": "Slot Cost Options",
+          "page": 41,
+          "headers": [
+            "Chassis Options",
+            "Cleaning Options",
+            "Communications Options",
+            "Medical Options",
+            "Miscellaneous Options",
+            "Power Options",
+            "Security Options",
+            "Sensor Options",
+            "Weapon Mounts"
+          ]
+        },
+        {
+          "id": "ch-11",
+          "name": "Brain",
+          "page": 65,
+          "headers": [
+            "Brain Types",
+            "Size Limits",
+            "Base INT and Skills",
+            "Advanced Capabilities",
+            "Retrotech"
+          ]
+        },
+        {
+          "id": "ch-12",
+          "name": "Skill Packages",
+          "page": 69,
+          "headers": [
+            "Primitive Brain Packages",
+            "Basic Brain Packages",
+            "Improved Brain Packages",
+            "Enhanced Brain Packages",
+            "Advanced Brain Packages"
+          ]
+        },
+        {
+          "id": "ch-13",
+          "name": "Finalisation",
+          "page": 76,
+          "headers": [
+            "Cost Modification",
+            "Robot Record Sheet"
+          ]
+        },
+        {
+          "id": "ch-14",
+          "name": "Special Robots and Other Synthetics",
+          "page": 79,
+          "headers": [
+            "Drones",
+            "Microbots",
+            "Swarm Control",
+            "Androids",
+            "Biological Robots",
+            "Cyborgs",
+            "Avatars",
+            "Clones",
+            "Missile Robots",
+            "Vehicle Brains",
+            "Ship's Brains",
+            "High Technology"
+          ]
+        },
+        {
+          "id": "ch-15",
+          "name": "Other Considerations",
+          "page": 106,
+          "headers": [
+            "Damaging Robots",
+            "Hacking Robots",
+            "Anti-Robot Weapons",
+            "Robot Maintenance",
+            "Robot Critical Hits",
+            "Repairing Robots",
+            "Used Robots",
+            "Reprogramming Robots",
+            "Upgrading Robot Brains",
+            "Physical Upgrades"
+          ]
+        },
+        {
+          "id": "ch-16",
+          "name": "Robots as Travellers",
+          "page": 115,
+          "headers": [
+            "Robot Traveller Creation",
+            "Characteristics",
+            "Initial Skills",
+            "Robot Careers"
+          ]
+        },
+        {
+          "id": "ch-17",
+          "name": "Central Supply Catalogue: Robots",
+          "page": 118,
+          "headers": [
+            "Equipment",
+            "Software"
+          ]
+        },
+        {
+          "id": "ch-18",
+          "name": "Robotics Control Chart",
+          "page": 124,
+          "headers": [
+            "Robotics Control Chart",
+            "Final Note"
+          ]
+        },
+        {
+          "id": "ch-19",
+          "name": "Robot Catalogue",
+          "page": 125,
+          "headers": [
+            "Robot Catalogue"
+          ]
+        },
+        {
+          "id": "ch-20",
+          "name": "Military Robots",
+          "page": 126,
+          "headers": [
+            "Military Robots"
+          ]
+        },
+        {
+          "id": "ch-21",
+          "name": "Service Robots",
+          "page": 145,
+          "headers": [
+            "Service Robots"
+          ]
+        },
+        {
+          "id": "ch-22",
+          "name": "Utility Robots",
+          "page": 175,
+          "headers": [
+            "Utility Robots"
+          ]
+        },
+        {
+          "id": "ch-23",
+          "name": "Alien Robots",
+          "page": 189,
+          "headers": [
+            "Aslan",
+            "Droyne",
+            "Hiver",
+            "K'kree",
+            "Vargr",
+            "Zhodani"
+          ]
+        },
+        {
+          "id": "ch-24",
+          "name": "Drones",
+          "page": 208,
+          "headers": [
+            "Drones"
+          ]
+        },
+        {
+          "id": "ch-25",
+          "name": "Microbots",
+          "page": 217,
+          "headers": [
+            "Microbots"
+          ]
+        },
+        {
+          "id": "ch-26",
+          "name": "Nanorobots",
+          "page": 224,
+          "headers": [
+            "Nanorobots",
+            "Neumann Archon-Class Nanotech"
+          ]
+        },
+        {
+          "id": "ch-27",
+          "name": "Androids",
+          "page": 227,
+          "headers": [
+            "Androids"
+          ]
+        },
+        {
+          "id": "ch-28",
+          "name": "Biological Robots",
+          "page": 236,
+          "headers": [
+            "Biological Robots"
+          ]
+        },
+        {
+          "id": "ch-29",
+          "name": "Cyborgs",
+          "page": 239,
+          "headers": [
+            "Cyborgs"
+          ]
+        },
+        {
+          "id": "ch-30",
+          "name": "Avatars",
+          "page": 243,
+          "headers": [
+            "Avatars"
+          ]
+        },
+        {
+          "id": "ch-31",
+          "name": "Clones",
+          "page": 246,
+          "headers": [
+            "Clones"
+          ]
+        },
+        {
+          "id": "ch-32",
+          "name": "Missile Robots",
+          "page": 249,
+          "headers": [
+            "Missile Robots"
+          ]
+        },
+        {
+          "id": "ch-33",
+          "name": "Vehicle Brains",
+          "page": 251,
+          "headers": [
+            "Vehicle Brains"
+          ]
+        },
+        {
+          "id": "ch-34",
+          "name": "Ship's Brains",
+          "page": 254,
+          "headers": [
+            "Ship's Brains"
+          ]
+        },
+        {
+          "id": "ch-35",
+          "name": "High Technology",
+          "page": 256,
+          "headers": [
+            "High Technology"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ACS1",
+      "source": "ACS1",
+      "name": "Aliens of Charted Space, Volume 1",
+      "abbreviation": "ACS1",
+      "published": "2026-10-28",
+      "author": "M J Dougherty (Mongoose Publishing Ltd.)",
+      "group": "Supplement",
+      "contents": [
+        {
+          "id": "ch-01",
+          "name": "Introduction",
+          "page": 2,
+          "headers": [
+            "Alien Cultures"
+          ]
+        },
+        {
+          "id": "ch-02",
+          "name": "Aslan",
+          "page": 4,
+          "headers": [
+            "Physiology",
+            "Society",
+            "Beliefs",
+            "Duelling and Honour",
+            "Creating Aslan Worlds",
+            "Aslan Language",
+            "Aslan Animals"
+          ]
+        },
+        {
+          "id": "ch-03",
+          "name": "Aslan Travellers",
+          "page": 15,
+          "headers": [
+            "Initial Traveller Generation",
+            "Akuaeuhrekhyeh (Rite of Passage)",
+            "Careers",
+            "Career Summary",
+            "New Skills for Aslan",
+            "Mustering Out",
+            "Aslan Life Events"
+          ]
+        },
+        {
+          "id": "ch-04",
+          "name": "Aslan Equipment",
+          "page": 46,
+          "headers": [
+            "Personal Protection",
+            "Armour Modifications",
+            "Communications and Computing",
+            "Robots",
+            "Medical Supplies",
+            "Personal Augmentation",
+            "Weapons of Honour",
+            "Weapons of the Hunt",
+            "Heavy Weapons"
+          ]
+        },
+        {
+          "id": "ch-05",
+          "name": "Vehicles of the Aslan",
+          "page": 64,
+          "headers": [
+            "Clawbike",
+            "Crawler",
+            "Aslan Assault Grav Tank",
+            "Grav Barge"
+          ]
+        },
+        {
+          "id": "ch-06",
+          "name": "High Guard: Aslan",
+          "page": 68,
+          "headers": [
+            "Customs and Passages",
+            "Crews",
+            "Aslan Control Systems",
+            "Shrines",
+            "Starships"
+          ]
+        },
+        {
+          "id": "ch-07",
+          "name": "The K'kree",
+          "page": 106,
+          "headers": [
+            "Physiology",
+            "Society",
+            "Social Values",
+            "Psychological Traits",
+            "Daily Life",
+            "The Two Thousand Worlds",
+            "The Military",
+            "A History of the Two Thousand Worlds",
+            "The Two Thousand Worlds Today"
+          ]
+        },
+        {
+          "id": "ch-08",
+          "name": "K'kree Travellers",
+          "page": 124,
+          "headers": [
+            "Initial Traveller Generation",
+            "K'kree Traits",
+            "Surviving Loneliness",
+            "Non-K'kree K'kree",
+            "Creating a K'kree Traveller",
+            "Careers",
+            "K'kree Life Events",
+            "Benefits",
+            "The Family"
+          ]
+        },
+        {
+          "id": "ch-09",
+          "name": "K'kree Equipment",
+          "page": 140,
+          "headers": [
+            "Warrior Panoply",
+            "Vacc Suit",
+            "Combat Armour",
+            "Battle Dress",
+            "Traditional Weaponry",
+            "Personal Weapons",
+            "Weapons Carriers"
+          ]
+        },
+        {
+          "id": "ch-10",
+          "name": "Vehicles of the K'kree",
+          "page": 148,
+          "headers": [
+            "Vehicle Rules",
+            "Personal Grav Skimmer",
+            "Lead Grav Skimmer",
+            "Family Transport Vehicle",
+            "Mobile Fighting Platform"
+          ]
+        },
+        {
+          "id": "ch-11",
+          "name": "High Guard: K'kree",
+          "page": 154,
+          "headers": [
+            "Design Features",
+            "Electromagnetic-Environment Protection Suite",
+            "Operations Packages",
+            "Remote Operations Station",
+            "Spacecraft"
+          ]
+        },
+        {
+          "id": "ch-12",
+          "name": "K'kree in Traveller",
+          "page": 168,
+          "headers": [
+            "Portraying the K'kree"
+          ]
+        },
+        {
+          "id": "ch-13",
+          "name": "Vargr",
+          "page": 169,
+          "headers": [
+            "Physiology",
+            "Society",
+            "Infighting",
+            "Dress, Art & Architecture",
+            "Emissaries",
+            "Business",
+            "The Military",
+            "Corsair Bands",
+            "Vargr in the Imperium",
+            "Language and Naming"
+          ]
+        },
+        {
+          "id": "ch-14",
+          "name": "Vargr Travellers",
+          "page": 179,
+          "headers": [
+            "Initial Traveller Generation",
+            "Career Summary",
+            "Qualification",
+            "Skills",
+            "Psionics",
+            "Careers",
+            "Vargr Life Events",
+            "Mustering Out"
+          ]
+        },
+        {
+          "id": "ch-15",
+          "name": "Vargr Equipment",
+          "page": 207,
+          "headers": [
+            "Purchasing Equipment",
+            "Armour",
+            "Augments",
+            "Robots and Drones",
+            "Weapons"
+          ]
+        },
+        {
+          "id": "ch-16",
+          "name": "Vehicles of the Vargr",
+          "page": 218,
+          "headers": [
+            "Gravitic Racer",
+            "Gravitic Speeder",
+            "Wulfenite G/Carrier",
+            "Clawtip Plasma Tank",
+            "Loper Ground Carrier"
+          ]
+        },
+        {
+          "id": "ch-17",
+          "name": "High Guard: Vargr",
+          "page": 223,
+          "headers": [
+            "Passage Types",
+            "Crews",
+            "Spacecraft"
+          ]
+        },
+        {
+          "id": "ch-18",
+          "name": "The Zhodani",
+          "page": 242,
+          "headers": [
+            "Birth of the Zhodani",
+            "Physiology",
+            "Society",
+            "Spiritualism and Philosophy",
+            "Customs",
+            "Law",
+            "Justice",
+            "Art",
+            "Dress",
+            "Robotics",
+            "The Military",
+            "Security and Intelligence"
+          ]
+        },
+        {
+          "id": "ch-19",
+          "name": "Zhodani Travellers",
+          "page": 253,
+          "headers": [
+            "Initial Traveller Generation",
+            "The Psionic Games",
+            "Careers",
+            "Career Summary",
+            "Careers",
+            "Zhodani Life Events",
+            "Re-education Events",
+            "Mustering Out"
+          ]
+        },
+        {
+          "id": "ch-20",
+          "name": "Zhodani Psionics",
+          "page": 276,
+          "headers": [
+            "Zhodani"
+          ]
+        },
+        {
+          "id": "ch-21",
+          "name": "Zhodani Equipment",
+          "page": 278,
+          "headers": [
+            "Psionics and Technology",
+            "Armour",
+            "Augments",
+            "Medical Supplies",
+            "Robots",
+            "Zhodani Warbots"
+          ]
+        },
+        {
+          "id": "ch-22",
+          "name": "Vehicles of the Zhodani",
+          "page": 285,
+          "headers": [
+            "Utility Grav Sled",
+            "Imperious G-Carrier",
+            "Unity Grav AFV",
+            "Insight Scout Sled",
+            "Princely Lord Attack Speeder",
+            "Silent Grasp Attack Speeder",
+            "Qiknavra Grav Tank"
+          ]
+        },
+        {
+          "id": "ch-23",
+          "name": "High Guard: Zhodani",
+          "page": 292,
+          "headers": [
+            "Civilian Starships",
+            "Military Starships",
+            "Starships"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ACS2",
+      "source": "ACS2",
+      "name": "Aliens of Charted Space, Volume 2",
+      "abbreviation": "ACS2",
+      "published": "2020-12-18",
+      "author": "M J Dougherty (Mongoose Publishing Ltd.)",
+      "group": "Supplement",
+      "contents": [
+        {
+          "id": "ch-01",
+          "name": "Introduction",
+          "page": 2,
+          "headers": [
+            "Introduction"
+          ]
+        },
+        {
+          "id": "ch-02",
+          "name": "The Solomani",
+          "page": 4,
+          "headers": [
+            "The Original Humans",
+            "Baseline Humans",
+            "Solomani: Haters or Snobs?"
+          ]
+        },
+        {
+          "id": "ch-03",
+          "name": "A History of the Solomani",
+          "page": 7,
+          "headers": [
+            "The Evolution of Humanity",
+            "The Rise of the Terran Confederation",
+            "The Rule of Man",
+            "Solomani in the Long Night",
+            "Solomani and the Third Imperium",
+            "The Solomani Autonomous Region",
+            "Birth of the Confederation",
+            "The Solomani Rim War",
+            "Post-War Reconstruction"
+          ]
+        },
+        {
+          "id": "ch-04",
+          "name": "The Solomani Confederation",
+          "page": 36,
+          "headers": [
+            "Sectors",
+            "Worlds and Member Governments",
+            "Foreign Policy"
+          ]
+        },
+        {
+          "id": "ch-05",
+          "name": "Solomani Society",
+          "page": 47,
+          "headers": [
+            "Solomani Society",
+            "Races in the Confederation",
+            "Fashion and Tradition",
+            "Symbology",
+            "Marshals and Heroes of the Confederation"
+          ]
+        },
+        {
+          "id": "ch-06",
+          "name": "Governance",
+          "page": 59,
+          "headers": [
+            "The Triumvirate",
+            "The Solomani Party",
+            "The Interstellar Solomani Party",
+            "Structure of the Confederation",
+            "Local Governments",
+            "Confederation Government"
+          ]
+        },
+        {
+          "id": "ch-07",
+          "name": "Confederation Armed Forces",
+          "page": 69,
+          "headers": [
+            "Political Officers and Monitors",
+            "Service Uniforms",
+            "The Confederation Navy",
+            "Naval Doctrine and Deployments",
+            "Exploration and Survey",
+            "The Confederation Army",
+            "The Home Forces"
+          ]
+        },
+        {
+          "id": "ch-08",
+          "name": "Solomani Security",
+          "page": 82,
+          "headers": [
+            "Organisation",
+            "SolSec Directorates",
+            "The Monitor Programme",
+            "Life Under SolSec"
+          ]
+        },
+        {
+          "id": "ch-09",
+          "name": "Commerce, Law and Economics",
+          "page": 88,
+          "headers": [
+            "Solomani Corporations",
+            "Confederation Law",
+            "Local Law",
+            "Ministry of Justice",
+            "Task Forces",
+            "Salvage and Prospecting",
+            "Communications"
+          ]
+        },
+        {
+          "id": "ch-10",
+          "name": "Worlds of the Confederation",
+          "page": 92,
+          "headers": [
+            "Terra: The Solomani Homeworld",
+            "Home: The New Solomani Capital",
+            "Jingleswelt: The First Great Fortress",
+            "Elation: Rimward Border World"
+          ]
+        },
+        {
+          "id": "ch-11",
+          "name": "High Guard: Solomani",
+          "page": 98,
+          "headers": [
+            "Social Standards",
+            "Additional Security Measures",
+            "Accommodation Variants",
+            "Torpedo and Missile Systems",
+            "UB-25 Small Utility Boat",
+            "UB-75 Large Utility Boat",
+            "USC-3A Small Packet Boat (Solomani Courier)",
+            "Thalassa Small Transport",
+            "Saxby System Defence Boat"
+          ]
+        },
+        {
+          "id": "ch-12",
+          "name": "Solomani Equipment",
+          "page": 116,
+          "headers": [
+            "Currency",
+            "Personal Weapons and Military Small Arms",
+            "Robots",
+            "Companion Animals"
+          ]
+        },
+        {
+          "id": "ch-13",
+          "name": "Solomani Travellers",
+          "page": 123,
+          "headers": [
+            "Playing a Solomani",
+            "Human Racial Background",
+            "Volunteering",
+            "Party Membership",
+            "Careers",
+            "Mustering Out Benefits",
+            "Contacts, Allies, Rivals and Enemies"
+          ]
+        },
+        {
+          "id": "ch-14",
+          "name": "The Droyne",
+          "page": 138,
+          "headers": [
+            "The Droyne",
+            "What Do We Really Know?"
+          ]
+        },
+        {
+          "id": "ch-15",
+          "name": "A History of the Droyne",
+          "page": 140,
+          "headers": [
+            "The Prehistoric Period",
+            "Rise of the Ancients",
+            "Decline and Recovery"
+          ]
+        },
+        {
+          "id": "ch-16",
+          "name": "Droyne, Chirpers and Related Beings",
+          "page": 144,
+          "headers": [
+            "Modern Droyne",
+            "The Role of Ritual",
+            "Uncasted Droyne and Chirpers",
+            "Modern Droyne Society",
+            "The Coyns and Other Psionic Triggers"
+          ]
+        },
+        {
+          "id": "ch-17",
+          "name": "Military and Navy",
+          "page": 153,
+          "headers": [
+            "Ground Forces",
+            "Force Composition",
+            "Naval Forces"
+          ]
+        },
+        {
+          "id": "ch-18",
+          "name": "Politics and Commerce",
+          "page": 158,
+          "headers": [
+            "Politics and Commerce",
+            "Droyne Passivity"
+          ]
+        },
+        {
+          "id": "ch-19",
+          "name": "Droyne Worlds",
+          "page": 160,
+          "headers": [
+            "Andor",
+            "Auitawry",
+            "Kilennur",
+            "Tubroyllufotyusk"
+          ]
+        },
+        {
+          "id": "ch-20",
+          "name": "Droyne Psionics",
+          "page": 165,
+          "headers": [
+            "Telepathy",
+            "Clairvoyance",
+            "Awareness",
+            "Droyne Psionics and Other Species"
+          ]
+        },
+        {
+          "id": "ch-21",
+          "name": "High Guard: Droyne",
+          "page": 168,
+          "headers": [
+            "Droyne Hulls",
+            "Ship-Heart Chamber",
+            "Droyne Accommodation",
+            "Communications Vessel",
+            "Mercantile Expedition Vessel",
+            "Military Expedition Vessel"
+          ]
+        },
+        {
+          "id": "ch-22",
+          "name": "Droyne Equipment",
+          "page": 180,
+          "headers": [
+            "Droyne Weaponry",
+            "Droyne Armour",
+            "Flight Aids",
+            "Ritual and Psionic Items"
+          ]
+        },
+        {
+          "id": "ch-23",
+          "name": "Droyne Travellers",
+          "page": 187,
+          "headers": [
+            "Droyne Flight",
+            "Other Droyne Skills",
+            "Creating a Droyne Traveller",
+            "Careers",
+            "Basic Training",
+            "Droyne Life Events",
+            "Aging",
+            "Droyne Benefits",
+            "Using the Coyns"
+          ]
+        },
+        {
+          "id": "ch-24",
+          "name": "Droyne as Travellers",
+          "page": 208,
+          "headers": [
+            "Life Outside the Oytrip",
+            "Incorrectness and Individuality"
+          ]
+        },
+        {
+          "id": "ch-25",
+          "name": "The Hivers",
+          "page": 211,
+          "headers": [
+            "Physiology",
+            "Reproduction",
+            "Psychology, Manipulation and Psionics",
+            "Communications and Tool Use",
+            "Food and Medicine"
+          ]
+        },
+        {
+          "id": "ch-26",
+          "name": "History of the Hive Federation",
+          "page": 215,
+          "headers": [
+            "The Hivers on Guaran",
+            "Development of the Jump Drive",
+            "Conflict with the K'kree"
+          ]
+        },
+        {
+          "id": "ch-27",
+          "name": "Races of the Hive Federation",
+          "page": 219,
+          "headers": [
+            "The Gurvin",
+            "The Ithklur",
+            "The Za'tachk"
+          ]
+        },
+        {
+          "id": "ch-28",
+          "name": "Modern Hiver Society",
+          "page": 220,
+          "headers": [
+            "Social Distinctions and Governance"
+          ]
+        },
+        {
+          "id": "ch-29",
+          "name": "Military and Navy",
+          "page": 222,
+          "headers": [
+            "Military and Navy"
+          ]
+        },
+        {
+          "id": "ch-30",
+          "name": "Commerce and Exploration",
+          "page": 224,
+          "headers": [
+            "Commerce and Exploration"
+          ]
+        },
+        {
+          "id": "ch-31",
+          "name": "The Hive Federation",
+          "page": 225,
+          "headers": [
+            "The Central Zone",
+            "The Coreward Border District",
+            "The Blaskon Region of Interest",
+            "The Trailing Bulge",
+            "The Spinward-Coreward Border Zone",
+            "The Hive Young Worlds"
+          ]
+        },
+        {
+          "id": "ch-32",
+          "name": "Hiver Worlds",
+          "page": 230,
+          "headers": [
+            "Guaran",
+            "Glea",
+            "Tiring Antes",
+            "Uouu"
+          ]
+        },
+        {
+          "id": "ch-33",
+          "name": "High Guard: Hive Federation",
+          "page": 235,
+          "headers": [
+            "Command Centres",
+            "Ship Automation",
+            "Automation Packages"
+          ]
+        },
+        {
+          "id": "ch-34",
+          "name": "Hiver Starships and Spacecraft",
+          "page": 239,
+          "headers": [
+            "Whimsy Personal Transport",
+            "Practicality General-Purpose Starship",
+            "Credibility Major Starship"
+          ]
+        },
+        {
+          "id": "ch-35",
+          "name": "Hive Federation Equipment",
+          "page": 250,
+          "headers": [
+            "Personal Transport",
+            "Furniture",
+            "Weapons",
+            "Protective Equipment"
+          ]
+        },
+        {
+          "id": "ch-36",
+          "name": "Hiver Travellers",
+          "page": 255,
+          "headers": [
+            "Creating a Hiver",
+            "Hiver Skills",
+            "Background Skills and Basic Training",
+            "Careers",
+            "Changing Nest",
+            "Checking for Advancement",
+            "Mustering Out",
+            "Mishaps",
+            "Hiver Life Events",
+            "Hiver Injuries",
+            "Aging"
+          ]
+        },
+        {
+          "id": "ch-37",
+          "name": "Hivers as Travellers",
+          "page": 270,
+          "headers": [
+            "Hivers as Travellers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ACS3",
+      "source": "ACS3",
+      "name": "Aliens of Charted Space, Volume 3",
+      "abbreviation": "ACS3",
+      "published": "2022-09-30",
+      "author": "Darren Bulmer (Mongoose Publishing Ltd.)",
+      "group": "Supplement",
+      "contents": [
+        {
+          "id": "ch-01",
+          "name": "Introduction",
+          "page": 2,
+          "headers": [
+            "Introduction"
+          ]
+        },
+        {
+          "id": "ch-02",
+          "name": "The Darrians",
+          "page": 4,
+          "headers": [
+            "Physiology",
+            "Society",
+            "Government",
+            "Law",
+            "The Military",
+            "Language",
+            "Creating Darrian Aslan Travellers",
+            "Humaniti in the Confederation"
+          ]
+        },
+        {
+          "id": "ch-03",
+          "name": "Darrian History",
+          "page": 21,
+          "headers": [
+            "Darrian Origins",
+            "The Zlodh Empire",
+            "The Coming of the Solomani",
+            "The Golden Age",
+            "The Ultimate Disaster",
+            "Rebuilding the Confederation",
+            "Recent History",
+            "Darrian Timeline"
+          ]
+        },
+        {
+          "id": "ch-04",
+          "name": "Darrian Travellers",
+          "page": 36,
+          "headers": [
+            "Darrians",
+            "Traits",
+            "Starting Age",
+            "Names",
+            "Titles",
+            "Background Skills",
+            "Pre-Career Education",
+            "The Draft",
+            "Careers",
+            "Aging",
+            "Darrian Life Events",
+            "Mustering Out",
+            "Other Careers"
+          ]
+        },
+        {
+          "id": "ch-05",
+          "name": "Central Supply Catalogue: Darrian",
+          "page": 62,
+          "headers": [
+            "Personal Protection",
+            "Battle Dress Modifications",
+            "Survival Gear",
+            "Electronics",
+            "Communications",
+            "Computers",
+            "Robots",
+            "Medical Supplies",
+            "Personal Augmentation",
+            "Weapons"
+          ]
+        },
+        {
+          "id": "ch-06",
+          "name": "Vehicles of the Darrians",
+          "page": 71,
+          "headers": [
+            "New Grav Vehicle Options",
+            "Monocycle",
+            "Grav Bike",
+            "Military Grav Bike",
+            "Sphere Tank"
+          ]
+        },
+        {
+          "id": "ch-07",
+          "name": "High Guard of the Darrians",
+          "page": 75,
+          "headers": [
+            "Hulls",
+            "Redundancy",
+            "Computer Interfaces",
+            "Staterooms",
+            "Rehld Courier",
+            "Gagh Tramp Trader",
+            "Nalumb Far Trader",
+            "Yehng Rapid Response Rescue Vessel",
+            "Lehnd Covert Espionage Scout",
+            "Thengg Pioneer Scout",
+            "Piholz System Defence Boat",
+            "Ldil Passenger Liner"
+          ]
+        },
+        {
+          "id": "ch-08",
+          "name": "The Geonee",
+          "page": 92,
+          "headers": [
+            "Physiology",
+            "Society",
+            "Chirpers",
+            "Selweeda",
+            "Marriage by Capture",
+            "Family",
+            "Breaking With Tradition",
+            "Government",
+            "Law",
+            "Dress, Art and Architecture",
+            "The Military",
+            "Language"
+          ]
+        },
+        {
+          "id": "ch-09",
+          "name": "Geonee History",
+          "page": 109,
+          "headers": [
+            "Origins",
+            "The Geonee Empire",
+            "The First Confederation",
+            "The Geonee-Vilani War",
+            "The Long Night",
+            "Llyrnians",
+            "Sylean Contact",
+            "The Third Imperium",
+            "The Imperial Civil War",
+            "Recent History",
+            "Geonee Timeline"
+          ]
+        },
+        {
+          "id": "ch-10",
+          "name": "Geonee Travellers",
+          "page": 118,
+          "headers": [
+            "Geonee",
+            "Titles",
+            "Background Skills",
+            "Careers",
+            "Role Playing Geonee"
+          ]
+        },
+        {
+          "id": "ch-11",
+          "name": "Central Supply Catalogue: Geonee",
+          "page": 126,
+          "headers": [
+            "Personal Protection",
+            "Robots",
+            "Medical",
+            "Melee Weapons",
+            "Projectile Weapons",
+            "Energy Rifles",
+            "Vehicle Weapons"
+          ]
+        },
+        {
+          "id": "ch-12",
+          "name": "Vehicles of the Geonee",
+          "page": 137,
+          "headers": [
+            "Gosta Light Tank",
+            "Branak Superheavy Tank"
+          ]
+        },
+        {
+          "id": "ch-13",
+          "name": "High Guard of the Geonee",
+          "page": 139,
+          "headers": [
+            "Fuelling Shuttle",
+            "Boarding Pod",
+            "Adrat Scout",
+            "Brekat System Defence Boat",
+            "Kran System Torpedo Boat",
+            "Tagor Fast Destroyer"
+          ]
+        },
+        {
+          "id": "ch-14",
+          "name": "The Dolphins",
+          "page": 155,
+          "headers": [
+            "Natural Evolution",
+            "GenAssist",
+            "Physiology",
+            "Whiteside Dolphin",
+            "Lifespan",
+            "Diet",
+            "Society",
+            "Clans and Pods",
+            "Outcasts",
+            "Beliefs",
+            "Dress, Art and Architecture",
+            "The Military",
+            "Language and Naming"
+          ]
+        },
+        {
+          "id": "ch-15",
+          "name": "Dolphin Travellers",
+          "page": 168,
+          "headers": [
+            "Dolphin",
+            "Starting Age",
+            "Titles",
+            "Careers",
+            "Psionics",
+            "Dolphin Skills",
+            "Unavailable Skills",
+            "Solomani Careers",
+            "Mustering Out"
+          ]
+        },
+        {
+          "id": "ch-16",
+          "name": "Central Supply Catalogue: Dolphins",
+          "page": 174,
+          "headers": [
+            "Personal Protection",
+            "Survival Gear",
+            "Electronics",
+            "Medical Supplies",
+            "Robots",
+            "Personal Augmentation",
+            "Underwater Combat",
+            "New Weapon Trait: Sonic (-X)",
+            "Weapons"
+          ]
+        },
+        {
+          "id": "ch-17",
+          "name": "Vehicles of the Dolphins",
+          "page": 182,
+          "headers": [
+            "Grav Sled",
+            "Ocean Quest Submersible Laboratory",
+            "Sail Fish Sea Scooter",
+            "Mud Crab Submersible Tank",
+            "Tiger Shark Attack Submarine"
+          ]
+        },
+        {
+          "id": "ch-18",
+          "name": "High Guard: Dolphins",
+          "page": 187,
+          "headers": [
+            "Deep Dive Scout/Courier",
+            "Dreamsong Laboratory Ship",
+            "Void Jumper Transport"
+          ]
+        },
+        {
+          "id": "ch-19",
+          "name": "The Orca",
+          "page": 196,
+          "headers": [
+            "Natural Evolution",
+            "GenAssist",
+            "Physiology",
+            "Lifespan",
+            "Diet",
+            "Society",
+            "Orca Worlds",
+            "Language and Naming"
+          ]
+        },
+        {
+          "id": "ch-20",
+          "name": "The Orca Homeworld",
+          "page": 206,
+          "headers": [
+            "Geography and Topography",
+            "Sufren Subsector",
+            "Imperial Nobility",
+            "Government",
+            "Military",
+            "Culture",
+            "New Trait: Mesmerise (X)",
+            "Animal Encounters"
+          ]
+        },
+        {
+          "id": "ch-21",
+          "name": "Orca Travellers",
+          "page": 218,
+          "headers": [
+            "Orca",
+            "Orca Traits",
+            "Starting Age",
+            "Titles",
+            "Careers",
+            "Psionics",
+            "Orca Skills",
+            "Unavailable Skills",
+            "Mustering Out"
+          ]
+        },
+        {
+          "id": "ch-22",
+          "name": "Central Supply Catalogue: Orca",
+          "page": 224,
+          "headers": [
+            "Personal Protection",
+            "Weapons",
+            "Vehicle Weapons"
+          ]
+        },
+        {
+          "id": "ch-23",
+          "name": "The Bwaps",
+          "page": 228,
+          "headers": [
+            "Physiology",
+            "Lifespan",
+            "Diet",
+            "The Wapawab",
+            "Society",
+            "The Military",
+            "Language and Numbers",
+            "A Bwap Glossary",
+            "History",
+            "Bwap Timeline"
+          ]
+        },
+        {
+          "id": "ch-24",
+          "name": "The Bwap Homeworld",
+          "page": 243,
+          "headers": [
+            "Geography and Topography",
+            "Lentuli Subsector",
+            "Imperial Nobility",
+            "Government",
+            "Military",
+            "Economy",
+            "Culture",
+            "Places and Events of Interest",
+            "Awahallapah",
+            "Depwethawa",
+            "Kapa-bawabaw",
+            "Pawbawepka",
+            "Parawba",
+            "Reepa-reep",
+            "Wabwe-ebta-paseb"
+          ]
+        },
+        {
+          "id": "ch-25",
+          "name": "Bwap Travellers",
+          "page": 253,
+          "headers": [
+            "Bwaps",
+            "Traits",
+            "Starting Age",
+            "Titles",
+            "Careers",
+            "Psionics",
+            "Roleplaying a Bwap"
+          ]
+        },
+        {
+          "id": "ch-26",
+          "name": "Central Supply Catalogue: Bwaps",
+          "page": 255,
+          "headers": [
+            "Personal Protection",
+            "Modifications",
+            "Survival Gear",
+            "Electronics",
+            "Robots and Drones",
+            "Medical Supplies",
+            "Personal Augmentation",
+            "Home Comforts",
+            "Close and Personal"
+          ]
+        },
+        {
+          "id": "ch-27",
+          "name": "Vehicles of the Bwaps",
+          "page": 261,
+          "headers": [
+            "A-awab Air Tram",
+            "Betwa-taa Heavy Ocean Farming Robot",
+            "Da-we-pa War Walker",
+            "Fastas-ewawab",
+            "Off-Roader Engine",
+            "Off-Roader Freight Carriage",
+            "Off-Roader Laboratory Carriage",
+            "Off-Roader Habitat Carriage",
+            "Pabta Tracked Scooter",
+            "Peswab Marsh Hopper"
+          ]
+        },
+        {
+          "id": "ch-28",
+          "name": "High Guard of the Bwaps",
+          "page": 267,
+          "headers": [
+            "Mud Baths",
+            "Apa-Pakwa Class Medium Fighter",
+            "Efaweape Class Scout",
+            "Koteak-Wo Class Trader",
+            "Beseke Class Patrol Corvette",
+            "Tabewarke Class System Defence Boat",
+            "Pese-Teko-We Class Destroyer",
+            "Eaaetatka-Ka Class Monitor",
+            "Abaewa-Pa Class Light Cruiser",
+            "Sasabease-Wa-A Class Battleship"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ACS4",
+      "source": "ACS4",
+      "name": "Aliens of Charted Space, Volume 4",
+      "abbreviation": "ACS4",
+      "published": "2023-09-20",
+      "author": "Darren Bulmer (Mongoose Publishing Ltd.)",
+      "group": "Supplement",
+      "contents": [
+        {
+          "id": "ch-01",
+          "name": "Introduction",
+          "page": 2,
+          "headers": [
+            "Introduction"
+          ]
+        },
+        {
+          "id": "ch-02",
+          "name": "The Suerrat",
+          "page": 4,
+          "headers": [
+            "Physiology",
+            "Lifespan",
+            "Diet",
+            "Society",
+            "Beliefs",
+            "Government",
+            "Law",
+            "Dress, Art and Architecture",
+            "Recreation",
+            "Business",
+            "The Military",
+            "Language"
+          ]
+        },
+        {
+          "id": "ch-03",
+          "name": "The Suerrat Cultural Region",
+          "page": 21,
+          "headers": [
+            "The Suerrat Republic",
+            "Government",
+            "Suerrat Regional Security Force",
+            "Regional Criminal Police Organisation"
+          ]
+        },
+        {
+          "id": "ch-04",
+          "name": "The Suerrat Homeworld",
+          "page": 24,
+          "headers": [
+            "Geography and Topography",
+            "The Ilelish System",
+            "Native Life Forms",
+            "Imperial Nobility",
+            "Starport",
+            "Tech Level",
+            "Government",
+            "Law Level",
+            "Military",
+            "Economy",
+            "Demographics",
+            "Culture",
+            "Urbanisation",
+            "Places and Events",
+            "Animal Encounters"
+          ]
+        },
+        {
+          "id": "ch-05",
+          "name": "Suerrat History",
+          "page": 38,
+          "headers": [
+            "Prehistory",
+            "The First Civilisations",
+            "The Bronze Age",
+            "Age of Discovery",
+            "Global Civilisation",
+            "The Space Age",
+            "To the Stars",
+            "The Vilani",
+            "The Interstellar Wars",
+            "The Ramshackle Empire",
+            "The Long Night",
+            "The Third Imperium",
+            "The Ilelish Revolt",
+            "Changed Directions",
+            "Suerrat Cultural Region",
+            "The Modern Day",
+            "Suerrat Timeline"
+          ]
+        },
+        {
+          "id": "ch-06",
+          "name": "Suerrat Travellers",
+          "page": 48,
+          "headers": [
+            "Suerrat",
+            "Suerrat Traits",
+            "Starting Age",
+            "Titles",
+            "Background Skills",
+            "Pre-Career Education",
+            "The Draft",
+            "Careers",
+            "Ageing",
+            "Suerrat Life Events",
+            "Mustering Out",
+            "Roleplaying Suerrat",
+            "Regional Criminal Police Organisation",
+            "Regional Security Force"
+          ]
+        },
+        {
+          "id": "ch-07",
+          "name": "Central Supply Catalogue: Suerrat",
+          "page": 54,
+          "headers": [
+            "Augments",
+            "Home Comforts",
+            "Pets"
+          ]
+        },
+        {
+          "id": "ch-08",
+          "name": "High Guard of the Suerrat",
+          "page": 60,
+          "headers": [
+            "RCPO Courier",
+            "SRSF Customs Cutter",
+            "SRSF Patrol Corvette",
+            "Burden Container Ship"
+          ]
+        },
+        {
+          "id": "ch-09",
+          "name": "The Za'tachk",
+          "page": 70,
+          "headers": [
+            "Physiology",
+            "Lifespan",
+            "Diet",
+            "Psychology",
+            "Society",
+            "Beliefs",
+            "Government",
+            "Law",
+            "Dress, Art and Architecture",
+            "Recreation",
+            "Business",
+            "The Military",
+            "Language"
+          ]
+        },
+        {
+          "id": "ch-10",
+          "name": "The Za'tachk Homeworld",
+          "page": 84,
+          "headers": [
+            "Geography and Topography",
+            "The Loza'tch System",
+            "Native Life Forms",
+            "Starport",
+            "Tech Level",
+            "Government",
+            "Law Level",
+            "Military",
+            "Economy",
+            "Demographics",
+            "Culture",
+            "Places and Events",
+            "Animal Encounters"
+          ]
+        },
+        {
+          "id": "ch-11",
+          "name": "Za'tachk History",
+          "page": 95,
+          "headers": [
+            "Prehistory",
+            "The First Cities",
+            "The Great Plague",
+            "Recovery and Regrowth",
+            "A New Civil Service",
+            "To the Stars",
+            "War",
+            "The Modern Day",
+            "Za'tachk Timeline"
+          ]
+        },
+        {
+          "id": "ch-12",
+          "name": "The Za'tachk Alignment",
+          "page": 100,
+          "headers": [
+            "The Alignment Government",
+            "The Military",
+            "Navy Organisation",
+            "Navy Operations",
+            "Army Organisation",
+            "Army Operations"
+          ]
+        },
+        {
+          "id": "ch-13",
+          "name": "Za'tachk Travellers",
+          "page": 104,
+          "headers": [
+            "Za'tachk",
+            "Boldness",
+            "Za'tachk Traits",
+            "Za'tachk Honorifics",
+            "Titles",
+            "Starting Age",
+            "Background Skills",
+            "Pre-Career Education",
+            "The Draft",
+            "Careers",
+            "Za'tachk Life Events",
+            "Ageing",
+            "Mustering Out",
+            "Roleplaying Za'tachk",
+            "Za'tachk Interstellar Ground Force",
+            "Za'tachk Interstellar Space Force"
+          ]
+        },
+        {
+          "id": "ch-14",
+          "name": "Central Supply Catalogue: Za'tachk",
+          "page": 113,
+          "headers": [
+            "Robots",
+            "Weapons",
+            "Grenade Weapons",
+            "Vehicle Weapons"
+          ]
+        },
+        {
+          "id": "ch-15",
+          "name": "Vehicles of the Za'tachk",
+          "page": 118,
+          "headers": [
+            "Antha Recon Drone",
+            "Eruenooph Scout Drone",
+            "Idinpyx Heavy Airborne Attack Drone",
+            "Nudaonsk Heavy Tank Drone",
+            "Ulminixon Light Airborne Attack Drone"
+          ]
+        },
+        {
+          "id": "ch-16",
+          "name": "High Guard of the Za'tachk",
+          "page": 123,
+          "headers": [
+            "UFT Lifeboat",
+            "Klaront Light Fighter Drone",
+            "Agupon Pinnace Drone",
+            "Iestynin Medium Fighter Drone",
+            "Slaixut Torpedo Drone",
+            "Nootrook-class Merchant",
+            "Blodra-class Patrol Corvette",
+            "Blarwrir-class Destroyer",
+            "Loza'tch-class Carrier"
+          ]
+        },
+        {
+          "id": "ch-17",
+          "name": "The Gurvin",
+          "page": 142,
+          "headers": [
+            "Physiology",
+            "Diet",
+            "Lifespan",
+            "Psychology",
+            "Society",
+            "Beliefs",
+            "Government",
+            "Law",
+            "Dress, Art and Architecture",
+            "Recreation",
+            "Business",
+            "Language"
+          ]
+        },
+        {
+          "id": "ch-18",
+          "name": "Gurvin History",
+          "page": 158,
+          "headers": [
+            "Rise of Civilisation",
+            "Arrival of the Hivers",
+            "The Rise of Oo Giphlan Dia",
+            "To the Stars",
+            "Modern History"
+          ]
+        },
+        {
+          "id": "ch-19",
+          "name": "The Gurvin Interstellar Democratic Republic",
+          "page": 163,
+          "headers": [
+            "The Republic Government",
+            "Gurvin Interstellar Democratic Republic Patrol"
+          ]
+        },
+        {
+          "id": "ch-20",
+          "name": "Gurvin Travellers",
+          "page": 167,
+          "headers": [
+            "Gurvin",
+            "Gurvin Traits",
+            "Titles",
+            "Starting Age",
+            "Background Skills",
+            "Pre-Career Education",
+            "The Draft",
+            "Careers",
+            "Ageing",
+            "Mustering Out",
+            "Roleplaying Gurvin"
+          ]
+        },
+        {
+          "id": "ch-21",
+          "name": "High Guard of the Gurvin",
+          "page": 169,
+          "headers": [
+            "Nawryne-class Trade Scout",
+            "Luaxwraua-class Family Trader",
+            "Etruskauae-class Merchantman",
+            "Noau-class Small Freighter"
+          ]
+        },
+        {
+          "id": "ch-22",
+          "name": "The Tezcat",
+          "page": 179,
+          "headers": [
+            "Physiology",
+            "Lifespan",
+            "Diet",
+            "Society",
+            "Beliefs",
+            "Government",
+            "Law",
+            "Dress, Art and Architecture",
+            "Recreation",
+            "Business",
+            "The Military",
+            "Language",
+            "Moods and Gestures"
+          ]
+        },
+        {
+          "id": "ch-23",
+          "name": "The Tezcat Homeworld",
+          "page": 198,
+          "headers": [
+            "Geography and Topography",
+            "The Aum-rhar System",
+            "Native Life Forms",
+            "Starport",
+            "Tech Level",
+            "Government",
+            "Law Level",
+            "Military",
+            "Economy",
+            "Demographics",
+            "Culture",
+            "Urbanisation",
+            "Places and Events",
+            "Animal Encounters"
+          ]
+        },
+        {
+          "id": "ch-24",
+          "name": "Tezcat History",
+          "page": 210,
+          "headers": [
+            "Prehistory",
+            "Cradles of Civilisation",
+            "The Rise of Religion",
+            "The Powder Keg",
+            "The Spark",
+            "Simmering Tensions",
+            "The Wars of Extermination",
+            "The Dark Ages",
+            "The Age of Exploration",
+            "Rise of the Supernations",
+            "The Space Race",
+            "Interstellar Exploration",
+            "Droyne!",
+            "Reprisal",
+            "Community and Empire",
+            "United World Government",
+            "Modern Day",
+            "Tezcat Timeline"
+          ]
+        },
+        {
+          "id": "ch-25",
+          "name": "Tezcat Travellers",
+          "page": 224,
+          "headers": [
+            "Tezcat",
+            "Tezcat Traits",
+            "Titles",
+            "Background Skills",
+            "Pre-Career Education",
+            "The Draft",
+            "Careers",
+            "Ageing",
+            "Tezcat Life Events",
+            "Mustering Out",
+            "Roleplaying Tezcat",
+            "Shaper Priest",
+            "Soulhunter"
+          ]
+        },
+        {
+          "id": "ch-26",
+          "name": "Central Supply Catalogue: Tezcat",
+          "page": 231,
+          "headers": [
+            "Weapons"
+          ]
+        },
+        {
+          "id": "ch-27",
+          "name": "High Guard of the Tezcat",
+          "page": 233,
+          "headers": [
+            "Shaper Shrine",
+            "Hrisshtou-class Light Fighter",
+            "Gshahk-class Gig",
+            "Kalahk-class Medium Fighter",
+            "Asjrou-class Stealth Fighter",
+            "Rashkaaht-class Boarding Skiff",
+            "Yarlasth-class Heavy Fighter",
+            "Grathriss-class Gunboat",
+            "Vatha-class Torpedo Boat",
+            "Kilrashta-class Refuelling Shuttle",
+            "Ralamekh-class Guardship",
+            "Fralthaki-class Light Cruiser",
+            "Bhanthari-class Fleet Carrier",
+            "Snavrarh-class Broodship"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "source": "C",
+      "name": "Traveller Companion Update 2024",
+      "abbreviation": "C",
+      "published": "2024-02-09",
+      "author": "Martin J. Dougherty (Mongoose Publishing Ltd.)",
+      "group": "Supplement",
+      "contents": [
+        {
+          "id": "ch-01",
+          "name": "Introduction",
+          "page": 3,
+          "headers": [
+            "Introduction"
+          ]
+        },
+        {
+          "id": "ch-02",
+          "name": "Characteristics",
+          "page": 4,
+          "headers": [
+            "High and Low Characteristics",
+            "Wealth (WLT)",
+            "Additional Characteristics",
+            "Luck (LCK)",
+            "Morale (MRL)",
+            "Sanity (STY)",
+            "Social Standing (SOC)",
+            "Alternative Characteristics"
+          ]
+        },
+        {
+          "id": "ch-03",
+          "name": "Alternate Traveller Creation",
+          "page": 13,
+          "headers": [
+            "Optional Traveller Creation Rules",
+            "Bwaps",
+            "Package-Based Creation",
+            "Background Packages",
+            "Career Packages",
+            "Finalising the Traveller"
+          ]
+        },
+        {
+          "id": "ch-04",
+          "name": "Allies, Contacts, Rivals and Enemies",
+          "page": 25,
+          "headers": [
+            "Degree of Affinity or Enmity",
+            "Determining Affinity and Enmity",
+            "Determining Power and Influence"
+          ]
+        },
+        {
+          "id": "ch-05",
+          "name": "Pre-Career Options",
+          "page": 32,
+          "headers": [
+            "Colonial Upbringing",
+            "Merchant Academy",
+            "Psionic Community",
+            "School of Hard Knocks",
+            "Spacer Community"
+          ]
+        },
+        {
+          "id": "ch-06",
+          "name": "Additional Careers",
+          "page": 35,
+          "headers": [
+            "Truther",
+            "Believer"
+          ]
+        },
+        {
+          "id": "ch-07",
+          "name": "Training and Experience",
+          "page": 41,
+          "headers": [
+            "Adventure Experience",
+            "Training",
+            "Gaining Skills",
+            "Gaining Characteristics"
+          ]
+        },
+        {
+          "id": "ch-08",
+          "name": "Broad Skills and Specialities",
+          "page": 43,
+          "headers": [
+            "Broad Skills",
+            "Art",
+            "Profession",
+            "Science",
+            "Melee"
+          ]
+        },
+        {
+          "id": "ch-09",
+          "name": "Alternate Play Styles",
+          "page": 47,
+          "headers": [
+            "Narrative Task Resolution",
+            "The Mundane Events Check",
+            "Recognition of Competence"
+          ]
+        },
+        {
+          "id": "ch-10",
+          "name": "Combat",
+          "page": 49,
+          "headers": [
+            "Ammunition Expenditure",
+            "Using END",
+            "Alternative Initiative",
+            "Material Destruction",
+            "Additional Wound Effects",
+            "Combat Mishaps",
+            "Hit Locations",
+            "Weapon Scanners and Searches"
+          ]
+        },
+        {
+          "id": "ch-11",
+          "name": "Gravity and Related Effects",
+          "page": 58,
+          "headers": [
+            "Operating in Low Gravity",
+            "Operating in Microgravity",
+            "Operating in High Gravity",
+            "Changing Gravity",
+            "Gravity, G-Forces and Falling"
+          ]
+        },
+        {
+          "id": "ch-12",
+          "name": "Atmosphere and Vacuum",
+          "page": 64,
+          "headers": [
+            "Pressure",
+            "Breathing Difficulties",
+            "Decompression",
+            "Vacuum Exposure and Extremely Low Pressure",
+            "Partial Exposure and Suit Breaches",
+            "High Pressure",
+            "Underwater Environments"
+          ]
+        },
+        {
+          "id": "ch-13",
+          "name": "Diseases, Toxins and Chemicals",
+          "page": 71,
+          "headers": [
+            "Delivery Method",
+            "Detection of Agents",
+            "Exposure, Delay and Interval",
+            "Resisting an Agent",
+            "Agent Effects",
+            "Sample Agents",
+            "Diseases and Biological Hazards",
+            "Sample Diseases and Biological Agents",
+            "Acids and Other Corrosives"
+          ]
+        },
+        {
+          "id": "ch-14",
+          "name": "Starvation and Thirst",
+          "page": 80,
+          "headers": [
+            "Lack of Proper Food",
+            "Water Shortage"
+          ]
+        },
+        {
+          "id": "ch-15",
+          "name": "Effects of Temperature",
+          "page": 82,
+          "headers": [
+            "Long-Term Effects",
+            "Hypothermia",
+            "Heatstroke"
+          ]
+        },
+        {
+          "id": "ch-16",
+          "name": "Terrain, Conditions and Movement",
+          "page": 84,
+          "headers": [
+            "Vehicles in Hazardous Terrain",
+            "Flying in Cluttered Airspace",
+            "Using Hazardous Terrain",
+            "Atmospheric Conditions",
+            "Landing in Difficult Terrain"
+          ]
+        },
+        {
+          "id": "ch-17",
+          "name": "Animal Encounters",
+          "page": 93,
+          "headers": [
+            "Animal Traits",
+            "Terrestrial Animals",
+            "Aquatic Animals",
+            "Exotic Environment Animals"
+          ]
+        },
+        {
+          "id": "ch-18",
+          "name": "Vehicle Damage",
+          "page": 111,
+          "headers": [
+            "Anti-Personnel Weapons",
+            "Built Tough"
+          ]
+        },
+        {
+          "id": "ch-19",
+          "name": "Refereeing Traveller",
+          "page": 112,
+          "headers": [
+            "Play Balance",
+            "Building a Traveller Universe",
+            "Creating Human and Alien Societies",
+            "Creating Adventures",
+            "Encouraging Heroic Behaviour"
+          ]
+        },
+        {
+          "id": "ch-20",
+          "name": "Interpreting UWP Data",
+          "page": 120,
+          "headers": [
+            "The Three Hs",
+            "General Characteristics",
+            "Technology Distribution",
+            "Fleshing Out a World"
+          ]
+        },
+        {
+          "id": "ch-21",
+          "name": "Travellermap and the Wiki",
+          "page": 125,
+          "headers": [
+            "Contributing to the Wiki",
+            "Travellermap"
+          ]
+        },
+        {
+          "id": "ch-22",
+          "name": "Starports and Spaceports",
+          "page": 133,
+          "headers": [
+            "Spaceports",
+            "Port Features and Events",
+            "Effects of Port Features",
+            "Port Events",
+            "Installations",
+            "Starport Law and Defences"
+          ]
+        },
+        {
+          "id": "ch-23",
+          "name": "Legalities and Lawbreaking",
+          "page": 143,
+          "headers": [
+            "Crimes",
+            "Extradition Treaties",
+            "Weapon-Related Crime",
+            "Obtaining Weaponry",
+            "Under the Counter Weapons"
+          ]
+        },
+        {
+          "id": "ch-24",
+          "name": "Slower-than-Light",
+          "page": 148,
+          "headers": [
+            "Slower-than-Light"
+          ]
+        },
+        {
+          "id": "ch-25",
+          "name": "The Jump Drive",
+          "page": 149,
+          "headers": [
+            "Jump Masking",
+            "Jump Precipitation",
+            "Jump Variance",
+            "Bad Jumps",
+            "Very Bad Jumps",
+            "Misjumps",
+            "Jump Drive Concepts",
+            "Variable Jump Duration",
+            "Alternate Jump Operations"
+          ]
+        },
+        {
+          "id": "ch-26",
+          "name": "Travelling in Normal Space",
+          "page": 156,
+          "headers": [
+            "Where Do We Want to Go?",
+            "Movement and Navigation",
+            "Orbital Mechanics and Interplanetary Travel Made Simple"
+          ]
+        },
+        {
+          "id": "ch-27",
+          "name": "Mine Warfare",
+          "page": 160,
+          "headers": [
+            "Types of Mine",
+            "Minefield Density",
+            "Mines and Minelaying Equipment"
+          ]
+        },
+        {
+          "id": "ch-28",
+          "name": "Gas Giant Operations",
+          "page": 163,
+          "headers": [
+            "Crossing the Layers",
+            "Fuel Skimming"
+          ]
+        },
+        {
+          "id": "ch-29",
+          "name": "Transponders, Registry and Mortgages",
+          "page": 165,
+          "headers": [
+            "Transponder Modifications"
+          ]
+        },
+        {
+          "id": "ch-30",
+          "name": "Missiles and Torpedoes",
+          "page": 167,
+          "headers": [
+            "Dogfight Missiles (Point-Defence)",
+            "Interceptor Missiles (Area Defence)",
+            "Container-Launchers",
+            "Conducting Missile Combat",
+            "Escorts"
+          ]
+        },
+        {
+          "id": "ch-31",
+          "name": "Vector-Based Space Combat",
+          "page": 169,
+          "headers": [
+            "Map Setup",
+            "Map Scales",
+            "Objects in Space",
+            "Round Sequence",
+            "Larger-Scale Maps",
+            "Dogfighting in Vector-Based Space Combat",
+            "Ships That Pass in the Night"
+          ]
+        },
+        {
+          "id": "ch-32",
+          "name": "Starship Automation",
+          "page": 178,
+          "headers": [
+            "Ship Automation"
+          ]
+        },
+        {
+          "id": "ch-33",
+          "name": "Gravitic Shielding",
+          "page": 179,
+          "headers": [
+            "Gravitic Shielding"
+          ]
+        },
+        {
+          "id": "ch-34",
+          "name": "Starship Weaponry",
+          "page": 180,
+          "headers": [
+            "Antimatter Streamer",
+            "Plasma/Fusion Carronade",
+            "Hullcutter",
+            "Disintegrator",
+            "Ground Defence Guns",
+            "General-Purpose Mass Driver",
+            "Weapon Traits",
+            "Torpedo-Interceptor Cluster"
+          ]
+        }
+      ]
+    }
+  ]
+}

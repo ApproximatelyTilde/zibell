@@ -1,0 +1,1514 @@
+{
+  "data": [
+    {
+      "type": "section",
+      "name": "Introduction",
+      "id": "ch-01",
+      "page": 3,
+      "entries": [
+        "Traveller is a science fiction roleplaying game of the far future. A multitude of universes await players and you will find Traveller is capable of handling almost any kind of science fiction setting, from highly intricate cyberpunk worlds to campaigns spanning entire galaxies where mighty empires clash and suns explode.",
+        "If you have a favourite science fiction film or TV show, Traveller will be able to replicate it for you, bringing your best-loved futuristic moments to your tabletop.",
+        {
+          "type": "entries",
+          "name": "Charted Space",
+          "page": 3,
+          "entries": [
+            "While Traveller is intended to be used for any science fiction setting its players devise, the longest running commercially available universe (indeed, one of the oldest roleplaying game settings of all) is Charted Space.",
+            "Humanity has gone to the stars and found them crowded with other forms of life and other sentient species, and science and technology have advanced vastly over the present day – but the essential nature of humanity is unchanged. Life continues as it does now, only spread out over the sea of stars. A mighty Imperium unites thousands of worlds under a single rule but it is beset by enemies both internal and external.",
+            "The Imperium commands the space between the stars, ensuring that civilisation endures and trade continues. Megacorporations and feudal lords conduct the bulk of this trade but there will always be a place for the free trader – hardy Travellers and adventurers on the fringes of Charted Space, dealing in strange goods and smuggled cargoes, doing whatever they can to make a Credit.",
+            "While Traveller can be used to model almost any science fiction novel, movie or setting, the traditional setting for adventures is the Third Imperium of Humaniti, the third great empire to stretch across the stars. In the Charted Space universe, players take on the roles of tramp traders and mercenaries, wandering the galaxy in search of profit and adventure."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Players and Travellers",
+          "page": 3,
+          "entries": [
+            "Most participants in a Traveller game will be players. Usually, each player generates a character using the Traveller Creation rules; that character becomes the player's avatar in the game world and is called a Traveller. These Travellers are the central protagonists of the game and scenarios revolve around their adventures and actions.",
+            "Throughout this rulebook, the terms player and Traveller are synonymous. The term character is used to describe those in the game controlled by the referee rather than the players – what are often called non-player characters. However, rules that apply to Travellers are usually applicable to characters and vice versa."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "The Referee",
+          "page": 3,
+          "entries": [
+            "One of the participants is the referee, who describes the world around the Travellers, presents them with challenges and dangers, and takes on the role of the supporting cast and antagonists. The referee creates the basic outline of the adventures that the Travellers encounter and resolves the results of their actions using the rules in this book as a guideline."
+          ]
+        },
+        {
+          "type": "inset",
+          "name": "Traveller Rule Zero",
+          "page": 4,
+          "entries": [
+            "Many roleplaying games have a 'rule zero', which marks out a referee's fiat, the notion that the referee is free to ignore or change any rule to fit in with their campaign. This is true of Traveller as well but it is worth making a special note about this game.",
+            "Traveller comprises several 'mini-games' such as world creation, trade and character creation that allows much of the game to run on 'autopilot'. In many circumstances, the referee is able to make a few rolls on a few tables and generate characters, battles, even a sizeable part of the known universe – this is great news for the busy referee who can then concentrate on the adventure. However, while these tools are in place, the referee should never feel bound by them and has the latitude to ignore any generated results in preference to their own creations.",
+            "Traveller Rule Zero is this: The rules in this book, indeed in every Traveller book, provide merely a framework. If any rules conflict with a referee's vision for their universe, even if that universe is the official Charted Space setting, then they must give way and be altered to fit."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Adventures and Campaigns",
+          "page": 4,
+          "entries": [
+            "In an adventure, the Travellers embark on a journey or scenario overseen by the referee. The referee determines what dangers the Travellers will face, from hostile aliens and criminals to solar flares and automated defence systems or even political intrigue and deception. The Travellers decide how they will react and overcome these obstacles. For example, the Travellers may be hired to bring a cargo from one world to another but a rival merchant is trying to stop them and has hired a band of mercenaries to attack the Travellers' ship en route. The Travellers have to get the cargo through safely.",
+            "An adventure can be a one-off game, using Travellers created by the referee specifically for that game and discarded afterwards or it can be part of a campaign. An adventure takes one or more game sessions to complete.",
+            "A campaign is a series of adventures, charting the continuing escapades of a group of Travellers, and is the most common form of Traveller – mainly because it is the most fun and rewarding! A campaign can be continuous or episodic. In a continuous campaign, each adventure follows on almost immediately from the end of the last and the fuel, resources and money available to the Travellers is carefully tracked. In an episodic campaign, there are longer gaps between adventures and the game focuses only on the exciting and conflict-filled parts of the Travellers' lives."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Campaign Ideas",
+          "page": 4,
+          "entries": [
+            "These are a few common types of campaign that are often used in Traveller.",
+            "The Trader Campaign: The Travellers form the crew of a free trader merchant vessel, taking whatever cargoes they can get to keep their spacecraft flying and in one piece. Inspiration for games like this could come from the TV series Firefly or video games such as Elite and Privateer.",
+            "The Military Campaign: The Travellers are all members of a military unit, usually veterans of similar careers, participating in wars, skirmishes and other military activities. Inspiration could come from the Honor Harrington novels, the film Aliens or Starship Troopers – the book, animated series or film.",
+            "The Explorer Campaign: In a campaign of this type the Travellers go beyond the borders of Charted Space, looking for objects, planets and civilisations of value or curiosity. The Travellers will have to be highly self-sufficient to survive on their own for long stretches. For inspiration look no further than the original series of Star Trek.",
+            "The Traveller Campaign: The traditional Traveller campaign features a little of everything. The Travellers will go from exploring abandoned alien ziggurats to rescuing missing pets to taking on the local crime lord in a protracted gang war. Inspiration could come from anywhere.",
+            "Specialised types of campaign are detailed in two expansions – Mercenary and Element Class Cruisers. Mercenary shows Travellers how to recruit, run and fight with a dedicated military unit, allowing them to make their fortune with a platoon or company of soldiers. Meanwhile, Element Class Cruisers includes the Naval Campaign Sourcebook, which provides everything needed to run a 'bridge crew' style of campaign, where the Travellers will be the senior officers of a mighty capital ship!"
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Further Reading",
+          "page": 5,
+          "entries": [
+            "Throughout this book, mention is made of other titles available in the Traveller series. Each of these books concentrates on a particular aspect of Traveller, allowing you to expand your game into new realms of play. However, none are vital or necessary to the game and are presented only for your continued enjoyment – you can explore a huge portion of the galaxy with the Traveller Core Rulebook alone!",
+            "Traveller Companion: Space is big and there was only so much we could squeeze into the pages of the Traveller Core Rulebook. The Traveller Companion is a book dedicated to alternative methods of play, differing technologies and the experimentation of expanded genres. From environmental hazards on alien worlds to alternate career creation, the Traveller Companion is a massive toolkit allowing you to tailor your campaign exactly how you want it.",
+            "High Guard: For campaigns that include a great amount of space travel, High Guard is invaluable. Including a complete spacecraft design system, this book allows Travellers and referees to create their own ships from scratch or customise those already designed. As well as featuring a veritable fleet of new ships, High Guard also introduces a brand new scale of combat – Capital scale, where giant dreadnoughts and battleships clash across entire star systems.",
+            "The Third Imperium: The Third Imperium is the greatest interstellar empire in the history of Charted Space. This book contains everything Travellers and referees need to explore the Third Imperium, including descriptions of its people, society, military forces and power brokers, and a complete exploration of the Core sector - the heart of the entire empire.",
+            "Behind the Claw: Covering two complete sectors on the frontier of the Third Imperium (the Spinward Marches and Deneb), this book lays out a classic area of the Charted Space universe. Here you will find worlds, megacorporations, alien species and powerful factions all ready to be explored in your adventures and forming a backdrop to entire campaigns.",
+            "Central Supply Catalogue: This book contains all manner of unique items that no self-respecting Traveller should be without. Whether you are looking for a more powerful weapon, sophisticated bugging equipment or the finest in home comforts, this book has it all. Neatly divided into easy to find sections, the Central Supply Catalogue greatly expands the range of equipment and tools available to Travellers.",
+            "Vehicle Handbook: This book contains a complete construction system allowing you to build any vehicle from any universe, from a simple bicycle to advanced power armour, from a floating aircraft carrier to a massive piloted robot. Full rules are also given to completely customise your vehicles and a huge number of ready built designs are included to expand your campaigns.",
+            "Robot Handbook: Advanced civilisations build automated servants to perform the most arduous, mundane or dangerous tasks. The Robot Handbook provides a complete construction system for mechanical servants, from simple domestic droids to huge and powerful war robots that can dominate battlefields. Also included are many robots, ready to populate your universes.",
+            "Pirates of Drinax: If you are looking for an exciting and in-depth campaign that is ready for Travellers to dive into, look no further than the Pirates of Drinax. A massive sandbox covering the Trojan Reach sector, the Travellers will be given a letter of marque and a mission to bring an old empire back to eminence through piracy!"
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Game Conventions",
+          "page": 5,
+          "entries": [
+            "A quick discussion of terminology and conventions is needed before proceeding. Traveller uses two six-sided dice to resolve most actions. Some situations involve fewer or more dice.",
+            "1D/2D: To avoid writing 'roll two six-sided dice and add them together' over and over again, Traveller uses the abbreviation 'roll 2D'. Where you see 'roll 2D' read 'roll two six-sided dice and add them together'. Sometimes you may also see '1D', '3D' or other numbers of 'D'. This simply means roll one six-sided dice, three six-sided dice, or however many six-sided dice are indicated, and add them together to gain the final result.",
+            "2D+3/3D-2: If an addition or subtraction appears after the normal dice abbreviation, that simply means add or subtract the number shown to the total rolled. So, for example, 2D+3 means 'roll two dice, add them together and then add three'.",
+            "D3: Occasionally, you may see a reference to D3. This means we treat the dice as if they have only three sides each, by dividing the number rolled by two and rounding upwards. So, a roll of 1–2 means one, a roll of 3–4 means two and a roll of 5–6 means three. If a number appears before the 'D' (such as 2D3, for example), this means roll two dice and divide the results of both by two before adding them together.",
+            "D66: This is shorthand for a special way of rolling two six-sided dice. Before rolling nominate one dice as the 'tens' die and one as the 'units' die, to give you a two-digit number between 11 and 66. Some numbers cannot be rolled on a D66 (any number with a 7 or higher in it), giving you a total of 36 possible outcomes.",
+            "Rolls: To determine if a Traveller succeeds or fails at a particular task, you must make a roll. A roll is always done by rolling 2D and adding any appropriate Dice Modifiers. If the total is equal to or greater than the target number for that roll, they succeed. The target number for a roll will always be listed in its description. For example, you may be asked to roll for STR 10+. This would mean roll two dice, add your Strength modifier and get 10 or more to succeed.",
+            "Checks: A check is exactly the same as a roll but the Dice Modifier will always be a characteristic or skill. Thus, you will be asked for a characteristic check or skill check. For most characteristic or skill checks, you will need to get an 8 or more after all Dice Modifiers have been applied in order to succeed.",
+            "Natural 2/Natural 12: Some rolls refer to a 'natural' number – this is the actual number rolled on the dice before any modifiers are applied.",
+            "Dice Modifier (DM): A number to be applied to a dice roll before it is used. Dice Modifiers are always followed by a sign, which indicates if the number is to be added to or subtracted from the roll. For example, DM-2 indicates that two is to be subtracted from the roll; DM+4 indicates that four is to be added to the roll.",
+            "Rounding: Unless otherwise stated, whenever you are asked to divide in Traveller, always round down."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Tech Levels",
+          "page": 6,
+          "entries": [
+            "The concept of Tech Levels (or TL) runs through Traveller in most of its universes. Tech Levels measure the scientific capacity of a world and the complexity and effectiveness of a piece of equipment. The Tech Level scale starts at 0. In the Charted Space universe, the most advanced scientists are probing the upper boundaries of TL15 but most core worlds range between TL10 and TL13. Out on the fringes of the Imperium in sectors like the Spinward Marches or Trojan Reach, Tech Levels vary wildly. Isolated systems visited only once or twice a generation might have slipped back into the darkness, losing technology to war or disaster. On other worlds, secret research bases, isolationist colonies or relics of the Ancients hold scientific secrets of vast worth.",
+            "Even on a less advanced world, there might be examples of higher technology. A warlord on a primitive planet might enforce their rule with advanced weapons imported from offworld; colony worlds are often dependent on their sponsor civilisation for supplies and support. Some low-technology worlds are aware of the larger universe and have consciously decided to reject advanced technology.",
+            "TL0 (Primitive): No technology. TL0 worlds have only discovered the simplest tools and principles and are on par with Earth's Stone Age.",
+            "TL1 (Primitive): Roughly on a par with Bronze or Iron age technology. TL1 science is mostly superstition but manufacture weapons and work metals.",
+            "TL2 (Primitive): Renaissance technology. TL2 brings with it a greater understanding of chemistry, physics, biology and astronomy as well as the scientific method.",
+            "TL3 (Primitive): The advances of TL2 are now applied, bringing the germ of industrial revolution and steam power. Primitive firearms now dominate the battlefield. This is roughly comparable to the early 19th Century.",
+            "TL4 (Industrial): The transition to industrial revolution is complete, bringing plastics, radio and other such inventions. Roughly comparable to the late 19th/early 20th Century.",
+            "TL5 (Industrial): TL5 brings widespread electrification, telecommunications and internal combustion. At the high end of the TL, atomics and primitive computing appear. Roughly on a par with the mid-20th Century.",
+            "TL6 (Industrial): TL6 brings the development of fission power and more advanced computing. Advances in materials technology and rocketry bring about the dawn of the space age.",
+            "TL7 (Pre-Stellar): A pre-stellar society can reach orbit reliably and has telecommunications satellites. Computers and integrated circuits become ubiquitous. At the time of writing, Earth is currently somewhere between TL7 and TL8.",
+            "TL8 (Pre-Stellar): At TL8, it is possible to reach other worlds in the same star system, although terraforming or full colonisation are not within the culture's capacity. Permanent space habitats become possible. Fusion power becomes commercially viable.",
+            "TL9 (Pre-Stellar): The defining element of TL9 is the development of gravity manipulation, which makes space travel vastly safer and faster. This research leads to development of the jump drive, which occurs near the end of this Tech Level. TL9 cultures can colonise other worlds, although travelling to a colony is often a one-way trip.",
+            "TL10 (Early Stellar): With the advent of commonly available jump drives, nearby systems are opened up. Orbital habitats and factories become common. Interstellar travel and trade lead to an economic boom. Colonies become much more viable.",
+            "TL11 (Early Stellar): The first true artificial intelligences become possible, as computers are able to model synaptic networks. Grav-supported structures reach to the heavens. Jump-2 travel becomes possible, allowing easier travel beyond the one jump stellar mains.",
+            "TL12 (Average Stellar): Planetwide weather control revolutionises terraforming and agriculture. Portable plasma weapons and carrier-mounted fusion guns make the battlefield untenable for unarmoured combatants. Jump-3 travel is developed.",
+            "TL13 (Average Stellar): Battle dress appears on the battlefield in response to new weapons, heralding the pinnacle of personal armour and making infantry the equivalent of less advanced armoured vehicles. Cloning of body parts becomes easy. Jump-4 travel appears.",
+            "TL14 (Average Stellar): Fusion weapons become portable. Flying cities appear. Jump-5 drives are built.",
+            "TL15 (High Stellar): Black globe generators suggest a new direction for defensive technologies, while the development of synthetic anagathics means that human lifespan is now vastly increased.",
+            "Higher Tech Levels exist (indeed, there is no theoretical upper limit) and may appear in other universes or be discovered by pioneering scientists within Charted Space."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "name": "Traveller Creation",
+      "id": "ch-02",
+      "page": 8,
+      "entries": [
+        "Instead of choosing a class and various skills or abilities, in Traveller you start off as a bright-eyed 18 year old with the whole universe at your feet. You will then decide what kind of career you might want to pursue and then watch as your Traveller's life unfolds – very possibly in a completely different direction!",
+        "When you have finished this process, you will be ready for play with a Traveller who has history and a full career (successful or otherwise) behind them. They will now be ready for the next phase of their life, one full of excitement and adventure...",
+        "It should be noted that there are no 'super' characters in Traveller. This game is very much based around the idea of putting ordinary people in extraordinary situations and of playing with the cards that the universe has dealt you. Be ready to make the best of what you get – much like real life (although real life tends to lack starships, exploding suns and eight foot tall intelligent lion-like aliens).",
+        "So, another Traveller may end up as a battle-hardened marine who can shoot out a fox's eye at 100 paces with any weapon in Charted Space but your failed rock star who never managed to get anywhere in their career may well have more to contribute to the group. After all, not every problem can be solved with a gun. In fact, in Traveller, a gun may cause more issues than it solves.",
+        {
+          "type": "entries",
+          "name": "Creation Summary",
+          "page": 8,
+          "entries": [
+            "A Traveller's abilities and skills are determined by training and past experience. Traveller creation begins with rolling characteristics, six values that describe your initial physical and mental capabilities. After determining characteristics and a few background skills from adolescent life, it is time to embark on a career. Each Traveller goes through one or more four-year career terms, which grant various skills and benefits. There are risks associated with each career – serving a tour of duty in the Imperial Marines may give a Traveller a good grounding in combat and weapons use but there is always the risk of injury in battle. A term spent in a corporation is unlikely to get a Traveller injured or killed but will not usually provide skills valuable in combat.",
+            "In addition to skills, Travellers pick up benefits such as cash, equipment or contacts from a career. However, there are limits on how many career terms a Traveller can go through – the risks of aging or injury mount up over time and some Travellers will move between two or three careers in their lives. At some point, you will decide to leave your career for a new life of adventure before your Traveller gets too old.",
+            "While going through a career, you can establish ties between your Traveller and those of the other players, so everyone will be old friends (or rivals!) before play begins. You will also be able to pick a skills package after everyone has finished creating their Travellers, which will allow you to fill any gaps in the group's skill range.",
+            "For alternate forms of Traveller creation such as point allocation systems, consult the Traveller Companion."
+          ]
+        },
+        {
+          "type": "inset",
+          "name": "Group Creation",
+          "page": 8,
+          "entries": [
+            "It is common in roleplaying games for players to create their characters before play begins, so everyone turns up on the first day of a campaign ready to go. It is rare for us to say this but, in Traveller, this is the Wrong Thing to do.",
+            "Traveller creation is intended as a group activity, partly because of the Connections Rule (see page 19) but also because it was specifically designed to be done as a group activity, with players able to see how one another's Travellers are progressing and get a deeper understanding of what they were doing before the campaign begins.",
+            "So, treat Traveller creation as a kind of 'mini' game that takes place in the first session of every new campaign. Your enjoyment of Traveller will increase greatly, we promise you!"
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Characteristics",
+          "page": 9,
+          "entries": [
+            "Every person in Traveller, human and alien, has several characteristics that describe their base mental and physical potential. The basic characteristics for humans are shown here.",
+            "Rolling Characteristics: To determine your Traveller's characteristics, roll {@dice 2D} one after another and assign the scores in any order you wish to the six characteristics, starting with STR. Record them on your character sheet.",
+            "Alternatively, you may wish instead to assign each score to the characteristics in order, starting with STR, then DEX, then END and so on. After all, we do not get to decide how strong or smart we are before we are born!",
+            "For each characteristic, determine its Dice Modifier (DM) on the Characteristic Modifiers table.",
+            {
+              "type": "table",
+              "caption": "Characteristic Modifiers",
+              "colLabels": ["Characteristic Score", "Dice Modifier"],
+              "rows": [
+                ["0", "-3"],
+                ["1–2", "-2"],
+                ["3–5", "-1"],
+                ["6–8", "+0"],
+                ["9–11", "+1"],
+                ["12–14", "+2"],
+                ["15+", "+3"]
+              ]
+            },
+            "As you progress through your career, you may find your characteristics change.",
+            "The maximum score for a characteristic is 15 for an unaugmented Traveller. There are exceptions to this but they will be covered later for specific rules and circumstances.",
+            {
+              "type": "inset",
+              "name": "Physical & Mental Characteristics",
+              "page": 9,
+              "entries": [
+                "Strength (STR): A Traveller's physical strength, fitness and forcefulness.",
+                "Dexterity (DEX): Physical co-ordination and agility, reflexes.",
+                "Endurance (END): A Traveller's stamina, determination and ability to sustain damage.",
+                "Intellect (INT): A Traveller's intelligence and quickness of mind.",
+                "Education (EDU): A measure of a Traveller's learning and experience.",
+                "Social Standing (SOC): A Traveller's place in society."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Skills & Background Skills",
+          "page": 9,
+          "entries": [
+            "Skills are the most important aspect of a Traveller and discussed in detail on page 58. A Traveller's proficiency in any skill is denoted by their level in that skill.",
+            "Background Skills: Before embarking on your careers, you receive a number of background skills equal to your EDU DM +3 (so, 0 to 6, depending on your EDU score), chosen from the list here. This represents the knowledge you have picked up during adolescence and will allow you to function at a basic level in a technological society.",
+            {
+              "type": "list",
+              "items": [
+                "{@skill Admin} 0, {@skill Animals} 0, {@skill Art} 0, {@skill Athletics} 0, {@skill Carouse} 0, {@skill Drive} 0",
+                "{@skill Electronics} 0, {@skill Flyer} 0, {@skill Language} 0, {@skill Mechanic} 0, {@skill Medic} 0, {@skill Profession} 0",
+                "{@skill Science} 0, {@skill Seafarer} 0, {@skill Streetwise} 0, {@skill Survival} 0, {@skill Vacc Suit} 0"
+              ]
+            },
+            "At this point, you are 18 years old and ready to take on the universe!",
+            {
+              "type": "inset",
+              "name": "Where Do I Come From?",
+              "page": 10,
+              "entries": [
+                "While knowledge of a Traveller's homeworld is not necessary, it is a very nice tool to start shaping the character from the outset. Background skills can be picked to help suggest the kind of world the Traveller grew up on. For example, a Traveller coming from a naturalistic, agricultural world may well have Animals, Seafarer and Survival skills, whereas one whose childhood was spent in an asteroid belt would likely have Vacc Suit, Electronics and Flyer, representing a life in space surrounded by high technology.",
+                "This is by no means compulsory but you may find the Traveller you create starts to come alive much faster."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Careers",
+          "page": 11,
+          "entries": [
+            "Next, your Traveller engages in one or more career terms, representing their experiences and adventures before the start of the campaign. Each career term lasts for four years, even if a Traveller fails a Survival roll or is forced to leave a career.",
+            "At many points during a career, a Traveller will have to make a dice roll of some sort. Many of these rolls are based on characteristics – simply roll 2D, add the DM from the listed characteristic and try to get a total higher than or equal to the listed value.",
+            "So, a roll of INT 8+ means 'roll 2D, add your Intellect DM and you succeed if you roll an 8 or more'.",
+            "A few rolls are skill checks, where you add any levels in that skill. For example, a roll of Gun Combat 8+ would mean 'roll 2D, add your Gun Combat skill level and get 8 or more to succeed'.",
+            "Note that later in the rules, you are able to add further modifiers to checks like this (for example, when using the Gun Combat skill to shoot, you can often add your DEX DM). However, these other modifiers are never applied during Traveller creation.",
+            "In each career, there are three assignments, representing different aspects of the career. Pick one of these assignments when you enter the career.",
+            {
+              "type": "inset",
+              "name": "Social Standing and Nobility",
+              "page": 11,
+              "entries": [
+                "Travellers with a high SOC are the cream of their civilisations and may be very well known on their world and possibly across vast swathes of Charted Space. However, while the Third Imperium maintains a system of nobility recognised across most of its worlds, not everyone with a high SOC necessarily has a noble title – or is even a noble at all. Nobles of very high rank have many duties and obligations that may preclude them from a life of adventure. After all, a typical duke will reign over many worlds and Travellers will generally want to explore the universe rather than be engaged in constant administration.",
+                "If the group includes a Traveller with a high SOC, we recommend one of the following courses:",
+                {
+                  "type": "list",
+                  "items": [
+                    "Sons, daughters and more distant relations to a named noble may carry a great deal of social weight without actually having a title themselves (although they may well inherit later, depending on how far down the line of succession they are).",
+                    "The Traveller may well be a high-ranking noble – but has been deposed or otherwise ousted from their position. Perhaps they will someday regain their seat or maybe they will spend the rest of their life trying to escape those who removed them.",
+                    "SOC need not be tied to nobility – celebrities will also command a high score in this characteristic. A Traveller's career might point the way to why a SOC is so high, perhaps as a war hero or famous writer. However, it is also possible that the Traveller is simply known for being known, much like some celebrities in our own world."
+                  ]
+                },
+                "If a title is desired, the Noble Titles table provides a suitable link between specific noble titles and SOC.",
+                {
+                  "type": "table",
+                  "caption": "Noble Titles",
+                  "colLabels": ["Social Standing", "Possible Titles"],
+                  "rows": [
+                    ["11", "Knight"],
+                    ["12", "Baron"],
+                    ["13", "Marquis"],
+                    ["14", "Count"],
+                    ["15", "Duke"]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "inset",
+              "name": "Pre-Career Education",
+              "page": 16,
+              "entries": [
+                "Before a Traveller embarks on a lifelong career, there are educational options that may be worth considering. These are going to university or attending a military academy.",
+                "This usually takes place in a Traveller's first term (in place of a career), although it can be delayed up until the third term if a term or two in a career is desired. From term four onwards, pre-career education is no longer available.",
+                "A Traveller can select university or military academy, making a roll for successful entry. If this is failed, the Traveller must immediately attempt entry into a career and, failing that, be drafted as normal. Further attempts can be made in terms two and three if desired but only one attempt can be made for entry to one of these pre-career options in any one term.",
+                "Once successful entry has been achieved, the Traveller will gain any skills noted and roll on the Pre-career Events table. Upon successful graduation, one or more benefits will be awarded. Unlike a career, there is no mustering out or gaining of anything else other than the benefits listed. If graduation is not achieved, then no benefits are gained although the Traveller will still have earned some skills during this time.",
+                "After successful graduation, a Traveller may attempt to enter a career of their choice as normal, although they may have earned bonuses or automatic entry to certain careers, as listed under graduation benefits."
+              ]
+            },
+            "University: Many worlds have one or more universities within their major settlements but even citizens of the most remote system can engage in university education through the use of computer networks and interstellar communications. A university education will channel a Traveller's efforts into a narrow range of skills but there are few other ways to become more skilful within them so quickly.",
+            "Entry: EDU 6+. DM-1 if in Term Two, DM-2 if in Term Three. DM+1 if SOC 9 or higher.",
+            "Skills: Choose a level 0 and a level 1 skill from the following list: Admin, Advocate, Animals (training or veterinary), Art (any), Astrogation, Electronics (any), Engineer (any), Language (any), Medic, Navigation, Profession (any), Science (any). Increase EDU by +1.",
+            "Graduation: INT 6+. If 10+ is rolled, graduate with honours.",
+            {
+              "type": "list",
+              "items": [
+                "Increase both of the skills chosen before by one level.",
+                "Increase EDU by an additional +1.",
+                "Graduation grants DM+1 (DM+2 if graduation was with honours) to qualify for the following careers; Agent, Army, Citizen (corporate), Entertainer (journalist), Marines, Navy, Scholar, Scouts.",
+                "Graduation allows a commission roll to be taken before the first term of a military career, so long as it is the first career chosen after university. Success will mean the Traveller enters the career at officer rank 1. If graduation was with honours, DM+2 is granted on this first commission roll."
+              ]
+            },
+            "Military Academy: For those looking to dedicate their lives to military service, there is no better option than joining an academy to round out an education. This is a popular choice for those coming from 'military' families or those having grown up never considering anything other than a life in uniform. A term within a military academy can set a recruit's career for great things, so competition to gain one of the limited number of open student slots is fierce.",
+            "Before joining a military academy, you must decide whether it is an academy of the Army, Marines or Navy.",
+            "Entry: Army END 7+, Marines END 8+, Navy INT 8+. DM-2 if in Term Two, DM-4 if in Term Three.",
+            "Skills: Gain all Service Skills of the military career the academy is tied to at level 0, as with basic training.",
+            "Graduation: INT 7+. If 11+ is rolled, graduate with honours. DM+1 if END 8 or higher, DM+1 if SOC 8 or higher.",
+            {
+              "type": "list",
+              "items": [
+                "If entering the same military career the academy is tied to, select any three Service Skills and increase them to level 1.",
+                "Increase EDU by +1.",
+                "If the Traveller graduated with honours, increase SOC by +1 as well.",
+                "Graduation allows automatic entry into the military career the academy is tied to, so long as it is the first career attempted by the Traveller after graduation.",
+                "Graduation allows a commission roll to be taken before the first term of a military career, so long as it is the first career chosen after university, with DM+2. Success will mean the Traveller enters the career at officer rank 1. If graduation was with honours, the Traveller will automatically pass this roll."
+              ]
+            },
+            "If a Traveller attends a military academy but fails to graduate, they may still automatically enter the military career that the academy is tied to, so long as they did not roll 2 or less on the graduation roll. If they choose to enter this career, they may not make a commission roll in the first term.",
+            "Events During Pre-Career Education: For any term a Traveller spends in pre-career education, roll on the {@table Pre-Career Events} table. As with career events, other Travellers may be linked to with the connections rule – perhaps they even spent time in the same university or academy! If drafted through an event, enter the new career next term but do not graduate. This (and similar effects) can cause a Traveller to be drafted more than once.",
+            {
+              "type": "entries",
+              "name": "Career Descriptions & Rules",
+              "page": 18,
+              "entries": [
+                "Qualification: This is what you need to roll to enter that career. If you fail this check, you cannot enter your chosen career this term. You must either submit to the draft or take the Drifter career for this term. If you leave a career, you cannot return to it in the next term. The draft and the Drifter career are exceptions to this rule – you can be drafted into a career you were previously in but got ejected from and the Drifter career is always open. Also see Changing Assignments on page 20 for another exception.",
+                "Skills and Training: Each career has four or five types of skill table associated with it – Personal Development, Service Skills, Assignment Skills (divided into three sub-tables corresponding to assignments), Officer and Advanced Education. In each term you spend in a career, pick one of these tables and roll 1D to see which skill you increase. You may only roll on the Advanced Education or Commissioned tables if you have the listed requirement (usually EDU 8 or higher, or a certain rank). Skills can be listed with or without an associated level. If no specific level is listed, then you gain that skill at level 1 if you do not have it already, or increase its level by +1 if you are already trained in that field. If a level is listed, then you gain the skill at that level so long as it is higher than your current level in the skill.",
+                "For example, Gambler 0 would mean you receive the Gambler skill at level 0. This is of benefit to you only if you have no Gambler skill. Vacc Suit would mean you increase your Vacc Suit skill by +1 or gain it at level 1 if you have no Vacc Suit skill to begin with. If you have Vacc Suit 0, it increases to 1, if you have Vacc Suit 2 it rises to 3 and so forth. Streetwise 1 would mean you get the Streetwise skill at level 1. If your Streetwise skill is already 1 or more, then this is of no benefit to you. If you have no Streetwise skill, or it is only at 0, you jump straight to Streetwise 1.",
+                "Skill Limits: A skill may never be increased beyond level 4 during Traveller creation. Once a skill has reached level 4, any additional increases are lost. In addition, a Traveller may never have a total number of skill levels higher than three times their combined INT and EDU.",
+                "Basic Training: For your first career only, instead of rolling for a skill, you get all the skills listed on the Service Skills table at level 0 as your basic training. For subsequent careers, you may pick any one skill listed in the Service Skills table at level 0 as your basic training. Citizens and Drifters are an exception to this. They both use their appropriate Assignment Skills for basic training.",
+                "Survival: Each career has a survival roll. If you fail this roll, you must immediately roll on the Mishap table for the career. This mishap will force you to leave the career immediately unless otherwise stated. You will also lose the Benefit roll for the current term. A natural 2 on the survival roll is always a failure.",
+                "Events: If you are still in your career after resolving the survival roll, roll on the career's Events table to see what interesting things befall you this term.",
+                "Advancement: Each career has an advancement roll to represent your successful (or otherwise) path through the career. You start each career at rank 0. If you make a successful advancement roll, move to the next higher rank and gain an extra roll on any of the skill tables available for your career. You also get any bonuses listed for your new rank. You may only attempt to advance once per term. If your advancement roll is equal to or less than the number of terms you have spent in this career, then you cannot continue in this career after this term. Either your services are no longer required, or events have caused you to leave, or perhaps you are simply bored and want a new challenge. If you roll a natural 12, then you must continue in this career. You are too valuable to lose and will be strong-armed into staying.",
+                "Commission: This only applies to the military careers of Army, Navy and Marines. A Traveller who succeeds at a commission roll becomes a rank 1 officer in that career and progresses on the officer's rank table from then on. Trying for a commission is optional. You may only attempt to gain a commission in your first term unless your SOC is 9 or higher, in which case you may try for a commission in any term. However, there is DM-1 applied to commission rolls for every term after the first. Some events give a bonus DM to advancement rolls or grant automatic advancement. You can apply these DMs to commission rolls also. If you gain a commission, you may not roll for advancement in the same term. Travellers can still roll for advancement if they fail a commission roll.",
+                "Ranks and Bonuses: You begin at rank 0 in a new career. Each time you succeed with an advancement roll, you move up to the next rank. Ranks are most important for military careers, such as the Army or Navy, but every career has its own internal hierarchies and levels of authority and responsibility. However, not all ranks have a title like the military. Some ranks have bonuses associated with them, such as extra skills. These are acquired immediately upon attaining the rank.",
+                "Benefits: When you leave a career for any reason, you gain material benefits from that career, representing money, equipment and influence acquired during your years of work. Benefits are described fully on page 46.",
+                "Drifters and the Draft: You may attempt to enlist in one career each term if you are not continuing with an existing career. If you fail to qualify for a new career, you have two options. You can either apply to the draft, and be randomly sent to one of the military services, or you may spend that term travelling as a Drifter, without true career or purpose. A Traveller may only enter the draft once in their lifetime unless otherwise stated. See {@table Draft Table}.",
+                "Changing Careers: A Traveller may get forced out of a career due to a mishap or event, or may simply leave voluntarily to pursue a more exciting or more lucrative life elsewhere. To enter a new career, a Traveller need only make the appropriate qualification roll at the start of a new term. If they fail, they must either submit to the draft (if they have not already done so earlier in life) or become a Drifter.",
+                "Changing Assignments: Instead of a whole new career, a Traveller may instead be interested in focussing on another aspect of their existing career by changing their assignment. For assignments in the Army, Marine, Navy, Nobility, Rogue, Scholar or Scout career, this simply requires a qualification roll. If this is unsuccessful, the Traveller continues in the career with the same assignment they had before without penalty. If the qualification roll is made, the Traveller now adopts the new assignment and continues in the career, retaining their rank. New assignments in the Agent, Citizen, Entertainer and Merchant careers are considered to be new careers. Upon voluntarily leaving the career (a change in assignment cannot be done if you have been ejected from the career – no one will hire you!), Benefit rolls are made as normal and a qualification roll is necessary to enter the assignment. If this is failed, the Traveller must enter the draft or become a Drifter. If the attempt to change assignment is successful, the career begins afresh with the new assignment, with the Traveller starting at rank 0.",
+                {
+                  "type": "inset",
+                  "name": "The Connections Rule",
+                  "page": 19,
+                  "entries": [
+                    "During Traveller creation, the aim is to not only to create interesting histories for Travellers through career decisions, events and mishaps but also to ensure Travellers know one another before the campaign begins. This avoids every campaign starting with the words 'right, you all meet in the starport bar...'. In Traveller, you will all know one another to some degree and can get stuck into adventuring straight away.",
+                    "If two Travellers agree, then any event rolled for one Traveller can involve another. Only one Traveller needs to have rolled the specific event, though you will find it more exciting if Travellers can link events together (this is why it is best to create Travellers as a group activity, going through terms one-by-one together).",
+                    "If an event can be linked between two Travellers in this way, then they both get one extra skill of their choice. You may gain a maximum of two free skills from the connections rule and each connection must be with a different Traveller. For each connection you make, you may gain any skill but cannot bring a skill above level 3 using this rule nor may you take the Jack-of-all-Trades skill.",
+                    "For example, Erik is working as an Agent and he rolls an undercover mission (event number 8 on the Agent Events table). Erik's player suggests that Erik could have met Kathya while on this mission and Kathya's player agrees. They then discuss exactly what happened during the mission and this begins to form previous history for both Travellers. Both Erik and Kathya will then gain an extra skill because of this."
+                  ]
+                },
+                {
+                  "type": "inset",
+                  "name": "Contacts, Allies, Rivals and Enemies",
+                  "page": 20,
+                  "entries": [
+                    "Over the course of their careers, Travellers will have made friends and foes, and established ties with various people who may play a part in future adventures. There are four categories of such associates.",
+                    "Contacts: These are individuals the Traveller knows and has had friendly dealings with in the past. They have useful skills or positions and may be willing to aid the Traveller.",
+                    "Allies: These are like Contacts but are willing to help the Traveller and actively go out of their way to provide aid.",
+                    "Rivals: These are people who hate or oppose the Traveller and will attempt to interfere or harass them.",
+                    "Enemies: These are even worse than Rivals – a Rival will normally work within the law but an Enemy wants the Traveller dead, imprisoned or otherwise doomed.",
+                    "When you gain an associate from a random event, note it on your character sheet. You can give as much detail as you wish, from the sketchy ('Rival in Navy') to the detailed ('Captain Harrick, the Pride of Sylea, is my Rival, because I disobeyed his orders while on a mission. He had me drummed out of the Navy, damn him! I'll yet have my revenge!').",
+                    "Other Travellers can be Contacts, Allies or even Rivals and doing this qualifies for taking advantage of the connections rule."
+                  ]
+                }
+              ]
+            },
+            "The 12 primary careers (plus {@career Prisoner} and {@career Psion}) each have complete skill tables, ranks, mishaps, events, and mustering-out benefits in the Careers directory:",
+            {
+              "type": "list",
+              "items": [
+                "{@career Agent} (p.22 – Law Enforcement, Intelligence, Corporate)",
+                "{@career Army} (p.24 – Support, Infantry, Cavalry)",
+                "{@career Citizen} (p.26 – Corporate, Worker, Colonist)",
+                "{@career Drifter} (p.28 – Barbarian, Wanderer, Scavenger)",
+                "{@career Entertainer} (p.30 – Artist, Journalist, Performer)",
+                "{@career Marine} (p.32 – Support, Star Marine, Ground Assault)",
+                "{@career Merchant} (p.34 – Merchant Marine, Free Trader, Broker)",
+                "{@career Navy} (p.36 – Line/Crew, Engineer/Gunner, Flight)",
+                "{@career Noble} (p.38 – Administrator, Diplomat, Dilettante)",
+                "{@career Rogue} (p.40 – Thief, Enforcer, Pirate)",
+                "{@career Scholar} (p.42 – Field Researcher, Scientist, Physician)",
+                "{@career Scout} (p.44 – Courier, Surveyor, Explorer)",
+                "{@career Prisoner} (p.56 – Inmate, Thug, Fixer)",
+                "{@career Psion} (p.236 – Wild Talent, Adept, Psi-Warrior)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Life Events, Benefits, Ageing & Injuries",
+          "page": 46,
+          "entries": [
+            "Life Events: Even in the distant future, humans are still people (in fact, some non-humans are also people...). They work, they quarrel, they get sick, they fall in love, they complain about their in-laws... in short, life goes on. If you roll up a Life Event during your career, roll on the {@table Life Events} table.",
+            "Benefits: In the course of a Traveller's career, they may manage to save some money. They may also acquire equipment and other benefits from their previous employers – a Scout might be mustered out of the service with a reserve Scout Ship, for example, or a Marine might get to keep their combat armour and so on. These are determined by Benefit rolls.",
+            "Benefits are gained when a Traveller leaves a career. A Traveller gets one Benefit roll for every full term served in that career. You also get extra Benefit rolls if you reached a high rank.",
+            "There are two columns for Benefit rolls in each career – the Cash column and the Other Benefits column. You may only roll on the Cash column a maximum of three times across all your careers.",
+            {
+              "type": "table",
+              "caption": "Benefits of Rank",
+              "colLabels": ["Highest Rank Reached", "Bonus Benefit Rolls"],
+              "rows": [
+                ["1–2", "1"],
+                ["3–4", "2"],
+                ["5–6", "3, and DM+1 to all Benefit rolls from this career"]
+              ]
+            },
+            "Cash Benefits: A Traveller with the Gambler skill gains DM+1 to all rolls on Cash columns. If the Traveller has any money left, they may purchase personal equipment worth up to Cr10000 before they start adventuring. More expensive items can be bought in play but Travellers will have to seek them out. Any left-over money can be converted into cash, trade goods or just saved.",
+            "Other Benefits: When you leave a career in good standing with your previous employers, you are permitted to keep various pieces of equipment or even shares of a vessel. Different careers grant different Benefits.",
+            {
+              "type": "list",
+              "items": [
+                "Armour: Select any type of armour with a limit of Cr10000 and TL12. If you roll this Benefit again, then you can either select another type of armour with the same limits or trade your original in for armour with a limit of Cr25000.",
+                "Ally: Gain an Ally.",
+                "Blade: Select any blade weapon with a limit of Cr1000 and TL12. If you roll this Benefit again, you may take another blade or one level in the Melee (blade) skill.",
+                "Characteristic Increases: Increase the listed characteristic by the amount shown, up to your racial maximum. Human characters are limited to a score of 15. Characteristic increases above 15 are lost, with the exception of SOC increases – every point of excess SOC becomes a Ship Share.",
+                "Cybernetic Implant: Gain any augmentations (see page 106) with a limit of Cr75000 and TL12. If you roll this Benefit again, then you may either take a different augmentation or increase the one you already possess by one level of Improvement as shown on the table on page 106 (this may take it above the Credit and TL limit).",
+                "Contact: Gain a Contact.",
+                "Free Trader: You receive a free trader with 25% of the mortgage paid off on it. This free trader is identical to the one on page 194 but you must roll 1D times on the Spacecraft Quirks table on page 188. If you roll this Benefit again, an additional 25% of the mortgage has been paid off – if you roll this Benefit four times, the free trader will have no mortgage and it will be all yours! Alternatively, you may select a far trader (page 196) instead.",
+                "Gun: Select any common or military ranged weapon with a limit of Cr3000 and TL12. If you roll this benefit again, you may take another weapon or one level in the appropriate Gun Combat skill for a weapon already received as a Benefit.",
+                "Lab Ship: You receive a lab ship with 25% of the mortgage paid off on it. This lab ship is identical to the one on page 206 but you must roll 1D times on the Spacecraft Quirks table on page 188. If you roll this Benefit again, an additional 25% of the mortgage has been paid off – if you roll this Benefit four times, the lab ship will have no mortgage and it will be all yours!",
+                "Personal Vehicle: You receive a personal vehicle, such as a ground car or air/raft. You can choose exactly what type of vehicle this is but it may not be armed and has a limit of Cr300000 and TL10. If you roll this Benefit again, gain a level of Drive or Flyer.",
+                "Scientific Equipment: Gain any one piece of scientific equipment with a limit of Cr2000 and TL12. If you roll this Benefit again, take another piece of scientific equipment or gain one level in Electronics or Science.",
+                "Scout Ship: You receive a scout ship. You have full use of the ship and can modify it as you see fit but it still belongs to the Scout Service and can (and will!) be recalled back into service as needed. This means you will be expected to complete missions for the Scout Service from time-to-time. If you roll this Benefit more than once, re-roll the result.",
+                "Ship's Boat: You receive a ship's boat or other small craft with a limit of MCr10 and TL12. If you roll this Benefit again, gain Pilot (small craft). Alternatively, receive a Ship Share instead.",
+                "Ship Shares: You obtain one or more Ship Shares that can be put towards obtaining a ship. Each share is worth MCr1 but cannot be redeemed for cash.",
+                "Weapon: Select any weapon with a limit of Cr3000 and TL12. If you roll this benefit again, you may take another weapon or one level in the appropriate Melee or Gun Combat skill for a weapon already received as a Benefit.",
+                "TAS Membership: You are a member of the Traveller's Aid Society (TAS), a private organisation that maintains hostels and facilities at all Class A and B starports in many parts of human space. Facilities are available (at reasonable cost) to members and their guests. Receipt of membership in the Traveller's Aid Society as a benefit may be construed as a reward for heroism or extraordinary service to the Society rather than an official benefit from a career. Membership is for life and not transferable. Membership may also be purchased for MCr1, although it is possible for an application to be 'black-balled' by an existing member. The Traveller's Aid Society is an exclusive organisation, made up of those who are truly citizens of the galaxy, not just a single world. The TAS invests its membership fees and other incomes; it uses its capital and return to provide benefits to its members. Every two months, it pays dividends in the form of one high passage (see page 158) to each member. This passage may be used, retained or sold. Membership may only be received once per Traveller. If you roll this Benefit again, receive two Ship Shares instead.",
+                "Yacht: You receive a yacht with 25% of the mortgage paid off on it. This yacht is identical to the one on page 202 but you must roll 1D times on the Spacecraft Quirks table on page 188. If you roll this Benefit again, an additional 25% of the mortgage has been paid off – if you roll this benefit four times, the yacht will have no mortgage and it will be all yours! Alternatively, you may select a Safari Ship instead (see page 198)."
+              ]
+            },
+            {
+              "type": "inset",
+              "name": "Ships With Benefits",
+              "page": 48,
+              "entries": [
+                "There are several ways of starting a Traveller with a ship after completing careers, although it is difficult. However, for simplicity and balance, only one Traveller may start with a ship in their possession before the campaign begins. If two or more Travellers have gained ships, you should debate who actually gets a ship. The other Travellers will receive an additional pension of Cr25000 every year for each time they rolled a ship as a benefit. This represents part ownership in a commercial vessel and the dividends received on the investment.",
+                "While individual Ship Shares cannot be redeemed for cash either, if they are not used to help purchase a ship the Traveller will instead receive an additional pension of Cr1000 every year (they might not be in possession of the ship but it is somewhere out there in the galaxy, earning dividends for those who invested in it, possibly many years ago)."
+              ]
+            },
+            "Ship Shares: Ship Shares represent contacts, credit rating, savings and favours owed that a Traveller can put towards ownership of a space vessel, worth roughly one million Credits. Travellers can pool their Ship Shares towards the use of a vessel but cannot trade Ship Shares for cash. It is very unlikely that the Travellers will be able to own anything but the smallest starship outright at the start of the game, so most crews end up working to support a mortgage on their spacecraft. The more Ship Shares that a group of Travellers can put together, the bigger a ship they can afford. See the Spacecraft Operations chapter for more on ship mortgages and how Ship Shares can be applied against them.",
+            "Pensions: A Traveller that leaves a career (other than Scout, Rogue, Prisoner or Drifter) after at least five terms is considered to have retired and receives a pension. This pension is paid at the beginning of each year, effective upon leaving the service and may be collected at any Class A or B starport.",
+            {
+              "type": "table",
+              "caption": "Pensions",
+              "colLabels": ["Terms", "Pay"],
+              "rows": [
+                ["5", "Cr10000"],
+                ["6", "Cr12000"],
+                ["7", "Cr14000"],
+                ["8", "Cr16000"],
+                ["9+", "Cr2000 per term beyond 8"]
+              ]
+            },
+            "Ageing: The effects of ageing begin when a Traveller reaches 34 years of age (at the end of their fourth career term). At the end of the fourth term and at the end of every term thereafter, the Traveller must roll 2D on the {@table Ageing} table. Use the Traveller's total number of terms as a negative DM on this table; the older you are, the heavier the effects of ageing will weigh upon you. The Traveller may choose which characteristics are affected by ageing.",
+            "Ageing Crisis: If any characteristic is reduced to 0, then the Traveller suffers an ageing crisis. The Traveller dies unless they pay 1D x Cr10000 for medical care, which will bring any characteristics back up to 1. The Traveller automatically fails any qualification rolls from now on.",
+            "Anagathics: At the start of any career term, a Traveller can start taking anagathics by rolling SOC 10+ (if you roll 2 exactly, you must instead go straight to the Prisoner career in this term). While using anagathic drugs, the Traveller effectively does not age – add the number of terms since the Traveller started taking anagathics as a positive DM to rolls on the Ageing table. If a Traveller stops taking anagathics for any reason in the future, then they must roll immediately on the Ageing table as the shock of their system beginning to age again strikes.",
+            "Anagathics have two drawbacks. First, the combined risk of trying to obtain a reliable supply and the disruption to their biochemistry means the Traveller must make two Survival checks in each term instead of one. If either or both checks are failed, the Traveller suffers a Mishap.",
+            "Second, the drugs cost 1D x Cr25000 for each term the Traveller uses the drugs. These costs are paid out of the Traveller's eventual cash benefits. If the Traveller cannot pay these bills, they go into debt – see Medical Bills.",
+            "Ageing and Anagathics During Play: If your campaign lasts long enough, Travellers will have to make further ageing rolls every four years. Travellers may also seek out anagathic drugs during a campaign – in fact, if a Traveller started using anagathics during creation, they may be driven to seek them out as a matter of necessity or be faced with sudden rapid ageing. See Anagathic Drugs on page 115 for more details.",
+            "Injuries: Travellers wounded in combat or accidents during creation must roll on the {@table Injury} table to see how bad their injuries are.",
+            "Medical Care: If you have been injured, then medical care may be able to undo the effects of the damage. Some worlds have the technology to clone or rebuild damaged organs; others specialise in transplants or cybernetic replacements. Regardless of the technique used, medical care is expensive. The restoration of a lost characteristic costs Cr5000 per point. If you were injured in the service of an organisation, then a portion of your medical care may be paid for. Roll 2D on the Medical Bills table, adding your rank as a DM.",
+            {
+              "type": "table",
+              "caption": "Medical Bills",
+              "colLabels": ["Career", "Roll of 4+", "Roll of 8+", "Roll of 12+"],
+              "rows": [
+                ["Army/Navy/Marine", "75%", "100%", "100%"],
+                ["Agent/Noble/Scholar/Entertainer/Merchant/Citizen", "50%", "75%", "100%"],
+                ["Scout/Rogue/Drifter", "0%", "50%", "75%"]
+              ]
+            },
+            "For example, Morn suffers an injury during his career as a barbarian, reducing his STR by 2. He has the limb regrown at a starport hospital, at the cost of Cr10000. He has to pay this entire amount himself – but has no money. Morn starts the game with a Cr10000 debt to the hospital."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Skills Packages",
+          "page": 50,
+          "entries": [
+            "As a group, all Travellers select one of the following skill packages. These are collections of basic skills you will often use while adventuring. Taking a skill package ensures your group will at least have basic competency in the situations that will come up in the campaign.",
+            "When you have collectively decided which skill package is most suitable for the style of play and campaign you will be embarking upon, each Traveller takes it in turns to select an item from the package. Keep going until all skills have been selected.",
+            {
+              "type": "table",
+              "caption": "Skills Packages",
+              "colLabels": ["Package", "Description", "Skills"],
+              "rows": [
+                ["Traveller Skills Package", "This is an all-round skill package, good for a campaign where the Travellers are trading one week and blowing things up the next.", "Deception 1, Electronics 1, Gun Combat 1, Gunner 1, Medic 1, Persuade 1, Pilot 1, Stealth 1"],
+                ["Trader Skills Package", "This skills package is for campaigns where trading and commerce are the primary activities of the Travellers.", "Advocate 1, Astrogation 1, Broker 1, Diplomat 1, Electronics 1, Medic 1, Pilot 1, Streetwise 1"],
+                ["Explorer Skills Package", "For campaigns where the Travellers are operating on the fringe of Charted Space, dealing with new worlds and ancient relics.", "Astrogation 1, Electronics 1, Gun Combat 1, Medic 1, Pilot 1, Recon 1, Stealth 1, Survival 1"],
+                ["Investigator Skills Package", "For campaigns centring on solving crimes and investigating mysteries.", "Admin 1, Advocate 1, Deception 1, Electronics 1, Gun Combat 1, Investigate 1, Persuade 1, Stealth 1, Streetwise 1"],
+                ["Mercenary Skills Package", "This skills package focuses on ground combat and is aimed at combat-heavy games.", "Electronics 1, Medic 1, Leadership 1, Heavy Weapons 1, Gun Combat 1, Gun Combat 1, Stealth 1, Recon 1"],
+                ["Starship Skills Package", "This is for campaigns where the Travellers will spend almost all their time on spacecraft.", "Astrogation 1, Electronics 1, Engineer 1, Gunner 1, Mechanic 1, Medic 1, Pilot 1, Tactics (naval) 1"],
+                ["Diplomat Skills Package", "For campaigns where the Travellers are government operatives and ambassadors.", "Admin 1, Advocate 1, Deception 1, Diplomat 1, Electronics 1, Persuade 1, Stealth 1, Streetwise 1"],
+                ["Criminal Skills Package", "For campaigns involving crime and elaborate heists.", "Broker 1, Deception 1, Electronics 1, Medic 1, Persuade 1, Pilot 1, Stealth 1, Streetwise 1"]
+              ]
+            },
+            "Medical Debt: After you have finished creating your Traveller, but before the campaign begins, you must pay any outstanding costs from medical care or anagathic drugs out of your Benefits. Any debt left is hanging over you at the start of the game and you can be sure it will be collected, likely with interest.",
+            "Why Are You Travelling?: The final step of creation is to choose your Traveller's initial goal – why are they travelling? The lure of the unknown? The chance to strike it rich? Running from their past? Loyalty to another Traveller? At this stage of creation, you have guided your Traveller from their teenage years to the present day. Who are they? How has their past shaped their beliefs? What cause are they willing to fight for? Do they have any odd tics or habits? What do they want?",
+            {
+              "type": "inset",
+              "name": "Prisoner Careers",
+              "page": 52,
+              "entries": [
+                "The Prisoner is a special career that Travellers cannot enter voluntarily. Instead, they may be forced to spend time in this career through various events in other careers. A Traveller is free to pick a new assignment in the career every term.",
+                "Leaving the Prisoner Career: A Traveller may not normally leave or be ejected from this career – not even Mishaps will force them to leave. Instead, they have a value called a Parole Threshold. At the end of each term in the prisoner career, if the Traveller's advancement roll is greater than their Parole Threshold, it means their prison sentence has come to an end and they leave this career. Otherwise, they may not leave this career and must continue in it for another term.",
+                "A Traveller's Parole Threshold starts at 1D+2. A Traveller's Parole Threshold can never go above 12.",
+                "Anagathics: Travellers may not use Anagathics in prison."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Aliens & Post-Career Education",
+          "page": 52,
+          "entries": [
+            "Up to now, we have only considered human Travellers. However, many Traveller universes also contain numerous non-human sophonts – aliens. Other universes will detail the aliens that can be Travellers and the Aliens of Charted Space books add more but, to get you started, here are two commonly found in the Third Imperium; the {@species Aslan} and {@species Vargr}.",
+            "Creating Alien Travellers: Alien Travellers are created in the same way as humans but with the following two differences. Aliens have modifiers applied to some of their characteristics as soon as they are rolled. This may take them above the normal maximum of 15 but cannot take a characteristic to less than 1. Aliens have traits, or special rules, that mark them as different. Both of these are detailed for each alien species in their descriptions.",
+            "You can find out more on playing aliens in the Aliens of Charted Space books but presented here are everything you need to create Aslan and Vargr Travellers in the Third Imperium. It should be noted that while aliens have their own cultures and societies that can powerfully affect their career choices (some aliens even have their own unique careers), those created with this book are assumed to have grown up within the Third Imperium itself, among humans and adopting human ways, and so they use the same careers detailed in this chapter.",
+            "Post Career Education: Once a Traveller leaves their career and begins to wander the stars, they will have every opportunity for adventure and excitement. All these possibilities may leave the Traveller thinking they are not adequately prepared for this life and the idea of continuing their education may come to mind. Education in the far future is accessible to everyone and ranges from finding teachers in remote star systems who grant secret knowledge, to a plethora of distance learning courses that Travellers can diligently follow to increase their skills and abilities. This is all handled by training, which gives a Traveller the opportunity to increase existing skills and learn new ones.",
+            "Training: In order to train for a new skill, or improve an existing one, a Traveller must commit to a Study Period. A Study Period is equal to eight weeks (or two months) of study and practice. These weeks within a Study Period need not be consecutive but each week must be fully dedicated to study with at least eight hours per day spent learning and practicing. If this cannot be achieved, if the Traveller is interrupted on the third day of a week and must perform a task for a patron, for example, then any training performed that week is wasted. Make a note for every week of training that is completed – an area for this has been set aside on the Traveller character sheet. Once eight weeks of training and learning have been accumulated, over any length of total time, a Study Period has been completed. At this point, the Traveller must succeed at an Average (8+) EDU check. Success indicates the Traveller has learned something and if they were attempting to learn a brand new skill at level 0, they can now add that to their character sheet. Failure indicates the Traveller has learned nothing new or useful but may try again after another successful Study Period. To improve skills to the next higher level, the Traveller must accumulate a number of successful Study Periods equal to the level of skill they are trying to reach. For example, if a Traveller had Electronics (computers) 1 and was trying to learn Electronics (computers) 2, this would require two successful Study Periods.",
+            "Many Travellers take the opportunity of week-long jump travel to study, learning new skills during what might otherwise be a dull journey. It is important to note that failing a Study Period does not necessarily mean the Traveller has not understood the study materials, just that they failed to get anything useful out of them. A Traveller failing their EDU check while studying Science (physics) during jump travel, for example, might find the captain of the ship is constantly ordering them to clean the cargo deck, they might be distracted by a hobby or new vid show, or they might just be spending their time sitting in their bunk eating Sugary Puff sandwiches while reading What Space Bike? Magazine when they really should be studying...",
+            "Limitations: Remember, your Traveller may have a maximum number of skill levels equal to three times their combined INT and EDU score. If they already have this many skills after leaving a career, any additional skills may only be learned to level 0.",
+            "Exceptions: The Jack-of-all-Trades skill may never be learned or improved. The Athletics skill may be learned or improved but does not use EDU. Instead, use the appropriate physical characteristics (STR, DEX or END). Any physical characteristic can be used to gain Athletics 0."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "name": "Skills and Tasks",
+      "id": "ch-03",
+      "page": 58,
+      "entries": [
+        "Every Traveller will acquire a variety of skills during creation that will indicate the tasks they perform well.",
+        {
+          "type": "list",
+          "items": [
+            "If a Traveller has no level in a skill at all, then they are untrained and will suffer DM-3 when trying to use that skill.",
+            "If a Traveller has zero level in a skill (Skill 0), then they are competent in using that skill but have probably had little experience in actually using it. They do not get any bonus from their skill level but at least avoid the penalty for being untrained.",
+            "If a Traveller has one or more levels in a skill (Skill 1, Skill 2, and so on.) then they are trained in that skill. Each level represents several years of experience using that skill and grants DM+1 per level to all skill checks using that skill. A Traveller with level 2–3 in a skill is a skilled professional in that field. A Traveller with level 4 or 5 is probably both well-respected and well-known in their field."
+          ]
+        },
+        "For example, a Traveller with Medic 1 may be a paramedic or nurse, while another Traveller with Medic 2 might be a doctor. If a Traveller had Medic 3, they would likely be a very well-regarded doctor with many years of practice under their belt. A Traveller with Medic 4 or 5 would be at least world-renowned and may well be known across several star systems for their expertise.",
+        {
+          "type": "entries",
+          "name": "Specialties & Task Checks",
+          "page": 58,
+          "entries": [
+            "Some skills have specialities – specialised, more focused forms of that skill. A Traveller picks a speciality when they gain level 1 in a skill that has two or more specialities.",
+            "For example, a Traveller might have Engineer 0, allowing them to make Engineer skill checks without the unskilled penalty. They might then gain a level in Engineer, at which point they would need to choose a speciality. For Engineer, this is a choice between j-drive, m-drive, power plant and life support. If they choose j-drive, they would record this on their character sheet as Engineer (j-drive) 1. They would then make all Engineer checks involving jump drives at DM+1 but would still make all other Engineer checks at DM+0 (in other words, with no penalty). A Traveller can have multiple specialities in a skill – they might have Engineer (j-drive) 1 and Engineer (power plant) 2. They would therefore make checks related to jump drives with DM+1, checks related to power plants with DM+2 and all other Engineer checks with DM+0.",
+            "Task Checks: Most actions undertaken by Travellers do not require a skill check. A Traveller does not have to make an Athletics check to run through a forest or Electronics (computers) to access information from their ship's library. Some actions will require the Traveller to have a particular skill but will still not require a check. A Traveller with Flyer 0, for example, can fly an air/raft under normal conditions without having to make a check.",
+            "The referee should only call for checks when: The Travellers are in danger; The task is especially difficult or hazardous; The Travellers are under the pressure of time; Success or failure is especially important or interesting.",
+            "Making Checks: To make a check, the Traveller rolls 2D and includes any appropriate Dice Modifiers (DM). If the total is 8 or more, the Traveller succeeds. The most common forms of task checks are characteristic checks and skill checks.",
+            "Characteristic Checks: The Traveller adds their characteristic DM. For example: When forcing open a sealed door on a derelict ship, a Traveller would use their STR Dice Modifier; When balancing on a narrow beam, a Traveller would use their DEX Dice Modifier; When trying to endure a long trek through the desert, a Traveller would use their END Dice Modifier; When trying to decipher an alien puzzle-box, a Traveller uses their INT Dice Modifier; When attempting to remember some trivia or piece of common knowledge, a Traveller uses their EDU Dice Modifier; When trying to impress a guard with their wealth or position, a Traveller uses their SOC Dice Modifier.",
+            "Skill Checks: For a skill check, the Traveller adds both their skill level and, if appropriate, a characteristic DM. The combination of skill and characteristic varies depending on the situation, as chosen by the referee. If a Traveller does not have any levels in a skill used in a check, they suffer DM-3 on the check for being unskilled. To summarise: To make a normal (Average) skill check, a Traveller rolls 2D + Skill Level + Characteristic DM + any other relevant DMs and must get a total of 8 or more to succeed.",
+            "For example, Kathya (DEX 10, Stealth 0), Erik (DEX 6, Stealth 2) and Morn (DEX 12, no Stealth) are all trying to sneak down a corridor. Kathya has DEX DM+1 and while she gets no DM from only having Stealth 0, she at least avoids the unskilled penalty. Her final modifier is DM+1; she rolls 2D+1 and tries to get 8 or more. Erik has DEX DM+0 but has Stealth 2. His final modifier is DM+2; he rolls 2D+2 and tries to get 8 or more. Morn is more dexterous than either of his companions, with his DEX DM+2. However, he has no Stealth skill at all and so suffers DM-3 for being unskilled. His final modifier is DM-1, so he rolls 2D-1 and tries to get 8 or more.",
+            {
+              "type": "inset",
+              "name": "Calling for Task Checks & Which Characteristic?",
+              "page": 60,
+              "entries": [
+                "Often, if the Travellers have the requisite skills the referee can just assume they succeed. For example, if the Travellers are trying to find an informant in a city you could keep calling for Streetwise or Carouse checks until they succeed but that is dull; you will just have the Traveller rolling dice until they can move on. However, if failure carries a consequence – say, a failed check will result in the Travellers picking up a false rumour – then it is a good time to call for a skill check.",
+                "Which Characteristic?: The characteristic that applies to a skill check will be obvious in most cases – balancing atop a wall is blatantly a DEX-based check, while using brute force to disable a mechanism is governed by STR. The main area of overlap is between INT and EDU. The former covers inspiration, improvisation and pure reasoning, while the latter is for trained responses and known solutions. For example, a brilliant but unschooled mechanic might fix a ship using Engineer and INT, while a trained mechanic might follow the procedure in the book using Engineer and EDU. Some checks can be attempted with either characteristic but no amount of EDU will help you deal with a totally unfamiliar problem and no amount of INT will let a Traveller know some piece of trivia or technical information unless they learned it beforehand."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Task Difficulties, Boon/Bane, Effect, Opposed Checks, Timeframes & Task Chains",
+          "page": 60,
+          "entries": [
+            "Some tasks are easier or harder to complete than others and so far we have just looked at Average checks that need 8+ to succeed. When the referee decides a task should be either easier or harder, they may change the target number needed for the check.",
+            {
+              "type": "table",
+              "caption": "Task Difficulty",
+              "colLabels": ["Difficulty", "Target Number"],
+              "rows": [
+                ["Simple", "2+"],
+                ["Easy", "4+"],
+                ["Routine", "6+"],
+                ["Average", "8+"],
+                ["Difficult", "10+"],
+                ["Very Difficult", "12+"],
+                ["Formidable", "14+"],
+                ["Impossible", "16+"]
+              ]
+            },
+            "Note that if no difficulty is listed for a check, you can always assume it is Average (8+).",
+            "Boon and Bane: If a Traveller has help, such as good tools, competent aids or other beneficial circumstances, they receive a Boon. This means they roll an extra dice during a check and discard the lowest. If a Traveller is hindered in a check, such as with poor tools, a dimly lit environment or other negative circumstances, they receive a Bane. This means they roll an extra dice during a check and discard the highest. A Traveller can only be under the influence of one Boon or Bane during any one check. If they receive both a Boon and a Bane for the same check, they cancel out and no extra dice are rolled. At the same time, if they receive multiple Boons or Banes, they will only be subject to one.",
+            "Effect: For most situations, the only thing that needs to be determined is whether or not the Traveller succeeds. If the Traveller's total throw after applying all Dice Modifiers equals or exceeds the target difficulty (eight or more for an Average check), they succeed. If it is less, they fail. Often, however, it is important to know how well the Traveller did – or how bad. To do this, subtract the target number from the dice roll of the check, including any modifiers. This margin of success (or failure) is the Effect that can be consulted on the Effect Results table. This is also used in combat to calculate damage (see below).",
+            {
+              "type": "table",
+              "caption": "Effect Results",
+              "colLabels": ["Effect", "Success or Failure"],
+              "rows": [
+                ["-6 or less", "Exceptional Failure: The Traveller failed as completely as it is possible to fail. Anything that can go wrong goes wrong. If attempting to repair a device, the device is further damaged or even destroyed. In a social situation, the Traveller gets into further trouble."],
+                ["-2 to -5", "Average Failure: The Traveller has failed the task."],
+                ["-1", "Marginal Failure: The Traveller has almost succeeded and the referee may permit them to scrape a success if they take a significant consequence. A Traveller trying to jump across a chasm hangs onto the far side by their fingernails but can only pull themselves up if they drop their backpack. A Traveller trying to land a ship can bring it down safely but the ship may never fly again. A Traveller hacking a computer gets in but the security programs can trace their location."],
+                ["0", "Marginal Success: The Traveller barely succeeds at the task and may have to accept a condition on their success. They fix the engine but it will overheat. They find a buyer for the goods but the buyer is an untrustworthy criminal."],
+                ["1 to 5", "Average Success: The Traveller succeeds normally."],
+                ["6 or more", "Exceptional Success: The Traveller succeeds in an impressive and elegant fashion."]
+              ]
+            },
+            "Opposed Checks: If two or more Travellers are opposing one another directly in a task or if a Traveller is directly opposing another character, an opposed check is made. Both Travellers or characters make their task checks as normal, with the winner being the one with the highest Effect. In the case of a draw, the two opponents are locked into standstill with neither gaining an advantage – they may try again or events may overtake them rendering the opposed check meaningless.",
+            "Multiple Tasks: A Traveller can try to do two or more things at once, like firing a spacecraft's weapons while also flying, or disarming a bomb while hiding from guards. For every extra thing the Traveller is doing, the level of difficulty for each task is made one level harder. So, an Easy task becomes Routine, while a Very Difficult task becomes Formidable.",
+            "Timeframes: Each task has a random timeframe of one to six time units. The unit depends on the task – shooting someone or throwing a punch takes 1D seconds, while prepping an air/raft for flight might take 1D minutes, looking for rumours on the street might take 1D hours and repairing a damaged component on a ship might take 1D x 10 hours.",
+            {
+              "type": "table",
+              "caption": "Timeframes",
+              "colLabels": ["Timeframe", "Increment", "Example Action"],
+              "rows": [
+                ["1D Seconds", "One second", "Shooting, punching, jumping"],
+                ["1D Combat Rounds", "Combat round (six seconds)", "Hurrying a maths problem"],
+                ["1D x 10 Seconds", "Ten seconds", "Rerouting power, opening a comms channel"],
+                ["1D Minutes", "One minute", "Applying first aid, basic technical tasks"],
+                ["1D x 10 Minutes", "Ten minutes", "More complex technical tasks, searching an area thoroughly"],
+                ["1D Hours", "One hour", "Building a shelter, moving through the wilderness"],
+                ["1D x 4 Hours", "Four hours", "Researching a problem"],
+                ["1D x 10 Hours", "Ten hours", "Repairing a damaged ship"],
+                ["1D Days", "One day", "Combing a city for a missing person"]
+              ]
+            },
+            "Going Faster or Slower: You can choose, before you roll, to move up or down one level on the Timeframes table. Moving up (reducing the time increment) inflicts DM-2 on your check; moving down and increasing the time taken gives you DM+2 on your check. You can only move a time increment one level in this way.",
+            "Task Chains: Often, Travellers will find themselves performing a series of interlinked tasks or working as a group. When tasks are linked together like this they are called task chains and the result of one check can give a DM to the next – for better or worse. The DM gleaned from one check and then applied to the next is shown on the Task Chain table.",
+            {
+              "type": "table",
+              "caption": "Task Chain",
+              "colLabels": ["Previous Check", "DM to Current Check"],
+              "rows": [
+                ["Failed With Effect -6 or less", "-3"],
+                ["Failed With Effect -2 to -5", "-2"],
+                ["Failed With Effect -1", "-1"],
+                ["Succeeded With Effect 0", "+1"],
+                ["Succeeded With Effect 1 to 5", "+2"],
+                ["Succeeded With Effect 6 or more", "+3"]
+              ]
+            },
+            "Working Together: Task chains usually assume that while Travellers are working together, they are waiting for the results of one check in order to affect the next. However, there will be times when Travellers are working at the same time on exactly the same task and will wish to combine their efforts. In these situations, the task chain rules can still be used but with one Traveller making the 'final' check and the others making checks to add task chain modifiers.",
+            {
+              "type": "inset",
+              "name": "Difficulty, Boon/Bane and DMs",
+              "page": 64,
+              "entries": [
+                "There are three factors that can affect a check in Traveller; Task Difficulty, Boons and Banes, and Dice Modifiers. However, all three are used in very specific circumstances and referees should use the following principles when applying them.",
+                "Difficulty: Before any other factors are taken into account, the referee should set the difficulty of a task, based on how hard they believe the task should be without any exterior effects. For example, making a phone call is a Simple task and remains so, even if a Traveller is hanging upside down from a spacecraft flying through a storm.",
+                "Dice Modifiers: In general, these should be regarded as being 'hard-wired' into the rules and only applied if they are listed in a Traveller rulebook or supplement.",
+                "Boon and Bane: If an exterior factor is influencing the task, for better or worse, then a Boon or Bane is applied to the check. Making a phone call while hanging upside down from a spacecraft is a good example of a Bane being applied. Boons and Banes are applied only at the prerogative of the referee and will never appear within any rulebook or published adventure. They are intended to be used on the fly to quickly provide an advantage or disadvantage to Travellers.",
+                "In the vast majority of cases, a referee simply need set a Task Difficulty and then decide whether a Boon or Bane need be applied. Any necessary Dice Modifiers will be suggested by the rules."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Skill Descriptions",
+          "page": 64,
+          "entries": [
+            "Each Skill is described using its Description, Specialities (if any), and Common Checks. Browse every full skill entry in the Skills tab:",
+            {
+              "type": "list",
+              "items": [
+                "{@skill Admin}, {@skill Advocate}, {@skill Animals}, {@skill Art}, {@skill Astrogation}, {@skill Athletics}",
+                "{@skill Broker}, {@skill Carouse}, {@skill Deception}, {@skill Diplomat}, {@skill Drive}, {@skill Electronics}",
+                "{@skill Engineer}, {@skill Explosives}, {@skill Flyer}, {@skill Gambler}, {@skill Gunner}, {@skill Gun Combat}",
+                "{@skill Heavy Weapons}, {@skill Investigate}, {@skill Jack-of-All-Trades}, {@skill Language}, {@skill Leadership}, {@skill Mechanic}",
+                "{@skill Medic}, {@skill Melee}, {@skill Navigation}, {@skill Persuade}, {@skill Pilot}, {@skill Profession}",
+                "{@skill Recon}, {@skill Science}, {@skill Seafarer}, {@skill Stealth}, {@skill Steward}, {@skill Streetwise}",
+                "{@skill Survival}, {@skill Tactics}, {@skill Vacc Suit}"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "name": "Combat",
+      "id": "ch-04",
+      "page": 73,
+      "entries": [
+        "As the Travellers journey through the cities and wilds of worlds they visit, they will encounter both sophonts and beasts. While battle involving high-powered technological weaponry is often best avoided, at times the only way encounters can be dealt with is by force. Combat in Traveller is designed to be deadly, especially if there is a gap in technology between combatants.",
+        "The combat system is based on the skill system. Firing a gun, swinging a sword or ordering troops into battle are all skill checks; respectively, Gun Combat, Melee and Leadership checks. The main difference between combat and a regular skill check is that timing and situational awareness play a much bigger part in combat. Travellers will have to move between cover and avoid being hit by the lethal weaponry common on the battlefields of the far future.",
+        "Firing a gun, swinging a sword or throwing a grenade are all combat actions but a combat action need not be an attack – jamming communications, giving orders or applying first aid are also combat actions.",
+        {
+          "type": "entries",
+          "name": "Initiative & The Combat Round",
+          "page": 73,
+          "entries": [
+            "Initiative: At the start of any combat, every Traveller makes either a DEX or INT check (it pays to be quick of the hand or quick of the mind). The Effect of this check is their Initiative for the duration of the combat and will reflect when they get to act in a combat round. Those with higher Initiatives act quicker than those with lower Effects. Travellers may freely delay their action until later in the turn. The Initiative check simply indicates the first opportunity to act.",
+            "Opposing Forces: If they so wish, the referee may make just one DEX or INT check for all of the forces under their control, using the highest DEX or INT score of the characters they control. This will speed up the game a great deal, especially if there are many characters fighting the Travellers.",
+            "Ambushes: With high-powered weaponry routinely available in Traveller, victory in battle will often go to the side that has managed to surprise or ambush its enemy. If one side is aware of the presence of the other but the other is unaware that they are nearby, then an ambush has taken place. The side that is aware that combat is about to begin gains DM+6 to its Initiative check for the first round only. The side that is not aware it is about to be attacked suffers DM-6 for the first round only.",
+            "Tactics: So long as they are not surprised, one Traveller (or character under the referee's control) may make a Tactics check at the start of a combat. The Effect of this check is then applied to the Initiative of everyone on the same side.",
+            "Maps: The referee may prepare detailed maps or even models of battlefields and encounter areas or just use sketch maps or descriptions. However, in most simple firefights, you should find this is not necessary. Traveller uses a scale of 1.5 metres per map square or hex for personal combat. In most combats, the combatants begin at Medium range. See page 74 for more details about range.",
+            "The Combat Round: Each combat round lasts around six seconds of game time. In each combat round, each Traveller may perform a Minor Action and a Significant Action. Travellers take these actions in Initiative order, starting with those who rolled the highest Initiative check. If two or more Travellers are acting on the same Initiative order, the one with the highest DEX score will go first. If they are still tied, they will act simultaneously. When it is a Traveller's turn to act, they take both their Minor and Significant Actions at the same time before play moves onto another Traveller.",
+            "Once every Traveller has had a chance to act the combat round is over and a new combat round begins. Every Traveller retains the same Initiative score for every combat round.",
+            {
+              "type": "inset",
+              "name": "Action Summary",
+              "page": 74,
+              "entries": [
+                "In every round a Traveller can... Perform one Significant Action and one Minor Action. Or Perform up to three Minor Actions.",
+                "They may also... Perform any number of Reactions. Perform any number of Free Actions (although the referee is free to impose a limit according to circumstances)."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Significant, Minor, Free & Extended Actions",
+          "page": 74,
+          "entries": [
+            "Attack: The most common Significant Action used in combat is to attack. An attack is an attempt to damage or injure an enemy with either a melee or ranged weapon, such as a knife or a rifle. The Traveller declares they are going to attack and selects a target. The target may then choose a Reaction. The Traveller then makes an appropriate skill check and, as normal for any Average skill check, if they score 8+, the attack is successful and damage is dealt to the target (see Damage on page 77).",
+            "Melee Attack: 2D + Melee (appropriate speciality) + STR or DEX DM.",
+            "Ranged Attack: 2D + Gun Combat (appropriate speciality) + DEX DM. Some ranged weapons will use a skill other than Gun Combat. A rocket launcher, for example, will use Heavy Weapons (portable), while grenades and any other weapons that are thrown will use Athletics (dexterity). When using weapons of this nature, simply substitute Gun Combat with the appropriate skill.",
+            {
+              "type": "table",
+              "caption": "Common Modifiers",
+              "colLabels": ["Bonuses", "DM", "Penalties", "DM"],
+              "rows": [
+                ["Aiming", "+1 per action spent Aiming", "Fast Moving Target", "-1 for every full 10 metres of target movement relative to the attacker"],
+                ["Laser Sight", "+1 if Aiming", "Long Range", "-2"],
+                ["Short Range", "+1", "Extreme Range", "-4"],
+                ["—", "—", "Target in Cover", "-2"],
+                ["—", "—", "Prone Target", "-1"]
+              ]
+            },
+            "Leadership: The Traveller can pass orders, commands and suggestions to comrades fighting on the same side. To do this, the Traveller makes a Leadership check (INT, EDU or SOC). The Effect of this check is the number of bonuses (each equal to DM+1) the Traveller can give to any skill checks, including attack rolls, to other Travellers on the same side. The Traveller must be able to freely communicate to another Traveller in order to grant a bonus and no Traveller can benefit from more than one DM+1 bonus for any single check. However, bad leadership can end a battle quicker than good leadership can win one. If the Effect of the Leadership check is negative, the opposing side may inflict a number of penalties equal to the Effect to combatants on the Traveller's side. Each penalty is equal to DM-1 and is applied in the same way as the bonuses for good leadership.",
+            "Minor Actions: Instead of performing a Significant Action, a Traveller may instead perform two Minor Actions in its place, giving them a total of three Minor Actions in that combat round (the two from the Significant Action, plus the one Minor Action they receive every round anyway).",
+            "Miscellaneous Significant Actions: Applying first aid to a wounded comrade; Trying to bypass a security system to gain access to a bunker; Using a psionic talent; Get into a crew position in a vehicle; Calling in an ortillery strike.",
+            "Aiming: A Traveller who spends a Minor Action aiming at a target will receive DM+1 to their next ranged attack on the target, so long as they do nothing else but aim. A Traveller may use consecutive Minor Actions to aim, gaining a maximum of DM+6 to an attack if they are able to spend six consecutive Minor Actions aiming at the same target while doing nothing else.",
+            "Changing Stance: A Traveller may stand, crouch or lie prone as a Minor Action.",
+            "Drawing/Reloading: Most weapons require a Minor Action to draw or otherwise make ready for combat and a Minor Action to reload once they have run out of ammunition. If a weapon requires a longer time for either, this will be noted in its description.",
+            "Movement: The Traveller may move a number of metres up to their Movement score (for humans and most humanoid Travellers, this will be six metres) for each Minor Action. Difficult terrain, such as ruins or mud will halve a Traveller's Movement. Being prone will quarter a Traveller's Movement score. Some aliens and animals have different Movement scores and this will be noted in their descriptions.",
+            "Miscellaneous Minor Actions: Spotting a good sniping position; Identifying equipment used by an enemy; Picking something off the ground or nearby surface.",
+            "Free Actions: These are actions that can be accomplished so quickly that they do not even warrant a Minor Action. This includes shouting a warning or pushing a button, for example. A Traveller may perform as many Free Actions in a combat round as they wish, although the referee is free to impose a limit if they decide the Traveller is attempting to do too much.",
+            "Extended Actions: When performing a skill check that will take longer than a combat round, roll for a suitable timeframe, as shown on page 62. This will indicate how long it will take to complete the skill check. Note that a Traveller can sometimes opt to go faster or slower on such a check as also shown on the same page. If a Traveller sustains damage while performing an Extended Action, they must make an immediate check with the skill they are currently using, with the amount of damage sustained as a negative DM. If they fail the skill check, this round's work will not count towards the completion of the task. Failure with an Effect of -6 or less will ruin the task completely and the Traveller will have to start again from scratch."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Reactions, Melee Attacks, Weapons & Damage",
+          "page": 75,
+          "entries": [
+            "Reactions: A Traveller who is about to be attacked can react, either dodging a shot or parrying a blow. This is called a Reaction and a Traveller can perform an unlimited amount of Reactions in every combat round. However, every time a Traveller performs a Reaction, they will suffer DM-1 on their next set of actions.",
+            "Dodging: A Traveller who is dodging will inflict a penalty equal to their DEX DM or Athletics (dexterity), whichever is higher, to their attacker's attack roll. Every attack must be dodged separately, so if a Traveller is shot at by two enemies in the same round, they can dodge both but will suffer DM-2 on their next actions. Both ranged and melee attacks may be dodged.",
+            "Diving for Cover: This is similar to dodging but instead of just ducking down or away from an attack, a Traveller will be throwing themselves to the ground, hopefully behind something solid. A Traveller may only dive for cover from ranged attacks. A Traveller diving for cover will inflict a DM-2 on the attack roll of every attacker who targets them in this combat round and may get a bonus to Protection. They may dive behind any object within 1.5 metres of their current position. If there is no suitable cover nearby, the Traveller only inflicts DM-1 on any attack rolls made against them, for being a prone target. However, a Traveller diving for cover will forgo their next actions completely – they are too busy trying to avoid being hurt!",
+            "Parrying: A Traveller in close combat may attempt to parry an opponent's melee attack as a Reaction. In so doing, they will inflict their Melee skill as a negative DM to the attacker's attack roll.",
+            "Melee Attacks (Close Combat): When a Traveller is within two metres of an enemy, they are said to be locked in close combat. At this very short range, certain rules apply: Melee attacks may be made; Neither the Traveller nor their enemy may attack any other target other than those they are in close combat with; Only single-handed ranged weapons, such as pistols, may make ranged attacks against a target in close combat (note that a pistol can be parried in close combat, representing the weapon getting knocked aside); Larger weapons, such as rifles, may only be used as clubs (see page 125); If one combatant moves while locked in close combat, their enemy may make an immediate (and 'free') attack with DM+2 to the attack roll.",
+            "Weapons & Range: Short Range: If a target lies within one quarter of a weapon's Range score, the attacker will gain DM+1 to all attack rolls made with it as they will be within the weapon's Short Range. Long Range: If a target is beyond the weapon's Range but less than twice the Range away, it is at Long Range (DM-2). Extreme Range: If a target is beyond the weapon's Long Range but less than four times the Range away, it is at Extreme Range (DM-4). Note that unless a weapon has the Scope trait (see page 79), all attacks made at a range greater than 100 metres are automatically considered to be Extreme Range (300 metres in a no-stress environment).",
+            "Damage: Each weapon in Traveller lists the damage it inflicts as a number of dice. Upon a successful attack, damage is rolled for, with the Effect of the attack roll added to the total. Damage is initially applied to a target's END. If a target is reduced to 0 END, then any excess damage is deducted from either the target's STR or DEX (target's choice of which). If either STR or DEX are reduced to 0, the Traveller becomes unconscious and any further damage is deducted from the remaining physical characteristic. If all three physical characteristics (STR, DEX and END) are reduced to 0, the Traveller has been killed. When characteristics have been eroded by damage, their DMs should be recalculated and the impaired DM used until the damage is healed.",
+            "Melee Attack Damage: When a melee attack is successful, the attacker adds their STR DM to the damage rolled for the weapon, in addition to the Effect of the attack roll. Bigger things hit harder!",
+            "Armour: Armour reduces the damage sustained in an attack by the value of its Protection score. An attack with Effect 6+ always inflicts at least one point of damage, regardless of the actual damage rolled or the Protection score. Some weapons have the AP, or Armour Piercing, trait. These weapons ignore an amount of Armour equal to their AP score.",
+            "Cover & Hiding: A Traveller using cover to shield themselves while engaging in combat inflicts DM-2 against all ranged attacks made against them. If a Traveller is able to position themselves completely in cover so the enemy cannot see them, and chooses not to make any attacks, they can hide. However, if an enemy is aware of the Traveller's presence, they can still be attacked. The Traveller gains all the benefits of cover but also gains a bonus to their armour's Protection (Vegetation +2, Tree Trunk +6, Stone Wall +8, Civilian Vehicle +10, Armoured Vehicle +15, Fortifications +20).",
+            "Destructive Weapons: A Destructive weapon is noted in its Damage score with two Ds (for example, Damage 3DD). A Destructive weapon multiplies the total rolled for Damage by 10.",
+            "Grappling: To grapple an enemy, the Traveller makes an opposed Melee (unarmed) check with their target, each using either STR or DEX DM. The winner of this check may choose to: Force an opponent prone on the ground; Disarm an opponent (if Effect is 6+, may take weapon); Throw an opponent 1D metres causing 1D damage (ends grapple); Inflict damage equal to 2 + Effect (ignores armour); Inflict damage using a pistol or small blade-sized weapon; Escape and move away (ends grapple); Drag opponent up to three metres; Continue the grapple with no other effect. While involved in a grapple, the Traveller may not perform any Significant or Minor Action except to make opposed Melee (unarmed) checks.",
+            "Dual Weapons: If a Traveller is using two single-handed weapons at the same time, they may attack with both in the same combat round. However, they may not aim with either and will suffer DM-2 to the attack rolls of both. This penalty will not apply if the Traveller is carrying two weapons but only attacks with one."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Weapon Traits",
+          "page": 79,
+          "entries": [
+            "AP X: This weapon has the ability to punch through armour through the use of specially shaped ammunition or high technology. It will ignore an amount of Protection equal to the AP score listed. Spacecraft scale targets (see page 167) ignore the AP trait unless the weapon making the attack is also Spacecraft scale.",
+            "Auto X: These weapons fire multiple rounds with every pull of the trigger, filling the air with a hail of fire. A weapon with the Auto trait can make attacks in three fire modes: single (normal rules), burst (add Auto score to damage, uses Auto score rounds), and full auto (make attacks equal to Auto score against targets within 6m, uses 3x Auto score rounds). Attacks using the Auto trait lose any benefits gained from aiming. A weapon cannot use the Auto trait in the same action as the Scope trait or an aiming action.",
+            "Blast X: Upon a successful attack, damage is rolled against every target within the weapon's Blast score in metres. Dodge Reactions may not be made against a Blast weapon but targets may dive for cover. Cover may be taken advantage of if it lies between a target and the centre of the weapon's Blast.",
+            "Bulky: A Traveller using a Bulky weapon must have STR 9 or higher to use it without penalty. Otherwise, all attack rolls will have a negative DM equal to the difference between their STR DM and +1.",
+            "Radiation: When a Radiation weapon is fired, the target will receive 2D x 20 rads (see page 81), multiplied by three for Spacecraft scale weapons (so, they deal 2D x 60 rads). If the Radiation weapon is Destructive, every target within 10 metres will also receive 2D x 20 rads.",
+            "Scope: A weapon with the Scope trait ignores the rule that limits all attacks made at a range greater than 100 metres are automatically treated as being at Extreme range, so long as the Traveller aims before shooting.",
+            "Smart: They gain a DM to their attack rolls equal to the difference between their TL and that of the target (usually their armour or vehicle, although Smart weapons can also home in on communications devices, computers and weapons). This DM will be a minimum of DM+1 and a maximum of DM+6.",
+            "Stun: These weapons are designed to deal non-lethal damage, incapacitating a living target rather than killing it. Damage is only deducted from END, taking into account any Protection. If the target's END is reduced to 0, the target will be incapacitated and unable to perform any actions for a number of rounds by which the damage exceeded their END. Damage received from Stun weapons is completely healed by one hour of rest.",
+            "Very Bulky: A Traveller using a Very Bulky weapon must have STR 12 or higher to use it without penalty. Otherwise, all attack rolls will have a negative DM equal to the difference between their STR DM and +2.",
+            "Zero-G: This weapon has little or no recoil, allowing it to be used in low or zero gravity situations without requiring an Athletics (dexterity) check."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "name": "Encounters and Dangers",
+      "id": "ch-05",
+      "page": 80,
+      "entries": [
+        "When adventuring through the universe, a Traveller has a great deal more to be worried about than finding themselves in the middle of a battle. This chapter covers the dangers and hazards that can be found among the stars and how Travellers can avoid them.",
+        {
+          "type": "entries",
+          "name": "Environmental Dangers & Hazards",
+          "page": 80,
+          "entries": [
+            "Most life-bearing worlds feature biology completely incompatible with alien visitors, so Travellers are utterly unaffected by their native pathogens. The exceptions are typically planets where everything is inimical to human life. Alien diseases that affect humans are comparatively rare, most of which are mutations or engineered variants of diseases originally from Earth. Panacea drugs can help the immune system resist infection on unfamiliar worlds. Poisons are rarer but more dangerous – injecting an unfamiliar chemical into your bloodstream is never a good idea.",
+            "Diseases: Diseases reduce a Traveller's characteristics, starting with END. The Traveller must make a series of END checks to resist the effects of the disease. If the Traveller fails an END check, they take the listed damage and must make another END check a few hours or days later, depending on the Interval of the disease. Once an END check has been passed, the Traveller has fought off the disease. At the referee's discretion, some more tenacious diseases may require multiple successful checks to shake off.",
+            {
+              "type": "table",
+              "caption": "Diseases",
+              "colLabels": ["Disease", "END check Difficulty", "Damage", "Interval"],
+              "rows": [
+                ["Anthrax", "Very Difficult (12+)", "2D", "1D days"],
+                ["Biological Weapon", "Formidable (14+)", "3D", "1D hours"],
+                ["Pneumonia", "Average (8+)", "1D", "1D weeks"],
+                ["Regina Flu", "Routine (6+)", "1D-2", "1D days"]
+              ]
+            },
+            "Falling: A Traveller who falls on a 1-gravity world suffers 1D damage for every two metres they fall. High- or low-gravity worlds (see Gravity) will increase or decrease the damage by 1D for every four metres fallen. A Traveller who make a successful Athletics check can reduce the distance fallen for the purposes of calculating damage by a number of metres equal to the Effect of their check. Armour does not protect against damage sustained from falling.",
+            "Fatigue: A Traveller can become fatigued in several ways: After staying awake for a number of hours greater than their END + 18; After performing heavy labour for a number of hours greater than their END; After making a number of consecutive melee attacks greater than their END in a single combat. A fatigued Traveller suffers DM-2 to all checks until they rest. At the referee's discretion, continuing exhausting work while already fatigued can result in the Traveller falling unconscious. Various drugs and treatments can relieve fatigue.",
+            "Poisons: Poisons operate in the same way as diseases but generally work much faster and often have a wider range of effects.",
+            {
+              "type": "table",
+              "caption": "Poisons",
+              "colLabels": ["Poison", "END check Difficulty", "Damage", "Interval"],
+              "rows": [
+                ["Arsenic", "Difficult (10+)", "2D", "1D minutes"],
+                ["Tranq Gas", "Difficult (10+)", "Unconscious", "1D seconds"],
+                ["Neurotoxin", "Very Difficult (12+)", "1D INT", "1D seconds"]
+              ]
+            },
+            "Gravity: High Gravity: Environments that have a gravity of 1.4 G or more (typically worlds of Size 10) are classed as being High Gravity. Humans find high-gravity worlds unpleasant. Especially high-gravity worlds require the use of pressured or powered suits to support the human frame. Travellers on high-gravity worlds suffer DM-1 to all skill checks until they acclimatise, a process that takes 1D weeks. Travellers with the Athletics (strength) skill acclimatise within 1D days.",
+            "Low Gravity: Environments that have a gravity of 0.7 G or less (typically worlds of Size 6 or smaller) are classed as being Low Gravity. Travellers on low-gravity worlds suffer DM-1 to all physical skill checks until they acclimatise, a process which takes 1D weeks. Travellers with the Athletics (dexterity) skill acclimatise within 1D days.",
+            "Zero Gravity: A Traveller in a zero gravity situation suffers all the effects of Low Gravity (the world Size is assumed to be 0). In addition, they must be careful to watch for things that can affect their momentum – most notably, firing weapons that have recoil. Every time the Traveller uses a close combat weapon or any ranged weapon that does not have the Zero-G trait, they must make an Average (8+) Athletics (dexterity) check or not only automatically miss their target but start to spin helplessly out of control. A Traveller spinning out of control in zero gravity may regain control with an Average (8+) Athletics (dexterity) check.",
+            "Radiation: Radiation exposure is measured in rads. Once a Traveller has absorbed a certain number of rads, they will suffer the effects of radiation. Accumulated rads can only be removed by using anti-rad drugs. Vacc suits and other measures of protection reduce radiation exposure, as shown on page 102. The hull of a spacecraft decreases the radiation exposure of those inside by 500.",
+            {
+              "type": "table",
+              "caption": "Radiation Exposure",
+              "colLabels": ["Radiation Source", "Rads Received"],
+              "rows": [
+                ["Minor reactor leak", "2D/hour"],
+                ["Serious reactor leak", "2D/20 minutes"],
+                ["Minor solar flare", "1D x 100/hour"],
+                ["Major solar flare", "3D x 100/hour"],
+                ["Radiation weapon", "2D x 20 immediately"]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Radiation Effects",
+              "colLabels": ["Exposure", "Immediate Effects", "Cumulative Effects"],
+              "rows": [
+                ["50 rads or less", "None", "None"],
+                ["51–150 rads", "1D damage, Nausea (-1 to all checks until medical treatment received)", "None"],
+                ["151–300 rads", "2D damage", "-1 END permanently"],
+                ["301–500 rads", "4D damage, hair loss", "-2 END permanently"],
+                ["501–800 rads", "6D damage, sterile", "-3 END permanently"],
+                ["801 rads or more", "8D damage, internal bleeding", "-4 END permanently"]
+              ]
+            },
+            "Suffocation: A spacecraft or self-contained, sealed structure with power can usually sustain life support for one person per stateroom for one month comfortably, and for six months at a stretch (number of staterooms x 5,000 person/hours). Without power, this drops to two weeks at most. Without life support, a Traveller begins to suffocate, suffering 1D damage each minute. A Traveller who is utterly without air (such as one being smothered or strangled or who has been thrown out of an airlock) suffers 1D damage each round instead.",
+            "Temperature: Unusually hot or cold worlds can cause damage (starting with END) unless the Travellers are suitably protected. Temperatures are in Celsius.",
+            {
+              "type": "table",
+              "caption": "Temperature Table",
+              "colLabels": ["Heat", "Effect", "Cold", "Effect"],
+              "rows": [
+                ["50° (very hot desert)", "1D/hour", "-25° (Arctic)", "1D/hour"],
+                ["200° (~Mercury)", "1D/round", "-50° (~Mars)", "2D/hour"],
+                ["500° (~Venus)", "2D/round", "-200° (~Pluto)", "1D/round"],
+                ["Burning Torch", "1D/round", "Industrial Freezer", "1D/round"],
+                ["Welding Torch", "2D/round", "Liquid Nitrogen", "2D/round"],
+                ["Inferno", "3D/round", "—", "—"]
+              ]
+            },
+            "Vacuum: If a Traveller finds themselves outside of a spacecraft without a vacc suit, in the cold vacuum, they are in very big trouble. Any air in the lungs will be expelled violently, blood will boil and skin will bloat and stretch. In short, the Traveller will have seconds at best to get back to safety. Any Traveller exposed to vacuum will suffer a cumulative 1D damage every round. Thus, the Traveller will suffer 1D damage in the first round, 2D damage in the second round, 3D damage in the third and so on.",
+            "Weather: High winds and torrential rain inflict DM-1 to all skill checks made in the teeth of the weather, depending on the intensity of conditions. Unusual weather effects include flammable methane clouds, rain of sulphuric acid, mists of poisonous gas, flash floods, and carbon dioxide glaciers subliming to gas in the heat of the Traveller's footsteps..."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Healing",
+          "page": 82,
+          "entries": [
+            "There are two forms of healing – medical treatment and natural healing. Note that failed Medic checks can easily end up causing the patient more damage – we recommend you see trained doctors only!",
+            "First Aid: Applying first aid restores a number of characteristic points equal to the Effect of a Medic check (EDU), for a minimum of one point. Points restored by first aid are divided as desired among all damaged physical characteristics. First aid requires at least basic medical equipment (such as a medikit), must be initiated within one minute of the injury and can only be successfully applied once.",
+            "Surgery: A Traveller who still has three damaged characteristics after first aid has been applied requires surgery. Surgery restores characteristic points just like first aid but if the check is failed the patient loses more characteristic points equal to 3+ the Effect of the Medic check (EDU). Surgery requires a hospital or sickbay. Once one characteristic is back to its maximum level the patient can benefit from medical care.",
+            "Medical Care: A Traveller who has only one or two damaged characteristics after first aid has been applied, or who has had one of their three physical characteristics restored to normal through surgery, can benefit from medical care. Medical care restores 3+ the Traveller's END DM + the doctor's Medic skill in characteristic points per day, divided evenly among all damaged characteristics. Medical care requires a hospital or sickbay and for the Traveller to undergo full bed rest. In high technology hospitals, standard procedure in most cases is to use the Slow Drug (see page 115) to hasten healing.",
+            "Augmentation and Medical Care: Cybernetic or genetic augments can interfere with medical treatment. All medical care or surgery Medic checks treating a Traveller suffer a negative DM equal to the difference in Tech Level between the medical facility and the highest relevant implant. For example, a Traveller with TL13 Enhanced Vision being treated in a TL10 hospital would inflict DM-3 to the surgeon's Medic checks.",
+            "Mental Characteristics: Other than PSI, characters may also suffer damage to their INT or EDU (the latter reflecting loss of memory). Unless otherwise specified, each mental characteristic heals at a rate of one point each per day.",
+            "Natural Healing: An injured Traveller regains a number of characteristic points equal to 1D + END DM per day of full rest. A Traveller who requires surgery only regains characteristic points equal to their END DM per day of rest, which means that the Traveller may never heal naturally and will even get worse if their END DM is currently negative (and it probably will be...).",
+            "Unconsciousness: An unconscious Traveller may make an END check after every minute. If successful, they regain consciousness. If they fail, they must wait another minute before trying again, this time with a cumulative DM+1 for every previous check failed."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Encounters, Animals & Other Characters",
+          "page": 83,
+          "entries": [
+            "During encounters, a range band system is used for convenience: Close (Up to 5 metres), Short (5–10 metres), Medium (11–50 metres), Long (51–250 metres), Very Long (251–500 metres), Distant (501–5,000 metres), Very Distant (Over 5 kilometres). When an encounter occurs, roll on {@rule Healing & Encounters|Encounter Distance}.",
+            "Animals: Animals are defined by Hits, Speed, Skills (all animals have Athletics 0 and Survival 0 unless otherwise stated), Attacks, Traits, and Behaviour. See {@bestiary Larker}, {@bestiary Carthus}, {@bestiary Erakruul}, {@bestiary Gazaal}, {@bestiary Klian Sea Sifter}, {@bestiary Nibbon}, and {@bestiary Ruuta}, plus the {@rule Animal Rules & Traits|Animal Size} and {@rule Animal Rules & Traits|Fight or Flight} tables.",
+            {
+              "type": "inset",
+              "name": "Animal Hits",
+              "page": 85,
+              "entries": [
+                "The Hits characteristic provides a quick and easy method for a referee to keep track of whether an animal is alive or dead. For most encounters, this will be sufficient but situations may arise when the players need to have a little more detail, such as when they are hunting.",
+                "Driven Off: At the referee's option, an animal may be driven off and forced to retreat if it is reduced to half of its Hits or less.",
+                "Unconscious: If an animal is reduced to a tenth of its starting Hits or less, it will be rendered unconscious (and seriously injured!).",
+                "Destroyed: If an animal suffers enough damage to reduce its Hits to a negative equal to or less than its starting Hits, its body is completely destroyed and will have little or no value for harvesting hides, meat or other materials."
+              ]
+            },
+            "Other Characters, Patrons & Random Encounters: See {@table Allies and Enemies}, {@table Character Quirks}, Experience, {@table Random Patrons}, {@table Random Mission}, {@table Random Targets}, {@table Random Opposition}, {@table Starport Encounters}, {@table Rural Encounters}, and {@table Urban Encounters}.",
+            {
+              "type": "inset",
+              "name": "Communications & Payment for Missions",
+              "page": 91,
+              "entries": [
+                "Communications: Remember, there is no faster-than-light communication in the Third Imperium. Allies and Contacts can only be contacted when the Travellers are in the same system and there will be a delay in communications traffic of several seconds or even minutes if the Travellers are on different planets within that system.",
+                "Payment for Missions: The scale of payment for missions varies depending on how difficult the mission is but also on the Travellers' circumstances. A band of penniless Travellers who make their way from system-to-system in low berths might be happy to be paid Cr5000 each for two weeks' work but the crew of a free trader can make hundreds of thousands of Credits by spending that time shipping cargo. In fact, Travellers with huge ship mortgages to maintain may have to turn down unprofitable missions. A wise patron, therefore, will always offer the Travellers a little more than they can get by trading."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "name": "Equipment",
+      "id": "ch-06",
+      "page": 97,
+      "entries": [
+        "The vast number of tools and devices in the universe and the variation in potential costs and values defy classification; it is impossible to note and define them all. The objects in this chapter are presented as indications of common qualities and values. Different worlds use different manufacturing techniques, design styles and even physical principles to achieve the same effect. A pistol on one world might resemble a conventional firearm; on another, the same type of gun might be elaborately decorated and coloured to reflect its importance in that world's martial culture; elsewhere, it might be heavily integrated with computers to aid targeting, use bullets formed from ice mixed with plastic polymers or be constructed from sensor-baffling materials and treated woods to avoid detection by security sensors.",
+        "Each item is listed with the Tech Level needed to manufacture it, its mass (in kg) and its cost. If an item's weight or cost is not listed, then its weight or cost is negligible. In this case, you can assume that 10 such items would mass one kg or cost Cr1 respectively.",
+        "You should note that items are available for several Tech Levels after they first appear but it is often quite hard to find a low-tech item on a high-tech world (few TL13 spacefaring civilisations are going to produce a lot of crossbows or backpack radios).",
+        {
+          "type": "entries",
+          "name": "Credits, Selling Equipment, Standards of Living & Encumbrance",
+          "page": 97,
+          "entries": [
+            "Credits: The Credit (Cr) is the standard unit of currency in Traveller. Larger denominations include the KiloCredit (KCr1 or Cr1000) and the MegaCredit (MCr1 or Cr1000000). It is assumed that the physical Credit is minted by the dominant empire of the universe and is virtually impossible to falsify. In other settings, other currencies may be used. In 2300AD, for example, the base currency is the Livre, or Lv. However, that actual value of the Livre or any other currency used in any other universe is assumed to be identical to that of a Credit so you will be able to make direct comparisons (and purchases) between the two. For example, Tech Level 10 Combat Armour costs Cr96000 in Traveller. In 2300AD, it would cost Lv96000.",
+            "Spending Credits: Citizens of high-technology (TL8 or higher) planets often use electronic Credits. Transactions are authenticated and managed using computers or personal comms. While electronic Credits work perfectly well in-system, lack of faster than light communications in some universes means it is possible for a Traveller to outrun their Credits – having a million Credits in one's bank account on Sylea is all well and good but if you are 20 parsecs away and the data has not caught up with you, then it is inaccessible. Large banks, corporations and other financial institutions use x-boat networks or similar facilities to synchronise important financial records but private citizens must make arrangements to keep Credits available. It is possible to notify one's bank and have a line of Credit sent ahead (or at least sent at the same time) if you know your destination but wandering Travellers must sometimes default to using physical cash or trade goods. In addition to physical Credits, precious metals, gemstones, radioactive elements or technological wonders are sometimes used in barter on many worlds.",
+            {
+              "type": "inset",
+              "name": "Selling Equipment",
+              "page": 97,
+              "entries": [
+                "Travellers are likely to accumulate equipment they cannot use, either taken from defeated enemies or replaced by more advanced items. In these cases, they will want to sell equipment for ready cash.",
+                "For a quick and simple measure, a referee can presume a Traveller can sell an undamaged item for half its purchase price. There may be times when the referee will want to impose limits on this, perhaps when a Traveller tries to sell a highly advanced technological device on a world with a low Tech Level that has no means of generating electricity, for example."
+              ]
+            },
+            "Standards of Living: A standard meal typically costs Cr5–50 or more per person, depending on quality and service. A burger of unidentifiable meat-like substances eaten standing up in a fast-food joint may cost just Cr2–3; a fine meal at a Traveller's Aid Society hostel could cost Cr20, while a sybaritic feast of a dozen courses and entertainments costs Cr500 or more. Accommodation for a night in a cheap hotel costs Cr10; a good hotel can be found for Cr50–100. Luxury hotels cost Cr300 or more per night. Traveller's Aid Society hostels is available to members and their guests for Cr20 per night. A Traveller living on board ship is assumed to have their food and lodging taken care of. A Traveller living on a planet or orbital for a long period must spend money on living costs – the amount depends on the quality of life desired. A Traveller who does not live at the standard listed for their SOC risks being embarrassed and perhaps even losing their standing.",
+            {
+              "type": "table",
+              "caption": "Standards of Living",
+              "colLabels": ["Standard of Living", "Cost/Month", "Suitable For"],
+              "rows": [
+                ["Very Poor", "Cr400", "SOC 2"],
+                ["Poor", "Cr800", "SOC 4"],
+                ["Low", "Cr1000", "SOC 5"],
+                ["Average", "Cr1200", "SOC 6"],
+                ["Good", "Cr1500", "SOC 7"],
+                ["High", "Cr2000", "SOC 8"],
+                ["Very High", "Cr2500", "SOC 10"],
+                ["Rich", "Cr5000", "SOC 12"],
+                ["Very Rich", "Cr12000", "SOC 14"],
+                ["Ludicrously Rich", "Cr20000+", "SOC 15"]
+              ]
+            },
+            {
+              "type": "inset",
+              "name": "Encumbrance",
+              "page": 98,
+              "entries": [
+                "Under most circumstances, the referee can simply rule that Travellers can carry a 'reasonable' amount of equipment without actually tracking it – armour, a main weapon, a pistol, a few grenades and items in a backpack are all reasonable.",
+                "However, Travellers being who they are, there may be times when they attempt to carry an unreasonable load.",
+                "The first thing to consider is how they are actually carrying something. Six modern rifles may not weigh all that much but without a suitable pack or bundle they are not easy to carry for long stretches without dropping one. When Travellers start to carry a lot of items, the referee should step in and ask where or how they are being carried.",
+                "Most items of equipment have a list Mass and a referee can also use this to limit what is being carried. A Traveller should be able to carry equipment totalling a number of kilograms equal to their combined STR and END without penalty, plus any levels in Athletics (strength and/or endurance).",
+                "Travellers can carry up to twice this amount but will suffer DM-2 on all physical actions while they do so. They will also count as performing heavy labour as detailed under Fatigue on page 80.",
+                "The mass of armour is distributed around the body when worn properly, thus reducing its effective weight. You can reduce the mass of armour that is being worn by 75% for the purposes of encumbrance."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Armour",
+          "page": 100,
+          "entries": [
+            "Unless otherwise noted, only one type of armour can be worn at a time but there are exceptions. Resolve damage from the outside in – damage that gets through the outer layer of armour is next applied to the inner layer.",
+            "Some armours have a required skill. A Traveller suffers DM-1 to all checks taken in the armour per missing skill level. For example, a Traveller with Vacc Suit skill 0 who is in a suit that requires Vacc Suit 2 would have DM-2 to all their checks. Not having the skill at all inflicts the usual DM-3 unskilled penalty instead.",
+            "Radiation is a very present danger to many Travellers, whether in combat or exploration. Some armour provides a measure of defence against radiation, as noted in the Rad column of the armour table. This amount is deducted from the rads a Traveller receives every time they are exposed to radiation.",
+            "*As powered armour, battle dress supports its own weight. While powered and active, the mass of battle dress does not count against the encumbrance of the wearer and is effectively weightless.",
+            "Armour Types: {@item Ablat}, {@item Battle Dress (TL13)}, {@item Cloth (TL7)}, {@item Combat Armour (TL10)}, {@item Flak Jacket (TL7)}, {@item Hostile Environment Vacc Suit (TL9)}, {@item Jack}, {@item Mesh}, {@item Reflec}, {@item Vacc Suit (TL8)}.",
+            "Armour Options: Chameleon, IR (TL12, Cr5000); Chameleon, Vislight (TL13, Cr50000); Computer Weave (TL10, Cr500 / TL11 Cr1000 / TL13 Cr5000); Extended Life Support (TL10, Cr10000); Eye Protection (TL6, Cr50, included at TL9+); Grav Assist (TL12, Cr110000 / TL15 Cr120000); Magnetic Grapples (TL8, Cr100); Medikit (TL10, Cr5000 / TL11 Cr10000); Self-Sealing (TL11, Cr2000); Smart Fabric (TL10, Cr1000); Thruster Pack (TL9, Cr2000 / TL12 Cr14000 / TL14 Cr20000). Browse every option in the Gear tab."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Augments, Communications, Computers & Software",
+          "page": 106,
+          "entries": [
+            "Augments: While technology is capable of significantly altering and improving the body, obvious cybernetic, genetic or surgical alteration of the human form is frowned upon in many universes. Most of the items in this category can be cybernetic (mechanical or electronic implants and prostheses) or biological (genetic engineering and surgical alteration) or both (a more common solution) but the general term of 'augment' is used for all of them. Augmentations can take characteristics above the normal maximums for a Traveller's species. All long-term care or surgery Medic checks treating an augmented Traveller suffer a negative DM equal to the difference in Tech Level between the medical facility and the highest relevant implant. The installation of any augments into a Traveller requires surgery, typically taking 1D weeks (often reduced using Slow Drug).",
+            "Communications: Communications technology rapidly merges with computer technology at higher Tech Levels. Above Tech Level 8 in most cultures, it is unthinkable to be out of touch except in the most remote areas, with even short-ranged devices able to connect to a planetary-wide communications grid. Covers Radio Transceivers, Laser Transceivers, {@item Bug (TL5)}, {@item Commdot}, and {@item Mobile Comm (TL6/8/10)|CRB|Mobile Comm (TL6)}.",
+            "Computers & Software: Computers in Traveller are ranked by their Processing score. A Computer/3, for example, has a Processing score of 3. All software has a Bandwidth score, which represents the processing power a computer requires in order to run it. At any one time, a computer can run a number of software packages whose combined Bandwidth does not exceed its Processing score. A Traveller can use any high-Bandwidth software at a lower Bandwidth, to a minimum of the lowest Bandwidth shown. A computer with Processing 0 can only run one software package of Bandwidth 0 at a time. A computer must be of a TL equal to or greater than that of the software in order to be able to run it, regardless of available Bandwidth. Software packages of more than Bandwidth 1 cannot be copied easily, as they require a non-trivial amount of bandwidth to transfer.",
+            "Prototech: A computer type may be produced at up to 2 levels below its optimum TL as a prototype or substandard model. Cost and mass are multiplied by 10 for construction at one TL lower and 100 for two TL lower.",
+            "RetroTech: A higher TL society may produce a lower rated TL system for reduced cost and mass (not below the optimum TL for the model). Each reduced level halves the cost and mass of the basic model."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Medical, Sensors, Survival Gear, Toolkits & Weapons",
+          "page": 114,
+          "entries": [
+            "Medical & Care Supplies: Healing costs approximately Cr250 per month per Tech Level; surgery costs 1D x Cr50 x Tech Level; replacements cost Cr5000 per characteristic point lost. Includes {@item Cryoberth}, {@item Medikit (TL8/10/12/14)|Medikit (TL8+)}, and drugs ({@item Anagathics}, {@item Anti-rad}, {@item Combat Drugs}, {@item Fast Drug}, {@item Medicinal Drugs}, {@item Metabolic Accelerator}, {@item Panaceas}, {@item Slow Drug}, {@item Stims}).",
+            "Sensors: Most sensors are designed to be plugged into a computer system but can display the data directly to the user on built-in screens or by feeding it to the user's suit display. Includes {@item Binoculars (TL3/8/12)|Binoculars}, {@item Bioscanner}, {@item Densitometer}, {@item EM Probe}, {@item Geiger Counter (TL5/10)|Geiger Counter}, {@item IR Goggles}, {@item Light Intensifier Goggles (TL7/9)|Light Intensifier Goggles}, and {@item NAS (Neural Activity Scanner)|NAS}.",
+            "Survival Gear & Toolkits: Includes Artificial Gill, Breather Mask, Climbing Kit, Environment Suit, Filter Mask, Grav Belt, Habitat Module, Portable Fusion Generator, Radiation Suit, Rescue Bubble, Respirator, Tent, Structure Options (Climate Controlled, Self-Assembling, Self-Sealing), Standard Toolkits, and Scientific Toolkits (providing DM+2 when combining dedicated tools and expert computer: Archaeology, Cybernetics, Life Sciences, Planetology, Psionicology, Robotics, Space Sciences, Physical Sciences, and Social Science Expert Packages).",
+            "Weapons & Weapon Options: Covers Melee Weapons, Slug Throwers, Energy Weapons, Grenade Weapons, Heavy Weapons, Explosives, and Weapon Options (Auxiliary Grenade Launcher, Gyrostabiliser, Intelligent Weapon, Laser Sight, Scope, Secure Weapon, Suppressor). All full item stats and descriptions are browsable in the Gear directory."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "name": "Vehicles",
+      "id": "ch-07",
+      "page": 136,
+      "entries": [
+        "From a simple horse drawn cart to a jet fighter, from a bicycle to a multi-turreted, super heavy grav tank, billions of vehicles exist across the galaxy. They serve as transportation systems that allow people to travel further, faster, while taking more with them. Travellers will come into contact with many vehicles of different types and it is important they know how all function.",
+        {
+          "type": "entries",
+          "name": "Movement, Terrain, Airborne & Grav Vehicles",
+          "page": 136,
+          "entries": [
+            "Movement: The rate at which a vehicle is moving is determined by Speed Bands. A vehicle may change its current speed by one Speed Band at the start of every combat round if it is travelling at Fast speed or less, or by one Speed Band every minute if it is travelling faster. Travellers on foot will typically use the Idle band.",
+            {
+              "type": "table",
+              "caption": "Speed Bands",
+              "colLabels": ["Speed Band", "Speed Band Number", "Kilometres per Hour"],
+              "rows": [
+                ["Stopped", "0", "0"],
+                ["Idle", "1", "1–20"],
+                ["Very Slow", "2", "20–50"],
+                ["Slow", "3", "50–100"],
+                ["Medium", "4", "100–200"],
+                ["High", "5", "200–300"],
+                ["Fast", "6", "300–500"],
+                ["Very Fast", "7", "500–800"],
+                ["Subsonic", "8", "800–1,200"],
+                ["Supersonic", "9", "1,200–6,000"],
+                ["Hypersonic", "10", "6,000 or more"]
+              ]
+            },
+            "Rough Terrain: Any ground vehicle going off-road will suffer DM-2 to all checks to control it and its maximum speed is reduced by two Speed Bands. Some terrain is classed as Rough and cannot be traversed at all by most ground vehicles. A vehicle that is noted as being off-road capable, or requires the Drive (track) skill, does not suffer any penalties when it is driven off-road and can cross rough terrain while suffering DM-2 and reducing maximum speed by two Speed Bands.",
+            "Airborne Movement: Aircraft can only fly on worlds with Size and Atmosphere codes within two of their world of creation. Aircraft suffer DM-1 to all checks made to control them if they are not within their home Atmosphere and/or Size codes and cannot fly at all beyond that range. In any case, aircraft require a minimum Atmosphere 1 in order to function.",
+            "Grav Vehicles: Vehicles using the Flyer (grav) skill employ anti-gravity technology rather than traditional methods of flight and so are unaffected by the Atmosphere and Size of worlds they travel on.",
+            "Cruising Speed: The cruising speed of any vehicle is assumed to be one Speed Band lower than the vehicle's maximum speed and if it maintains this rate of movement, its Range will increase by 50%."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Vehicle Combat, Critical Hits, Collisions & Repairs",
+          "page": 138,
+          "entries": [
+            "Combat: Vehicles are considered to move on the driver's Initiative. The driver must spend a Minor Action every round to keep control of the vehicle under normal circumstances or a Significant Action to navigate obstacles, conduct evasion or pursue a target.",
+            "Closed Vehicles: Grant cover to any visible occupants equal to Armour in front facing; non-visible occupants cannot be directly attacked. Up to two people can fire into each arc from a civilian vehicle and one in a military one.",
+            "Open Vehicles: Grant no cover to passengers; any passenger can shoot in any direction.",
+            "Vehicular Actions: Dogfight, Evasive Action, Manoeuvre, Ram, Stunt, Weave. See {@rule Vehicles: Movement, Actions & Combat}.",
+            "Vehicle Weapons & Fire Arcs: Firing uses Heavy Weapons (vehicle); Ranges in km; weapons on closed vehicles cannot attack within 5% of Range; >1km is Extreme range without Scope; DM-1 per Speed Band difference. Fixed mounts fire in 90° facing arc (front/rear/left/right); Turrets rotate 360°.",
+            "Damaging Vehicles & Critical Hits: Armour reduces damage by facing (roof uses half side armour; floor uses half rear armour). Against weapons <4D damage or Stun, vehicles add extra armour equal to TL. Attack rolls against vehicles gain DM+1 plus DM+1 per full 10 tons of Shipping (max DM+6). Effect 6+ damaging hit inflicts Critical Hit (Severity = Effect - 5); every 10% Hull damage inflicts Severity 1 critical hit. See {@rule Vehicles: Movement, Actions & Combat|Critical Hits Location} and {@rule Vehicles: Movement, Actions & Combat|Critical Hit Effects}.",
+            "Collisions & Repairs: Roll 1D per Speed Band Number at impact (head-on adds both Speed Band Numbers). Unsecured passengers take same damage (thrown 10m per Speed Band Number in open vehicles, ignoring armour); secured take 1/4. Repairs require Average (8+) Mechanic check (1D hours + 1 per damage point, Cr500 spare parts per point); critical hits require Average (8+) Mechanic check (1D hours, -Severity DM).",
+            {
+              "type": "table",
+              "caption": "Vehicle Weapons",
+              "colLabels": ["Weapon", "TL", "Range", "Damage", "Tons", "Cost", "Magazine", "Mag Cost", "Traits"],
+              "rows": [
+                ["Cannon", "8", "2 km", "8D", "2.5", "Cr400000", "30", "Cr5000", "Blast 10"],
+                ["Heavy Machinegun", "6", "1 km", "4D", "0.1", "Cr4500", "100", "Cr400", "Auto 3"],
+                ["Laser Cannon", "9", "2.5 km", "1DD", "6", "Cr100000", "—", "—", "AP 10"],
+                ["Light Autocannon", "6", "1 km", "6D", "0.25", "Cr10000", "500", "Cr1000", "Auto 3"]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Vehicle Equipment",
+              "colLabels": ["Equipment", "TL", "Tons", "Cost"],
+              "rows": [
+                ["Autopilot", "5", "—", "Cr2000"],
+                ["Communications (5km / 50km / 500km / 5,000km)", "4 / 6 / 8 / 15", "— / — / — / 0.5", "Cr500 / Cr1000 / Cr2000 / Cr4000"],
+                ["Entertainment System", "5", "—", "Cr200"],
+                ["Navigation (basic / improved / advanced)", "5 / 9 / 13", "—", "Cr2000 / Cr10000 / Cr50000"],
+                ["Off-road", "—", "—", "50% of base vehicle cost"],
+                ["Sensors (basic / improved / advanced)", "5 / 8 / 12", "— / — / 0.25", "Cr5000 / Cr15000 / Cr25000"],
+                ["Short Term Life Support", "4", "—", "Cr10000"],
+                ["Turret", "—", "Equals weapon mass", "Cr10000 per ton"]
+              ]
+            },
+            "Core Rulebook Vehicles: {@vehicle Ground Car}, {@vehicle Air/Raft}, {@vehicle ATV}, {@vehicle Brutus Heavy Cargo Truck}, {@vehicle Cargo Lifter}, {@vehicle G/Bike}, {@vehicle G/Racer}, {@vehicle Gecko All-Terrain Assault Vehicle}, {@vehicle Gunskiff}, {@vehicle Personal Land Yacht}, and {@vehicle G/Carrier}."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "name": "Spacecraft Operations",
+      "id": "ch-08",
+      "page": 149,
+      "entries": [
+        "This chapter covers operations and encounters in space, other than combat between spacecraft (refer to the Space Combat chapter). Ship captains are advised to read this chapter carefully as it contains everything needed to operate and maintain a spacecraft during day-to-day activities.",
+        {
+          "type": "entries",
+          "name": "Spacecraft Classification & Buying a Ship",
+          "page": 149,
+          "entries": [
+            "The term spacecraft covers any interplanetary or interstellar vehicle – anything that can travel through space under its own power. There are subdivisions of spacecraft that further define these vessels:",
+            {
+              "type": "list",
+              "items": [
+                "Ship: A spacecraft of 100 tons or more.",
+                "Small Craft: A spacecraft of less than 100 tons. Small craft are incapable of jumping to other star systems.",
+                "Capital Ship: A ship of more than 5,000 tons.",
+                "System Ship: A ship without jump drives.",
+                "Streamlined Hull: A ship designed to fly through atmosphere – will feature a wing or lifting body.",
+                "Partially Streamlined Hull: These ships may enter atmospheres but are not specifically designed to do so and are extremely ungainly.",
+                "Unstreamlined Hull: These ships are completely non-aerodynamic. While they can potentially enter atmospheres, this tends to be very dangerous."
+              ]
+            },
+            "The size of a ship, its components and cargo is measured in displacement tons or simply tons. A displacement ton displaces a volume equal to one ton of liquid hydrogen. One displacement ton is roughly equal to 14 cubic metres.",
+            "Buying a Ship: Spacecraft are eye-wateringly expensive to the extent that, ordinarily, only the very rich, governments or large corporations can afford them. However, an industry of ship mortgages has sprung up that allows individual Travellers at least the dream of owning their own ship, although the repayments can be suitably astronomical and may force them to make less than noble decisions in order to meet bills charged every four weeks (this is the basis and driving force of many Traveller campaigns). The monthly repayments on a ship mortgage are easy to calculate. Start with the total purchase price of the ship being bought, then divide this amount by 240. This is the amount that must be repaid every Maintenance Period for the next 40 years.",
+            "Career Benefits: It is possible for some Travellers to receive a ship as a Benefit when leaving a career, such as a merchant receiving a free trader or a scholar receiving a laboratory ship. This represents them buying a ship earlier in life and a proportion of the mortgage will have already been paid off. Every time a ship is rolled as a Benefit, 25% of the original mortgage has been paid off. In practice, the Traveller may choose to continue to pay the calculated mortgage for 10 years less every time the Benefit is rolled (continuing the mortgage) and pay their ship off faster, or deduct 25% from the purchase price of the ship before calculating the mortgage cost (effectively re-mortgaging) to be paying less every four weeks.",
+            "Ship Shares: Individual ship shares may also be earned during careers, each worth MCr1. If they are put towards the purchase of a ship, deduct MCr1 from the purchase cost of the ship for every share, then calculate the mortgage.",
+            {
+              "type": "inset",
+              "name": "Space and Time",
+              "page": 149,
+              "entries": [
+                "Astronomic Unit: The distance between the Earth and the Sun – 149,597,870 kilometres.",
+                "Light Second: The distance light travels in one second – 299,792 kilometres.",
+                "Light Minute: 17,987,547 kilometres.",
+                "Light Year: 9,460,730,472,580.8 kilometres.",
+                "Parsec: Parallax of one second of arc – 30.857 x 10^12 kilometres or 3.262 light years."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Airlocks, Atmospheres, Docking, Landing & Power",
+          "page": 152,
+          "entries": [
+            "Airlocks: A ship has at least one airlock per 500 tons. The average airlock is large enough for three people in vacc suits to pass through. An airlock takes 10 seconds to cycle. Under normal circumstances, airlocks are locked down from the bridge and require a Very Difficult (12+) Electronics (computers) check to override from either the interior or exterior of the ship. An unlocked airlock can be triggered from outside. Airlocks generally have vacc suits (see page 102), rescue bubbles (see page 119) and cutlasses (see page 125) in lockers nearby. Ships with cargo space have cargo hatches, which can effectively be used as an ad hoc airlock if needed.",
+            "Atmospheric Operations: A streamlined ship is designed to enter a planetary atmosphere and can function like a conventional aircraft. Pilot checks are required in high winds and other extreme weather. Partial streamlining allows a ship to skim gas giants and enter Atmosphere codes of 3 or less, acting in the same way as streamlined ships. In other atmospheres, the ship will be ponderous and unresponsive, reliant on its thrusters to keep it aloft. All Pilot checks will be made with DM-2. An unstreamlined ship is completely non-aerodynamic and if it enters an atmosphere it runs the risk of sustaining serious damage. Such a ship must make a Pilot check at DM-4 when it enters an atmosphere and for every minute of flight. Each failed check inflicts 1D damage to the ship, ignoring any Armour.",
+            "Landing: Landing at a starport requires a Routine (6+) Pilot check (1D x 10 seconds) but most pilots will take 1D minutes to perform a landing and gain DM+2 on the task. Ships have landing gear, allowing them to touch down 'in the wild', which requires an Average (8+), Difficult (10+) or even Very Difficult (12+) Pilot check, depending on local terrain. They can also land on bodies of water. Failing a Pilot check while attempting a landing means the ship has landed improperly or even crashed.",
+            "Docking: Two spacecraft may dock if they are close together and neither ship attempts to resist the docking manoeuvre. Many airlock designs across charted space are compatible; for incompatible airlocks, ships extend flexible plastic docking tubes that adapt to the target airlock. Docking with another vessel requires a Routine (6+) Pilot check (1D minutes). Hostile ships may be docked with and boarded (see page 175).",
+            "Power: Basic Ship Systems require Power equal to 20% of total hull tonnage. Manoeuvre Drive requires 10% of total tonnage multiplied by maximum Thrust. Jump Drive requires 10% of total tonnage multiplied by maximum jump range (only when initiating a jump). Weapons & Power: Beam Laser 4, Missile Rack 0, Particle Beam 8, Pulse Laser 4, Sandcaster 0, Turret 1. Running Out of Power: Non-essential Basic Ship Systems can be temporarily shut down (halving Basic Power requirement); M-Drive can be throttled back or shut off; weapons and systems can be switched off individually.",
+            {
+              "type": "inset",
+              "name": "Skipping on Debts",
+              "page": 153,
+              "entries": [
+                "Ship captains hoping to avoid crippling repayments on multi-million Credit loans may be tempted to skip out on repayments, jumping to distant systems to make a new life for themselves. If the Travellers do so, they may be chased by ship tracers (bounty hunters) employed by the bank or logged as criminals in the Imperial database and hunted down by naval vessels. For each new system, roll 2D and apply the modifiers here. If the result is an 8+, the Travellers will be hunted for their crimes:",
+                {
+                  "type": "list",
+                  "items": [
+                    "Per parsec distant: -1, reset every time the Travellers are discovered",
+                    "Changes to the ship (repainting, altering transponders, refits and so on): -1 to -6",
+                    "Per MCr10 of value of ship stolen: +1",
+                    "If the Travellers have visited this system more than once in the past three months: +2",
+                    "Payment is less than four weeks overdue: -4",
+                    "Payment is 4–24 weeks overdue: +4",
+                    "Payment is 25 weeks to one year overdue: +2",
+                    "Payment is more than one year overdue: +0",
+                    "Add local Law Level -5"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Running Costs, Encounters, Fuel, Jump Travel, Passengers, Repairs, Sensors, Security & Travel Times",
+          "page": 153,
+          "entries": [
+            "Running Costs & Maintenance: A starship operator faces costs every four weeks (Maintenance Period). Commercial starships usually make two jumps per Maintenance Period (one week in jump, one week in system). Life Support costs Cr1000 per stateroom + Cr1000 per person not in low berth + Cr100 per occupied low berth. Fuel costs Cr500/ton refined or Cr100/ton unrefined. Repairs & Maintenance costs 0.1% of purchase price per year (divided by 12 per Maintenance Period). Skipping maintenance adds DM+1 per skipped period to a 2D roll; on 8+, roll on Poor Maintenance (2–4 Fuel Leak, 5–7 Drive Damaged, 8–9 Weapon Faulty, 10–12 Power Plant). Crew Salaries: Pilot Cr6000, Astrogator Cr5000, Engineer Cr4000, Medic Cr3000, Steward Cr2000, Gunner Cr1000, Marine Cr1000.",
+            "Encounters & Salvage: Roll 1D every day; on a 6, roll D66 on {@table Space Encounters} (apply DM+3 Highport, +2 High-Traffic, +1 Settled, +0 Border, -1 Wild, -4 Empty to tens die). Salvage: Roll 2D (DM-0 to -6 for damage) on {@table Salvage}; on 8+, roll D3 times.",
+            "Fuel & Jump Travel: Jumping requires fuel equal to 10% of hull tonnage per parsec jumped, outside the 100-diameter limit. Preparing for jump is a task chain: Easy (4+) Astrogation (1D x 10 min, EDU, DM - Jump distance) followed by Easy (4+) Engineer (j-drive) (1D x 10 min, EDU; DM-1/month missed maintenance, DM-2 unrefined fuel, DM-4 within 100 diameters). Jumps always take 148 + 6D hours (~1 week). Failed Engineer check causes misjump (-1 Effect = 1D days late; -2 Effect = 1D x 100-diameters off target; worse = 1D x 1D parsecs in random direction).",
+            "Passengers: High (stateroom + 1 ton baggage, Steward per 10), Middle (stateroom + 100kg, Steward per 100 or Steward 0 per 10), Basic (2 per stateroom or 2 tons space + 10kg), Working (serves in crew position), Low (low berth; Routine 6+ Medic END check on revival, +1 TL12+, -2 non-human, -1 emergency berth).",
+            "Remote Operations & Repairs: Drones piloted via Electronics (remote ops) up to Medium range (Mining 1D x 10 tons/day; Probe survey drones; Repair drones allow Repair System at Engineer 1). Critical hit permanent repair requires Engineer/Mechanic check (1D hours) and spare parts (Cr100000/ton) based on Effect minus Severity; Hull damage repairs 1 Hull point per Routine (6+) Mechanic check (1 hour).",
+            "Sensors & Security: Space Range Bands (Adjacent <=1km, Close 1–10km, Short 11–1,250km, Medium 1,251–10,000km, Long 10,001–25,000km, Very Long 25,001–50,000km, Distant >50,000km). Specialised /bis computers gain +5 Processing for Jump Control software. Hacking outside checks are usually Very Difficult (12+), inside Average (8+). Security systems include Alarms, Gravity (0G to 3G), Tranq Gas, and Venting Atmosphere.",
+            "Travel Times: Time = 2 x Square Root of (Distance/Acceleration), assuming 1G = 10 m/s^2. Common distances at 1G / 2G: World Surface to Orbit (10,000km) 2,000s / 1,414s; Orbiting Satellite (400,000km) 211 min / 149 min; Close Neighbour World (45M km) 37.3h / 26.4h; Far Neighbour World (255M km) 88.7h / 62.7h; Close Gas Giant (600M km) 136.1h / 96.2h; Far Gas Giant (900M km) 166.7h / 117.9h. Full details in {@rule Spacecraft Operations & Mortgages}."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "name": "Space Combat",
+      "id": "ch-09",
+      "page": 164,
+      "entries": [
+        "Clashes between spacecraft in Traveller can involve small, faster craft, zipping between asteroids as they snap laser blasts off at one another or battles taking place over distances of thousands of kilometres, sometimes over long hours. These battles are slow, calculated affairs, with spears of brilliant light lancing out into the darkness across relativistic distances, aimed at where the enemy is predicted to be.",
+        "Most space combat, however, will take place at ranges far beyond the visual, where distances are so great that even weapons that function at the speed of light have to adjust for relative motion. This kind of battle can be likened to submarine warfare, where decisions have to be weighed and the environment is both methodical and claustrophobic.",
+        {
+          "type": "entries",
+          "name": "Combat Rounds, Crew Duties & Initiative",
+          "page": 164,
+          "entries": [
+            "Combat Rounds: Uses a six minute combat round (rather than six seconds), except when attacking Travellers/vehicles directly or at Close range (10km or less), which uses Dogfighting (6-second rounds).",
+            "Combat Steps: Every round goes through: 1. Manoeuvre Step (in Initiative order, ships manoeuvre based on Thrust); 2. Attack Step (attack with weapons or conduct boarding actions); 3. Actions Step (repair systems, jump, electronic warfare, launch craft).",
+            "Crew Duties: Pilot, Captain, Engineer, Sensor Operator, Turret Gunner, Bay Gunner, Marine, Passenger. Automated Duties: Fire Control programs can act as/assist gunners; repair drones + Auto-Repair perform damage control; Intellect + Expert can act as engineer, pilot, or sensor operator.",
+            "Initiative: 2D + pilot's Pilot skill + ship's Thrust score. Ship/fleet commander may add Tactics (naval) Effect. Surprise prevents enemy actions in round 1.",
+            {
+              "type": "inset",
+              "name": "Facing and Fire Arcs",
+              "page": 165,
+              "entries": [
+                "Most spacecraft are manoeuvrable enough to spin or rotate to face their enemies in combat and have weapons mounted in turrets with very wide fire arcs so, generally speaking, it is not important to track which way a spacecraft is facing as it is with vehicles. However, some spacecraft, particularly small craft such as fighters, have fixed weapon mounts and must actually point towards the target they are engaging. In this instance, it can be important to keep track of where a spacecraft is pointing."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Manoeuvre, Attack, Damage Scale, Critical Hits, Missiles, Dogfighting & Boarding",
+          "page": 165,
+          "entries": [
+            "Movement & Combat Manoeuvring: Moving up/down a Range Band costs Thrust (Adjacent 1, Close 1, Short 2, Medium 5, Long 10, Very Long 25, Distant 50). Unspent Thrust can be spent (1 point each) to Aid Gunners, Dock, or retain for Evasive Action (-Pilot skill DM per Thrust).",
+            "Attack Modifiers: Short Range +1, Pulse Laser +2, Beam Laser +4, +1 per full 1,000 tons of target (max DM+6); Long Range -2, Very Long Range -4, Distant Range -6.",
+            "Spacecraft Damage Scale: Ground Weapon vs Ground Target (+0, x1); Ground Weapon vs Spacecraft Target (+2, /10); Spacecraft Weapon vs Ground Target (-2, x10, Blast 10); Spacecraft Weapon vs Spacecraft Target (+0, x1). Applied after Effect and Destructive multipliers.",
+            "Weapons & Turrets: Single Turret (TL7, 1t, MCr0.2, Power 1), Double Turret (TL8, 1t, MCr0.5, Power 1), Triple Turret (TL9, 1t, MCr1, Power 1). Weapons: Beam Laser (TL10, Medium, 1D, MCr0.5), Pulse Laser (TL9, Long, 2D, MCr1), Missile Rack (TL7, Special, 4D, Smart, MCr0.75; 12 missiles Cr250000 or Nuclear 1DD Cr450000), Particle Barbette (TL11, Very Long, 4D* x3 after armour, 5t, MCr8, Radiation), Sandcaster (TL9, adds 1D+Effect armour vs laser, 20 canisters Cr25000). Linked identical weapons in double/triple turrets add +1 per damage dice (+1 to sandcast) per extra weapon.",
+            "Critical Hits: Attack with Effect 6+ damaging hit inflicts Critical Hit (Severity = Effect - 5) on {@rule Space Combat|Critical Hit Location} and {@rule Space Combat|Critical Hit Effects}; every 10% Hull damage inflicts Severity 1 critical hit. Called Shots (Short range or less, direct-fire weapons, DM-2) choose location on critical hit.",
+            "Reactions & Actions Step: Evasive Action (Pilot), Point Defence (Gunner destroys Effect missiles from salvo; +1 double / +2 triple laser turret), Disperse Sand (Gunner adds 1D+Effect vs laser, or 8D ground-scale vs boarders). Actions Step: Improve Initiative (Captain Leadership check), Jump in Combat (+1 difficulty, 1D minutes), Offline System (Engineer power check), Overload Drive/Plant (Difficult 10+, DM-2 cumulative, Effect -6 causes Severity 1 crit), Repair System (Average 8+, -Severity DM, +1 cumulative/round, lasts 1D hours), Reload Turret (Gunner), Sensor Lock (+2 to attacks via Electronics (sensors)), Electronic Warfare (opposed Electronics comms/sensors), Boarding Action (Adjacent range, Marine), Reassignment.",
+            "Missile Combat: Salvos have Thrust 10 (Immediate <=Medium, 1 round Long, 4 rounds Very Long, 10 rounds Distant; run out of fuel after 10 rounds). Detection: Routine (6+) Electronics (sensors) check (Average 8+ if ship undetected; +1 per 10 missiles, max +6). Countermeasures: Electronic Warfare (Difficult 10+ Electronics (sensors) removes Effect missiles), Flee, Point Defence. Impact: Attack roll adds +1 per missile in salvo + Smart DM (ship or missile TL, -2 at Distant). Damage = single missile - armour, multiplied by Effect (capped at missiles remaining).",
+            "Dogfighting & Boarding: At <10km (Close/Adjacent), 6-second rounds, opposed Pilot checks with size modifiers (50+t -1, 100+t -2, -1 per extra 100t, -1 per extra enemy, +1 per Thrust dedicated; -2 vs vehicles). Winner gets DM+2 (loser DM-2) and chooses arc. Boarding Actions take 2D rounds; both sides roll 2D + modifiers on {@rule Space Combat|Boarding Actions}."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "name": "Spacecraft Construction",
+      "id": "ch-10",
+      "page": 176,
+      "entries": [
+        "The spacecraft construction system detailed in this chapter is your gateway to create your own ships or reverse engineer existing designs, allowing you to populate the spacelanes of your universe with unique craft. These rules will allow you to create the most common sorts of ships likely to appear in a campaign but if you want to try your hand at much larger or more specialised vessels, consult High Guard.",
+        "Construction Times: On average, assume that it takes one day per million Credits to build a spacecraft at an average commercial shipyard.",
+        {
+          "type": "list",
+          "items": [
+            "Step 1: Create a Hull – Basic hull costs Cr50000/ton, 1 Hull point per full 2.5 tons. Configuration: Standard (Partial, -), Streamlined (Yes, +20% cost), Dispersed Structure (No, -10% Hull, -50% cost). At TL9+, all hulls are self-sealing. Armour: Crystaliron (TL10, 1.25%/pt, 5% hull cost, max TL or 13), Bonded Superdense (TL14, 0.80%/pt, 8% hull cost, max TL).",
+            "Step 2: Install Drives – M-Drive (1% hull per Thrust, MCr2/ton; TL9=T1, TL10=T2-3, TL11=T4-5, TL12=T6-7, TL13=T8-9). J-Drive (2.5% hull per Jump rating + 5 tons, min 10t, MCr1.5/ton; TL9=J1, TL11=J2, TL12=J3, TL13=J4, TL14=J5, TL15=J6).",
+            "Step 3: Install Power Plant – Fusion TL8 (10 Power/t, MCr0.5/t), TL12 (15 Power/t, MCr1/t), TL15 (20 Power/t, MCr2/t). Must cover Basic Systems (20% hull), M-Drive (10% x Thrust), J-Drive (10% x Jump), Sensors, Weapons.",
+            "Step 4: Install Fuel Tanks – Free cost. Jump fuel = 10% hull x Max Jump. Power Plant fuel = 10% of Power Plant tonnage (min 1t) per 4 weeks.",
+            "Step 5: Install Bridge – <=50t (3t), 51–99t (6t), 100–200t (10t), 201–1,000t (20t), 1,001–2,000t (40t), 2,001+t (60t). Cost MCr0.5 per 100t (or part of). Small craft <=50t may use Cockpit (1.5t Cr10000) or Dual Cockpit (2.5t Cr15000).",
+            "Step 6: Install Computer – 0 tons. Computer/5 (TL7 Cr30000), /10 (TL9 Cr160000), /15 (TL11 MCr2), /20 (TL12 MCr5), /25 (TL13 MCr10), /30 (TL14 MCr20), /35 (TL15 MCr30). /bis option (+5 for Jump Control) adds +50% cost.",
+            "Step 7: Install Sensors – Basic (TL8 DM-4, 0t, 0p), Civilian Grade (TL9 DM-2, 1t, 1p, MCr3), Military Grade (TL10 DM+0, 2t, 2p, MCr4.1), Improved (TL12 DM+1, 3t, 4p, MCr4.3), Advanced (TL15 DM+2, 5t, 6p, MCr5.3).",
+            "Step 8: Install Weapons – 1 Hardpoint per full 100t (small craft use Firmpoints: <35t 1, 35–70t 2, 71–99t 3).",
+            "Step 9: Install Optional Systems – Aerofins (5% hull, MCr0.1/t, DM+2 in atmosphere), Cargo Crane (2.5t + 0.5t/150t cargo, MCr1/t), Cargo Scoop (2t, MCr0.5), Collapsible Fuel Tank (1% when empty, Cr500/t), Concealed Compartment (<=5% hull, Cr20000/t), Docking Space (auxiliary +10%, MCr0.25/t), Mining Drones (10t=5 drones, MCr1), Probe Drones (1t=5 drones, MCr0.5), Repair Drones (1% hull min 1t, MCr0.2/t), Fuel Processor (20t/day per ton, Cr50000/t, 1p/t), Fuel Scoop (0t, MCr1), High Staterooms (6t, MCr0.8), Holographic Controls (TL9, +25% bridge, +2 Init), Holographic Hull (TL10, Cr100000/t hull, 1p/2t), Laboratory (4t, MCr1), Library (TL8, 4t, MCr4, +1 EDU study), Luxury Staterooms (10t, MCr1.5), Medical Bay (4t, MCr2, 1p, +1 Medic), Multi-Environment Space (1t equipment/20t space, MCr0.5/t equip, 1p/t), Sensor Station (1t, MCr0.5), Workshop (6t, MCr0.15/t, DM+2 Mechanic).",
+            "Step 10: Determine Crew – See Crew Requirements (Commercial vs Military).",
+            "Step 11: Install Staterooms & Low Berths – Standard Stateroom (4t, MCr0.5), Low Berth (0.5t, Cr50000, 1p per 10), Common Areas (typically 25% of staterooms, MCr0.1/t).",
+            "Step 12: Allocate Cargo Space – Remaining unallocated tonnage, zero cost.",
+            "Step 13: Finalise Design – Sum tonnage and cost. Annual maintenance = (ship cost minus carried craft) / 1,000; divide by 12 for Maintenance Period cost."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "name": "Common Spacecraft",
+      "id": "ch-11",
+      "page": 188,
+      "entries": [
+        "Space ships are constructed and sold at shipyards throughout the galaxy. Any Class A starport has a shipyard that can build any kind of ship, including a starship with jump drives; any Class B starport can build small craft and ships that do not have jump drives. The military procures vessels through these shipyards, as do corporations and private individuals can purchase ships they have designed through them as well. The major restriction on the purchase of ships is money.",
+        "All the spacecraft in this chapter are in common use throughout the Third Imperium and equivalent designs will be found in most other universes too.",
+        {
+          "type": "entries",
+          "name": "Older Ships & Outdated Spacecraft",
+          "page": 188,
+          "entries": [
+            "Many ships serve for decades or even centuries before being scrapped. Travellers and free traders are often forced by necessity to purchase outdated and damaged vessels instead of new and pristine ships. Travellers purchasing an outdated ship may do so by rolling on the Outdated Ships table. Older ships will have a number of 'quirks' that may affect their operation, rolled for on the {@table Spacecraft Quirks} table.",
+            {
+              "type": "table",
+              "caption": "Outdated Ships",
+              "colLabels": ["2D", "Age of Ship", "Purchase Discount", "Spacecraft Quirks"],
+              "rows": [
+                ["2", "6–10 years", "5%", "1"],
+                ["3", "11–15 years", "10%", "2"],
+                ["4", "16–25 years", "15%", "3"],
+                ["5–9", "26–50 years", "20%", "4"],
+                ["10", "51–100 years", "25%", "6"],
+                ["11", "101–250 years", "30%", "8"],
+                ["12", "251 years or more", "40%", "10"]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Ships & Small Craft Directory",
+          "page": 190,
+          "entries": [
+            "Starships and System Ships:",
+            {
+              "type": "list",
+              "items": [
+                "{@spacecraft Scout/Courier (Type S)} (100 tons, TL12, MCr36.9405)",
+                "{@spacecraft Seeker Mining Ship (Type J)} (100 tons, TL12, MCr33.8355)",
+                "{@spacecraft Free Trader (Type A)} (200 tons, TL12, MCr46.332)",
+                "{@spacecraft Far Trader (Type A2)} (200 tons, TL12, MCr53.3205)",
+                "{@spacecraft Safari Ship (Type K)} (200 tons, TL12, MCr61.5303)",
+                "{@spacecraft System Defence Boat} (200 tons, TL15, MCr134.217)",
+                "{@spacecraft Yacht (Type Y)} (200 tons, TL12, MCr67.007)",
+                "{@spacecraft Close Escort (Gazelle Class)} (400 tons, TL15, MCr249.0003)",
+                "{@spacecraft Laboratory Ship (Type L)} (400 tons, TL12, MCr136.3743)",
+                "{@spacecraft Patrol Corvette (Type T)} (400 tons, TL12, MCr184.4568)",
+                "{@spacecraft Subsidised Merchant (Type R)} (400 tons, TL12, MCr78.3423)",
+                "{@spacecraft Survey Scout (Donosev Class)} (400 tons, TL14, MCr152.3583)",
+                "{@spacecraft Subsidised Liner (Type M)} (600 tons, TL14, MCr158.3163)",
+                "{@spacecraft Mercenary Cruiser (Type C)} (800 tons, TL12, MCr292.4646)"
+              ]
+            },
+            "Small Craft:",
+            {
+              "type": "list",
+              "items": [
+                "{@spacecraft Light Fighter} (10 tons, TL12, MCr9.09)",
+                "{@spacecraft Gig} (20 tons, TL12, MCr7.272)",
+                "{@spacecraft Launch} (20 tons, TL12, MCr2.367)",
+                "{@spacecraft Ship's Boat} (30 tons, TL12, MCr7.092)",
+                "{@spacecraft Slow Boat} (30 tons, TL12, MCr4.842)",
+                "{@spacecraft Pinnace} (40 tons, TL12, MCr8.712)",
+                "{@spacecraft Slow Pinnace} (40 tons, TL12, MCr5.787)",
+                "{@spacecraft Modular Cutter} (50 tons, TL12, MCr10.107; ATV module MCr1.8, Fuel module MCr1, Open module MCr2)",
+                "{@spacecraft Shuttle} (95 tons, TL12, MCr15.147)",
+                "{@spacecraft Passenger Shuttle} (95 tons, TL12, MCr9.927)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "name": "Psionics",
+      "id": "ch-12",
+      "page": 228,
+      "entries": [
+        "In Traveller, a few humans (and aliens) have developed potent psionic abilities such as telepathy, telekinesis and even teleportation. Learning to properly control psionics is never easy and their use cannot always be relied upon but they are guaranteed to provide their practitioners with a dangerous edge simply not possible for normal humans.",
+        {
+          "type": "inset",
+          "name": "The Imperium: Psionics and the Law",
+          "page": 228,
+          "entries": [
+            "In the Charted Space universe, learning to harness psionics is a difficult process, made harder by the Third Imperium's ban on psionics. The Psionics Institutes that study mental powers have gone underground, following a disastrous attempt to guide human development centuries ago. In other civilisations, such as the Zhodani Consulate, psionics are a fully accepted part of the human condition."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Psionic Strength, Testing & Training",
+          "page": 228,
+          "entries": [
+            "Psionic Strength: Psionics are powered by the Psionic Strength (PSI) characteristic. This characteristic cannot be rolled during Traveller creation without the referee's permission and even then it is quite rare. To determine a Traveller's PSI, roll 2D and subtract the number of terms served by the Traveller in all careers thus far (PSI diminishes over time unless actively used). For example, a 38 year old Traveller (five terms served) would roll 2D–5 to determine their PSI. A Traveller with PSI 0 has no potential for psionic talents. Using a psionic power costs a number of PSI points, temporarily reducing the Traveller's total. As the characteristic DM for all psionic skill checks is determined by the Travellers' current PSI total, it gets harder and harder to use powers as the Traveller's PSI declines.",
+            "Recovering PSI: Expended PSI points are recovered at the rate of one point per hour, beginning three hours after the Traveller last used a psionic talent.",
+            "Institute Testing: Most teachers will charge at least Cr5000 to test the Traveller's abilities. Testing takes two weeks. If the Traveller has any PSI remaining, they can be trained. Training requires four months of work and costs Cr100000. As part of training, the Traveller may attempt to learn any of the common psionic talents on the Psionic Training table by making a PSI check. They may attempt the talents in any order but suffer DM–1 per check attempted. If a Traveller learns a talent, they gain it at skill level 0. Telepathic Potential: If a Traveller chooses Telepathy as their first talent, it will be gained automatically with no need to roll on the Psionic Training table.",
+            {
+              "type": "table",
+              "caption": "Psionic Training",
+              "colLabels": ["Talent", "Learning DM"],
+              "rows": [
+                ["Telepathy", "+4"],
+                ["Clairvoyance", "+3"],
+                ["Telekinesis", "+2"],
+                ["Awareness", "+1"],
+                ["Teleportation", "+0"],
+                ["Per previous talent acquisition check", "-1"]
+              ]
+            },
+            "Psionic Talents: Telepathy (Reading minds & communicating), Clairvoyance (Perceiving at a distance), Telekinesis (Mind over matter), Awareness (Control over one's own mind and body), Teleportation (Moving from one point to another instantly).",
+            "Using Psionic Powers: To activate a power, the Traveller must make a skill check using the appropriate skill, adding their PSI DM, along with any other appropriate DMs. They must also spend the listed number of PSI points if they succeed or one point if they fail. If this cost brings them below zero PSI, then any excess points are applied as damage. A Traveller with no PSI points cannot attempt to activate a power. Reach can be increased by one Range Band if twice the PSI Cost is paid and increased by two Range Bands if the PSI Cost is multiplied by four.",
+            {
+              "type": "table",
+              "caption": "Psionic Range",
+              "colLabels": ["Range Band", "Distance to Target"],
+              "rows": [
+                ["Personal", "Less than one metre"],
+                ["Close", "1 to 5 metres"],
+                ["Short", "6 to 10 metres"],
+                ["Medium", "11 to 50 metres"],
+                ["Long", "51 metres to 250 metres"],
+                ["Very Long", "251 metres to 500 metres"],
+                ["Distant", "501 metres to 5 kilometres"],
+                ["Very Distant", "6 kilometres to 500 kilometres"],
+                ["Continental", "501 to 5,000 kilometres"],
+                ["Planetary", "5,001 to 50,000 kilometres"]
+              ]
+            },
+            {
+              "type": "inset",
+              "name": "Using the Psion Career",
+              "page": 229,
+              "entries": [
+                "A Traveller may only attempt to enter the Psion career with the permission of the referee normally because of the single Life Event (see page 46) that allows it.",
+                "Unlike other careers, a Psion takes skills from the appropriate Specialist table instead of the Service Skills table during basic training.",
+                "The Psion must still roll to acquire talents when they determine their PSI. When rolling on the Service Skills table, if the Psion gains the skill for a talent they do not yet possess, they may attempt another roll to learn that talent.",
+                "The assignments for Psions are considered to be separate careers and a Traveller must roll for qualification as normal if they choose to change assignment during their career."
+              ]
+            },
+            {
+              "type": "inset",
+              "name": "Special Powers",
+              "page": 230,
+              "entries": [
+                "The psionic powers described here are not the only manifestations of psionic ability. There are other, rarer abilities such as precognition, electrokinesis, telepathic control or astral projection that may also be encountered but these abilities are usually plot devices used by the referee and are found in other Traveller books."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Psionic Powers, Technology & Career",
+          "page": 230,
+          "entries": [
+            "Telepathy: {@psionic Life Detection}, {@psionic Mind Link}, {@psionic Telempathy}, {@psionic Read Surface Thoughts}, {@psionic Send Thoughts}, {@psionic Suggestion}, {@psionic Probe}, {@psionic Assault}, {@psionic Shield}.",
+            "Clairvoyance: {@psionic Sense}, {@psionic Tactical Awareness}, {@psionic Clairvoyance}, {@psionic Clairaudience}, {@psionic Clairsentience}.",
+            "Telekinesis: {@psionic Telekinesis}, {@psionic Flight}, {@psionic Telekinetic Punch}, {@psionic Microkinesis}, {@psionic Pyrokinesis}.",
+            "Awareness: {@psionic Suspended Animation}, {@psionic Enhanced Strength}, {@psionic Enhanced Endurance}, {@psionic Fortitude}, {@psionic Inspiration}, {@psionic Regeneration}.",
+            "Teleportation: {@psionic Teleportation}.",
+            "Psionic Technology: Psi-Drugs (TL8: Standard Cr1000 +6/4, Double Cr4000 +9/6, Special Cr10000 +12/10), Inhibitor Drug (TL9, Cr500), Psionic Shield (TL12, Cr4000 or +10% vehicle cost), Psionic Interface (TL14, +20% cost), Teleportation Suit (TL12, Cr5000).",
+            "Career: {@career Psion} (Wild Talent, Adept, Psi-Warrior)."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "name": "Trade",
+      "id": "ch-13",
+      "page": 238,
+      "entries": [
+        "As they explore the galaxy, Travellers will have plenty of opportunities to earn money and either become rich or simply keep their spacecraft running. Some may hire out their services as mercenaries, while others concentrate on developing a network of contacts that allow them to easily find wealthy patrons. However, everyone can indulge in a little speculative trade or other commercial interests.",
+        "Travellers traditionally deal in three forms of commerce; taking on passengers, shipping freight and speculative trade.",
+        {
+          "type": "inset",
+          "name": "On Trade",
+          "page": 238,
+          "entries": [
+            "At first glance, the trading rules in this chapter may look like they will take time away from adventuring and involve a lot of dice rolling. However, a canny referee can use them to their advantage without increasing their workload.",
+            "We recommend that, for most campaigns, referees hand over this entire chapter to the Travellers and simply let them get on with it. You will find they should be able to generate a fairly regular amount of cash, which will cover their ship expenses and perhaps allow them some new equipment. Occasionally they will get a 'big score' and occasionally they will make a loss. However, overall there should be a steady progression upwards in their bank balance.",
+            "Letting the Travellers handle all their own trading allows the referee to concentrate on their own adventure, perhaps quickly revising the next section or prepping a new encounter while the Travellers work out what they want to trade next and where. It also encourages the Travellers to consult star maps and read planetary descriptions, which helps immerse themselves in the universe.",
+            "In short, referees have little to fear in letting their Travellers loose in this chapter and everyone stands to gain."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Passengers, Freight & Mail",
+          "page": 238,
+          "entries": [
+            "Passengers: High Passage, Middle Passage, Basic Passage, Low Passage. Seeking Passengers: Roll 2D on Passenger Traffic four times (once each for Low, Basic, Middle and High), applying Broker/Carouse/Streetwise Effect, Chief Steward DM, source/destination Population/Starport/Zone DMs, and distance DM-1 per parsec past first. See {@table Random Passenger} for Exciting Passengers.",
+            {
+              "type": "table",
+              "caption": "Passage and Freight",
+              "colLabels": ["Parsecs Travelled", "High Passage", "Middle Passage", "Basic Passage", "Low Passage", "Freight (per Ton)"],
+              "rows": [
+                ["1", "Cr9000", "Cr6500", "Cr2000", "Cr700", "Cr1000"],
+                ["2", "Cr14000", "Cr10000", "Cr3000", "Cr1300", "Cr1600"],
+                ["3", "Cr21000", "Cr14000", "Cr5000", "Cr2200", "Cr2600"],
+                ["4", "Cr34000", "Cr23000", "Cr8000", "Cr3900", "Cr4400"],
+                ["5", "Cr60000", "Cr40000", "Cr14000", "Cr7200", "Cr8500"],
+                ["6", "Cr210000", "Cr130000", "Cr55000", "Cr27000", "Cr32000"]
+              ]
+            },
+            "Freight: Major Cargo lots (1D x 10 tons), Minor Cargo lots (1D x 5 tons), Incidental Cargo lots (1D tons). Roll 2D on Freight Traffic three times. A freight lot cannot be broken up. Late delivery reduces payment by 1D+4 x 10%.",
+            "Mail: Roll 2D + Freight Traffic DMs (+2 if armed, -4 if TL <=5, +highest Naval/Scout rank, +highest SOC DM). On 12+, 1D containers of 5 tons each, flat rate Cr25000 per container."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Speculative Trade & Smuggling",
+          "page": 241,
+          "entries": [
+            "1. Find a supplier or local broker (Broker 8+ 1D days, Streetwise 8+ 1D days for Black Market, or Admin 8+ 1D hours online on TL8+ worlds; Starport Class A +6, B +4, C +2; -1 per previous attempt that month). Local brokers charge 10% (20% Black Market) and have Broker/Streetwise 2D/3 with DM+2.",
+            "2. Determine goods available (all Common Goods + Trade Goods matching world Trade Codes + Population code random rolls on {@table Trade Goods}; Population 3- applies DM-3 to quantity, Population 9+ grants DM+3).",
+            "3. Determine purchase price: Roll 3D + Traveller's/broker's Broker skill + largest Purchase DM - largest Sale DM - supplier's Broker skill (usually 2), then look up Purchase Price % on {@rule Trade & Commerce}.",
+            "4. Purchase goods, travel to another market, find a buyer, and determine sale price (3D + Traveller's/broker's Broker + largest Sale DM - largest Purchase DM - buyer's Broker skill)."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "name": "World and Universe Creation",
+      "id": "ch-14",
+      "page": 246,
+      "entries": [
+        "A universe needs to be created for Travellers to explore and find adventure. Many referees use published universes to save themselves a great deal of time, such as Charted Space or 2300AD. However, some referees will prefer to create their own universes. This chapter will show you how.",
+        {
+          "type": "entries",
+          "name": "Sectors, Subsectors & Star Mapping",
+          "page": 246,
+          "entries": [
+            "Sectors and Subsectors: Each subsector is an area of hexagonal cells measuring eight hexes by 10 hexes (one parsec = 3.26 light years per hex, covering 10 parsecs by eight parsecs). Sixteen subsectors (4x4) form a sector.",
+            "Star Mapping: World Occurrence (1D 4–6 in each hex; DM-2 rift, -1 sparse, +1 dense), Starport Type, Bases, Gas Giants (roll 10+ for none present), System Name, Travel Zones (Amber and Red), Polities, Communications Routes, and Trade Routes.",
+            {
+              "type": "inset",
+              "name": "Galactic Directions & Reading World Profiles",
+              "page": 247,
+              "entries": [
+                "Galactic Directions: Coreward – toward the galactic core; Rimward – toward the rim of the galaxy; Spinward – towards the direction the galaxy is rotating (or spinning); Trailing – opposite the spin of the galaxy.",
+                "Reading World Profiles: Uses base-16 hexadecimal notation (0–9, A=10 to F=15, and occasionally G=16). Example: Cogri 0101 CA6A643-9 N Ri Wa A (Name, Hex, Starport C, Size A, Atmosphere 6, Hydrographics A, Population 6, Government 4, Law Level 3, Tech Level 9, Naval Base N, Trade Codes Ri Wa, Amber Zone A)."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "World Creation Codes & Trade Codes",
+          "page": 248,
+          "entries": [
+            "Size (2D-2): Diameter from 0 (<1,000km, Asteroid) to A (16,000km, 1.4G).",
+            "Atmosphere (2D-7 + Size): From 0 (None) through 6 (Standard, Earth) up to F (Unusual). World Temperature (2D + Atmospheric/Zone DMs): Frozen (-51° or less) through Temperate (0° to 30°) to Boiling (81°+).",
+            "Hydrographics (2D-7 + Atmosphere, plus Atmosphere/Temperature DMs): Surface liquid percentage from 0 (0%–5%, Desert) to A (96%–100%, Waterworld).",
+            "Population (2D-2): Inhabitants from 0 (None) to C (Trillions, World-city).",
+            "Government (2D-7 + Population) & Factions: 0 (None) to F (Totalitarian Oligarchy). Also see {@table Cultural Differences}.",
+            "Law Level (2D-7 + Government): Restrictions on Weapons and Armour from 0 to 9+, plus The Law & Travellers encounter checks and Sentencing table.",
+            "Starport (2D + Population DMs): Class A (Excellent) down to E (Frontier) and X (No Starport). Bases rolled on 2D per Starport Facilities.",
+            "Tech Level (1D + DMs from Starport, Size, Atmosphere, Hydrographics, Population, Government) & Environmental Limits.",
+            "Travel Codes (Amber & Red) and the 18 Trade Codes (Ag, As, Ba, De, Fl, Ga, Hi, Ht, Ic, In, Lo, Lt, Na, Ni, Po, Ri, Va, Wa). Explore every UWP code table and the interactive UWP Decoder in the Worlds directory."
+          ]
+        }
+      ]
+    }
+  ]
+}

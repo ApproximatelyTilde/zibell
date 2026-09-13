@@ -1,0 +1,667 @@
+{
+  "psionic": [
+    {
+      "name": "Life Detection",
+      "source": "CRB",
+      "page": 230,
+      "talent": "Telepathy",
+      "psiCost": "1",
+      "reach": "Distant",
+      "difficulty": "Easy (4+)",
+      "characteristic": "PSI",
+      "entries": [
+        "The most elementary form of telepathy is the ability to detect the presence of other minds. Life detection enables a Traveller to sense the presence of other minds, the number of minds present, the general type of minds (animal, human and so on) and their approximate location.",
+        "Life detection is reasonably sophisticated and can distinguish intelligent beings from bacteria or unimportant animals in the area. It functions best in detecting intelligent minds. Shielded minds are undetectable. If an individual whom the telepath knows is detected using this power, they will be recognised.",
+        "Check: Easy (4+) Telepathy check ({@dice 1D} x 10 seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Mind Link",
+      "source": "CRB",
+      "page": 230,
+      "talent": "Telepathy",
+      "psiCost": "1",
+      "reach": "Distant",
+      "difficulty": "Easy (4+)",
+      "characteristic": "PSI",
+      "entries": [
+        "This power is used by telepaths to communicate with one another – it is far easier to create a long lasting telepathic link to another telepath than to a mundane. Both telepaths must use this power for it to work but once this is done, they may communicate silently with one another for a number of minutes equal to the combined Effects of their Telepathy checks.",
+        "Check: Easy (4+) Telepathy check ({@dice 1D} seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Telempathy",
+      "source": "CRB",
+      "page": 230,
+      "talent": "Telepathy",
+      "psiCost": "1",
+      "reach": "Long",
+      "difficulty": "Routine (6+)",
+      "characteristic": "PSI",
+      "entries": [
+        "The communication of emotions and basic feelings is accomplished by telempathy. This ability serves well in the handling of animals and beasts of burden but may also be applied as a psychological weapon against sophonts. Sending of emotions such as love, hate, fear and others may influence other beings (although not necessarily in the manner desired). The Effect of the Telepathy check is used to judge the strength of the emotion projected.",
+        "Telempathy also allows the emotions and feelings of others to be read by a Traveller.",
+        "Other telepaths will always recognise when someone is using telempathy to bend their emotions but others will not. The change in mood may be dramatic and inexplicable but most will simply ascribe it to the mercurial nature of human emotions.",
+        "Check: Routine (6+) Telepathy check ({@dice 1D} x 10 seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Read Surface Thoughts",
+      "source": "CRB",
+      "page": 230,
+      "talent": "Telepathy",
+      "psiCost": "2",
+      "reach": "Long",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "The most commonly known feature of telepathy is the ability to read the thoughts of other individuals. Only active and current thoughts are read by this ability, with the subject (if themselves not a telepath) unaware of the activity. Individuals with telepathic ability cannot be read due to the presence of their natural shields, unless they willingly lower their shielding. The Effect of the check determines the clarity of the telepath’s perceptions.",
+        "Check: Average (8+) Telepathy check ({@dice 1D} x 10 seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Send Thoughts",
+      "source": "CRB",
+      "page": 230,
+      "talent": "Telepathy",
+      "psiCost": "2",
+      "reach": "Distant",
+      "difficulty": "Difficult (10+)",
+      "characteristic": "PSI",
+      "entries": [
+        "Complementary to the ability to read surface thoughts is the power to send thoughts to others. Such individuals need not be telepathic themselves to receive such thoughts. Telepathic individuals are normally open to such transmissions but may close their shields against them if they become bothersome or threatening.",
+        "Check: Difficult (10+) Telepathy check ({@dice 1D} x 10 seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Suggestion",
+      "source": "CRB",
+      "page": 231,
+      "talent": "Telepathy",
+      "psiCost": "3",
+      "reach": "Short",
+      "difficulty": "Very Difficult (12+)",
+      "characteristic": "PSI",
+      "entries": [
+        "The telepath implants a thought, idea or command into the mind of another, who interprets it as their own. Unless the suggestion is plainly harmful the subject will follow the command or enact upon the idea. If the Effect of the Telepathy check is 6 or more, even suicidal suggestions will be followed.",
+        "Check: Very Difficult (12+) Telepathy check ({@dice 1D} x 10 seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Probe",
+      "source": "CRB",
+      "page": 231,
+      "talent": "Telepathy",
+      "psiCost": "4",
+      "reach": "Close",
+      "difficulty": "Very Difficult (12+)",
+      "characteristic": "PSI",
+      "entries": [
+        "The application of great psionic strength will enable a telepath to delve deep into the mind of a subject and to then read their innermost thoughts. Questioning can be used in the procedure to force the subject to divulge specific information. The telepath can easily determine deliberate untruths told (thought) by the subject. Probe cannot be used against a shielded mind. Again, the Effect of the check determines the clarity of the telepath’s perceptions.",
+        "Check: Very Difficult (12+) Telepathy check ({@dice 1D} minutes, PSI)"
+      ]
+    },
+    {
+      "name": "Assault",
+      "source": "CRB",
+      "page": 231,
+      "talent": "Telepathy",
+      "psiCost": "8",
+      "reach": "Short",
+      "difficulty": "Formidable (14+)",
+      "characteristic": "PSI",
+      "entries": [
+        "Violence may be dealt by a telepath. Against an unshielded mind, the result is automatic unconsciousness and possible death. Against a shielded mind, an instant duel ensues. An unshielded mind, when assaulted telepathically, is rendered unconscious immediately and causes Effect x 3 damage.",
+        "When a shielded mind is assaulted, the two telepaths make opposed Telepathy checks. If the attacker wins, the victim suffers damage.",
+        "Check: Formidable (14+) Telepathy check ({@dice 1D} seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Shield",
+      "source": "CRB",
+      "page": 231,
+      "talent": "Telepathy",
+      "psiCost": "0",
+      "reach": "Personal",
+      "difficulty": "Automatic",
+      "characteristic": "PSI",
+      "entries": [
+        "All telepathically enabled Travellers learn how to create a mental shield, which protects the mind against unwanted telepathic interference. Such a shield is automatically in force at all times and requires no PSI expenditure to maintain but can be lowered to allow telepathic contact or use of telepathic powers."
+      ]
+    },
+    {
+      "name": "Sense",
+      "source": "CRB",
+      "page": 231,
+      "talent": "Clairvoyance",
+      "psiCost": "1",
+      "reach": "Very Distant",
+      "difficulty": "Routine (6+)",
+      "characteristic": "PSI",
+      "entries": [
+        "The basic power to sense things at some point in the distance. A Traveller will become aware of the most rudimentary characteristics of a location when applying this ability. For example, the referee will give a basic description, without detail: ‘a room, containing four dogs’ or ‘an open plain with a tree and no animals or men present’. The clairvoyant Traveller must state the range at which they are applying the power and will generally sense the most interesting or important feature at that range. The Effect of the check determines the level of accuracy and clarity.",
+        "Check: Routine (6+) Clairvoyance check ({@dice 1D} x 10 seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Tactical Awareness",
+      "source": "CRB",
+      "page": 232,
+      "talent": "Clairvoyance",
+      "psiCost": "2",
+      "reach": "Long",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "With this power, the Traveller can perceive dangers and foes around them using their clairvoyant abilities. This enhanced spatial perception allows them to ignore the effects of darkness, smoke, fog or other environmental effects that impede vision. They may also detect hidden foes within range. The Effect of the check determines the number of combat rounds the awareness lasts.",
+        "Check: Average (8+) Clairvoyance check ({@dice 1D} seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Clairvoyance",
+      "source": "CRB",
+      "page": 232,
+      "talent": "Clairvoyance",
+      "psiCost": "1",
+      "reach": "Very Distant",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "This specific power allows actual viewing of a situation at some displaced point. The clairvoyant Traveller must state the range at which they are applying this power. The Effect of the check determines the level of detail perceived.",
+        "Check: Average (8+) Clairvoyance check ({@dice 1D} x 10 seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Clairaudience",
+      "source": "CRB",
+      "page": 232,
+      "talent": "Clairvoyance",
+      "psiCost": "1",
+      "reach": "Very Distant",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "This power is identical to clairvoyance, with the exception that it allows hearing instead of seeing.",
+        "Check: Average (8+) Clairvoyance check ({@dice 1D} x 10 seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Clairsentience",
+      "source": "CRB",
+      "page": 232,
+      "talent": "Clairvoyance",
+      "psiCost": "1",
+      "reach": "Very Distant",
+      "difficulty": "Difficult (10+)",
+      "characteristic": "PSI",
+      "entries": [
+        "A Traveller is capable of both seeing and hearing a specific situation by using this power.",
+        "Check: Difficult (10+) Clairvoyance check ({@dice 1D} x 10 seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Telekinesis",
+      "source": "CRB",
+      "page": 232,
+      "talent": "Telekinesis",
+      "psiCost": "1 per 10kg",
+      "reach": "Short",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "This basic form of the talent allows the Traveller to move objects at range. The Effect of the check determines the duration of the telekinesis in combat rounds. The number of PSI points spent determines the mass that can be moved.",
+        "Check: Average (8+) Telekinesis check ({@dice 1D} seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Flight",
+      "source": "CRB",
+      "page": 232,
+      "talent": "Telekinesis",
+      "psiCost": "5",
+      "reach": "Personal",
+      "difficulty": "Difficult (10+)",
+      "characteristic": "PSI",
+      "entries": [
+        "By applying telekinesis to their own body, the Traveller can fly, or at least levitate over short distances. The Traveller can fly for a number of rounds equal to the Effect of the check at a speed of 15 metres per round.",
+        "Check: Difficult (10+) Telekinesis check ({@dice 1D} seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Telekinetic Punch",
+      "source": "CRB",
+      "page": 232,
+      "talent": "Telekinesis",
+      "psiCost": "1",
+      "reach": "Short",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "Telekinesis can be used as a direct attack, smashing the foe with a blast of telekinetic force. The damage inflicted is equal to the Effect. Protection from any armour is applied as normal.",
+        "Check: Average (8+) Telekinesis check ({@dice 1D} seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Microkinesis",
+      "source": "CRB",
+      "page": 233,
+      "talent": "Telekinesis",
+      "psiCost": "3",
+      "reach": "Close",
+      "difficulty": "Difficult (10+)",
+      "characteristic": "PSI",
+      "entries": [
+        "This more challenging form of telekinesis allows for fine manipulation of very small or even microscopic objects. A telekinetic can use this power to pick locks, perform microsurgery, sabotage a computer system and so forth.",
+        "Check: Difficult (10+) Telekinesis check ({@dice 1D} x 10 seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Pyrokinesis",
+      "source": "CRB",
+      "page": 233,
+      "talent": "Telekinesis",
+      "psiCost": "3",
+      "reach": "Short",
+      "difficulty": "Routine (6+)",
+      "characteristic": "PSI",
+      "entries": [
+        "By exciting the substance of an object, the Traveller can raise its temperature, possibly even causing it to burst into flames.",
+        {
+          "type": "table",
+          "colLabels": [
+            "Telekinesis Effect",
+            "Target…"
+          ],
+          "rows": [
+            [
+              "0–4",
+              "becomes warmer but is undamaged."
+            ],
+            [
+              "5–8",
+              "is burnt, suffering 1D damage."
+            ],
+            [
+              "9+",
+              "suffers 2D damage and may burst into flame if flammable."
+            ]
+          ]
+        },
+        "Check: Routine (6+) Telekinesis check ({@dice 1D} x 10 seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Suspended Animation",
+      "source": "CRB",
+      "page": 233,
+      "talent": "Awareness",
+      "psiCost": "3",
+      "reach": "Personal",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "Personal body activity may be suspended for varying periods of time. A Traveller with awareness may enter a suspended animation state (similar to cold sleep but without the intrinsic danger of death) by willing themselves into it. Such a state continues for seven days, without need for food or water and with minimal air needs. The Traveller could effectively travel in a cold sleep berth, without actually undergoing cold sleep and its dangers. Suspended animation may be stopped at any time, provided external stimulus is given to awaken the sleeper (such as a friend nudging them or a mechanical alarm).",
+        "Check: Average (8+) Awareness check ({@dice 1D} minutes, PSI)"
+      ]
+    },
+    {
+      "name": "Enhanced Strength",
+      "source": "CRB",
+      "page": 233,
+      "talent": "Awareness",
+      "psiCost": "STR increase",
+      "reach": "Personal",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "PSI points may be converted to STR points on a temporary basis. The Traveller makes the commitment, reduces their available PSI by a specified number of points and increases their STR characteristic by the same amount. STR reaches its new level immediately, remains at that peak for number of minutes equal to the Effect of the Awareness check x 10 and then declines at the rate of one point per minute until the Traveller’s normal STR is reached.",
+        "Check: Average (8+) Awareness check ({@dice 1D} seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Enhanced Endurance",
+      "source": "CRB",
+      "page": 233,
+      "talent": "Awareness",
+      "psiCost": "END increase",
+      "reach": "Personal",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "PSI points may be converted to END points on a temporary basis. The Traveller makes the commitment, reduces their available PSI by a specified number of points and increases their END characteristic by the same amount. END reaches its new level immediately, remains at that peak for number of minutes equal to the Effect of the Awareness check x 10 and then declines at the rate of one point per minute until the Traveller’s normal END is reached.",
+        "Check: Average (8+) Awareness check ({@dice 1D} seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Fortitude",
+      "source": "CRB",
+      "page": 233,
+      "talent": "Awareness",
+      "psiCost": "Amount of Armour",
+      "reach": "Personal",
+      "difficulty": "Difficult (10+)",
+      "characteristic": "PSI",
+      "entries": [
+        "By channelling psychic energy to their skeletal structure and boosting their healing rate, the Traveller can enhance their ability to absorb damage. Fortitude lasts a number of rounds equal to the Effect of the Awareness check and provides Protection equal to the number of PSI points expended. Fortitude stacks with worn armour.",
+        "Check: Difficult (10+) Awareness check ({@dice 1D} seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Inspiration",
+      "source": "CRB",
+      "page": 233,
+      "talent": "Awareness",
+      "psiCost": "1",
+      "reach": "Personal",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "Through both mental and physical activities, psionic enhancement can lead to flashes of inspiration, dexterous fine-tuning and momentarily toughened physique. Inspiration adds DM+2 to any one check the Traveller attempts within the next minute.",
+        "Check: Average (8+) Awareness check ({@dice 1D} seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Regeneration",
+      "source": "CRB",
+      "page": 234,
+      "talent": "Awareness",
+      "psiCost": "Amount healed",
+      "reach": "Personal",
+      "difficulty": "Difficult (10+)",
+      "characteristic": "PSI",
+      "entries": [
+        "Wounds may be healed by the application of this power, exchanging one PSI point to regenerate one lost characteristic point. Should one session of healing be insufficient, further healing and regeneration may be applied after expended PSI is recovered. Regeneration may also be applied to the growing of new limbs or organs to replace lost ones or to heal old wounds suffered prior to psionic training. Regeneration may not be used to counteract ageing, nor may it be used to regain lost SOC.",
+        "Check: Difficult (10+) Awareness check ({@dice 1D} x 10 seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Teleportation",
+      "source": "CRB",
+      "page": 234,
+      "talent": "Teleportation",
+      "psiCost": "2+",
+      "reach": "Distant",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "Teleportation is a talent that allows effectively instantaneous movement from one point to another point, without regard to intervening matter. Psionic teleportation is limited to the movement of the teleported Traveller’s body and (for highly skilled teleports) their clothing and equipment.",
+        "Check: Average (8+) Teleportation check ({@dice 1D} seconds, PSI)",
+        "To teleport with clothing (but not armour) and up to 10kg of equipment, the Teleportation check is increased to Difficult (10+) and costs an additional 2 PSI.",
+        "To teleport with clothing (but not armour) and up to 500kg of equipment, the Teleportation check is increased to Very Difficult (12+) and costs an additional 4 PSI.",
+        "Teleportation always involves the movement of one’s body to another location. Independent items or other individuals may not be moved. Teleportation involves certain requirements in order to be accurate and to ensure obedience of the laws of physics.",
+        {
+          "type": "entries",
+          "name": "Pre-knowledge of Destination",
+          "entries": [
+            "A Traveller must always have a mental image of their destination before teleporting. This mental image is acquired by personally visiting the location first (this includes viewing it from a distance), having the mental image implanted in one’s mind (via telepathy) by another person who has visited the destination or by viewing the location through clairvoyance."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Energy and Momentum",
+          "entries": [
+            "Teleportation involves serious restrictions on movement in order to ensure the conservation of energy and momentum, two laws of physics that can cause teleporting Travellers serious issues.",
+            "On planetary surfaces, teleportation is restricted to jumps of no more than Very Distant ranges. Jumps beyond visual range involve disorientation for a period of 2D – Effect of Teleportation check x 10 seconds.",
+            "This restriction results from the law of conservation of momentum; on a rotating planet, two locations will have different rotational speeds and directions. A jump from a point on the Earth’s equator to its antipode would result in a total velocity difference between the Traveller and their surroundings of over 3,300 kilometres per hour.",
+            "Changes in altitude (actually all movement to locations of differing gravitational potential) will result in potential energy changes, manifesting themselves as alterations in body temperature. A jump of one kilometre straight down will result in an internal temperature increase of 2.5°C; this is sufficient to cause extreme fever, brain damage and even death. A jump upwards will cool the body by the same amount, with equally serious results. To be safe, a jump may not involve an elevation change of more than 400 metres and multiple jumps should not involve a cumulative elevation change of more than 600 metres in one hour. These problems may be circumvented somewhat through the use of technological devices such as energy compensators, heated suits and other means. Travellers may feel driven to invent such materials, commission their invention or seek them out from those who already have them."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Awareness of Others",
+      "source": "ACS1",
+      "page": 276,
+      "talent": "Zhodani",
+      "psiCost": "As ability +2",
+      "reach": "As ability",
+      "difficulty": "As ability",
+      "characteristic": "PSI",
+      "entries": [
+        "The psion may perform any Awareness ability but only upon others and then only if the target is not wearing, or within, a psionic shield.",
+        "Check: As ability Reach: As ability PSI Cost: As ability +2"
+      ]
+    },
+    {
+      "name": "Blocking",
+      "source": "ACS1",
+      "page": 276,
+      "talent": "Zhodani",
+      "psiCost": "4",
+      "reach": "Long",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "Psions with this talent are capable of broadcasting psionic ‘static’ over some considerable distance, which effectively blocks the use of telepathic abilities, rendering weak telepaths powerless. While a psion maintains blocking, all psions within range (not including himself) suffer a penalty to Telepathy skill checks equal to half the blocking psion’s current PSI (rounding down).",
+        "A psion entering an area being blocked in this way may make a PSI check to realise they are being blocked. The referee may make this check in secret.",
+        "Check: Average (8+) Zhodani check (1D minutes, PSI) Reach: Long PSI Cost: 4"
+      ]
+    },
+    {
+      "name": "Control",
+      "source": "ACS1",
+      "page": 276,
+      "talent": "Zhodani",
+      "psiCost": "3",
+      "reach": "Medium",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "The psion is able to control a machine’s functions, overriding fixed settings, programming routines and so forth. Machines can be switched on or off and their functions changed, as long as the device is capable of performing the instruction the psion gives to it. The Effect of the Zhodani check indicates the degree of success; lower Effects reflect a partial control over function, whilst higher effects reflect total control. Only one instruction at a time can be given to a machine.",
+        "Check: Average (8+) Zhodani check (1D x 10 minutes, PSI) Reach: Medium PSI Cost: 3"
+      ]
+    },
+    {
+      "name": "Empathic Healing",
+      "source": "ACS1",
+      "page": 276,
+      "talent": "Zhodani",
+      "psiCost": "Amount of damage transferred",
+      "reach": "Personal",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "The psion may transfer wounds from others to himself. The PSI cost is equal to the points of damage being transferred. The physical effects of the damage take immediate effect.",
+        "Check: Average (8+) Zhodani check (1D minutes, PSI) Reach: Personal PSI Cost: Amount of damage transferred"
+      ]
+    },
+    {
+      "name": "Interact",
+      "source": "ACS1",
+      "page": 276,
+      "talent": "Zhodani",
+      "psiCost": "1",
+      "reach": "Close",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "The psion can sense the flow of data within a machine. This allows the psion to react more quickly and smoothly to changes in the data flow, lowering the difficulty of all Computer checks the psion attempts, making them one level easier.",
+        "Check: Average (8+) Zhodani check (1D minutes, PSI) Reach: Close PSI Cost: 1"
+      ]
+    },
+    {
+      "name": "Interrogate",
+      "source": "ACS1",
+      "page": 276,
+      "talent": "Zhodani",
+      "psiCost": "2",
+      "reach": "Close",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "The psion can ‘communicate’ psychically with a machine, determining its physical state of repair, properties, age, programming and so forth. The psion effectively reads the psychometric aura that accompanies every device in much the same way an organic aura can be read. The Effect of the Zhodani check determines the depth and extent of the information but does not provide any measure of control. Examples of information available with Interrogate:",
+        "• Effect 0: Who made the machine, when and where.",
+        "• Effect 1: Amount of power available in batteries.",
+        "• Effect 1: State of repair/damage.",
+        "• Effect 2: Access to stored data.",
+        "• Effect 2: Specific functions.",
+        "• Effect 3: Specific hidden instructions or programming.",
+        "• Effect 4: Hidden functions.",
+        "Check: Average (8+) Zhodani check (1D minutes, PSI) Reach: Close PSI Cost: 2"
+      ]
+    },
+    {
+      "name": "Mimic",
+      "source": "ACS1",
+      "page": 277,
+      "talent": "Zhodani",
+      "psiCost": "0",
+      "reach": "Personal",
+      "difficulty": "Opposed PSI",
+      "characteristic": "PSI",
+      "entries": [
+        "A psion with this ability has a mental shield, much like any skilled telepath. However, other psions attempting to probe or use other psionic abilities against the mimic must make opposed PSI checks to succeed. If this check is failed, a telepath perceives an unshielded mind having a personality fabricated by the mimic. Clairvoyants will see and/or hear images appropriate to the mimic’s fabricated personality, instead of the mimic’s true personality."
+      ]
+    },
+    {
+      "name": "Psychic Transfer",
+      "source": "ACS1",
+      "page": 277,
+      "talent": "Zhodani",
+      "psiCost": "Amount of PSI transferred +1",
+      "reach": "Medium",
+      "difficulty": "Routine (6+)",
+      "characteristic": "PSI",
+      "entries": [
+        "The psion may transfer some or all of his PSI to another. This PSI is recovered normally.",
+        "Psychic Transfer, Psionic Strength, 1–6 seconds, Average (+0). Costs: 1+Range (Telepathy), +1 per Psionic Strength point being transferred.",
+        "Check: Routine (6+) Zhodani check (1D seconds, PSI) Reach: Medium PSI Cost: Amount of PSI transferred +1"
+      ]
+    },
+    {
+      "name": "Teleprojection",
+      "source": "ACS1",
+      "page": 277,
+      "talent": "Zhodani",
+      "psiCost": "As ability +2",
+      "reach": "As ability",
+      "difficulty": "As ability",
+      "characteristic": "PSI",
+      "entries": [
+        "The psion can perform any Teleportation abilities but only on others and then only if the target is not wearing, or within, a psionic shield. The teleported individual suffers the effects of relative motion or altitude as detailed on page 202 of the Traveller Core Rulebook.",
+        "Check: As ability Reach: As ability PSI Cost: As ability +2"
+      ]
+    },
+    {
+      "name": "Boost",
+      "source": "ACS2",
+      "page": 165,
+      "talent": "Telepathy",
+      "psiCost": "5",
+      "reach": "Short",
+      "difficulty": "Routine (6+)",
+      "characteristic": "PSI",
+      "entries": [
+        "The Boost ability allows Droyne to amplify the effects of others by combining their powers. Any number of the Droyne’s PSI points above what is being used to activate the Boost ability can be made available to whomever they are Boosting. Multiple Droyne can Boost a single individual. The duration of a Boost is up to 10 minutes, although other Droyne can take over during or after this time.",
+        "Check: Routine (6+) Telepathy (1D seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Forgetfulness",
+      "source": "ACS2",
+      "page": 166,
+      "talent": "Telepathy",
+      "psiCost": "6",
+      "reach": "Close",
+      "difficulty": "Difficult (10+)",
+      "characteristic": "PSI",
+      "entries": [
+        "Forgetfulness may be a more powerful version of the Invisibility ability. It causes the target to suffer amnesia, covering a period equal in hours to the PSI of the attacker, up to the moment of the attack and perhaps for a few moments after. These memories are not eradicated, merely suppressed, and can be recovered by medical or psionic means. If the target fails a Difficult (10+) INT check, the amnesia is total and they do not realise anything is wrong. If the check is made or the target is presented with evidence they have forgotten the past few hours, they may begin to realise something is wrong. All they can recall is a confused jumble but this may give some clues or put them on the path to recovering their memories.",
+        "Check: Difficult (10+) Telepathy (1D seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Invisibility",
+      "source": "ACS2",
+      "page": 166,
+      "talent": "Telepathy",
+      "psiCost": "0",
+      "reach": "Very Long",
+      "difficulty": "None",
+      "characteristic": "PSI",
+      "entries": [
+        "Invisibility falls within the Telepathy talent since it acts upon the minds of others but it is believed to be available to most Droyne and Chirpers as an instinctive ability. The user is not actually invisible; they can be seen as normal by cameras, motion detectors and other devices, or by psionically shielded individuals. What happens is that the target fails to notice the ‘invisible’ Droyne due to distractions, something more interesting or some other circumstance.",
+        "The Invisibility ability is activated instinctively by untrained individuals but can be selected by anyone who has the Telepathy ability. If uncontrolled, it activates whenever an individual feels threatened. If active, it affects all unshielded minds within 400 metres. This can be awkward if the sudden disappearance was unintentional. To be affected, a being must possess at least rudimentary intelligence. A Droyne or Chirper could thus become undetectable to a snake or a shark but very primitive creatures (and plants) will not be affected.",
+        "Those affected by the Invisibility ability will be quite unable to spot the Droyne and will temporarily forget about them. Even attempts to draw attention to the ‘invisible’ Droyne will fail. A shielded individual may be amused to see their companions fiddling with equipment, gazing intently at a discarded pizza box or updating their social media status whilst a party of Droyne wanders by but will find they also fail to notice attempts to point the Droyne out.",
+        "There are limitations to this ability. People under threat will snap back to focus and be able to perceive the ‘invisible’ Droyne providing they realise the threat is coming from them. A shielded Traveller who strikes",
+        "their companion to try to alert them will more than likely find themselves the target of annoyance or even retaliation, even as Droyne Warriors are levelling fusion guns. However, the Invisibility ability is relatively subtle and the target’s subconscious can break through with a warning. Essentially the target’s conscious mind is directed to other things but their eyes still see and their brain still processes the information. A gun pointed at the Traveller will usually be enough of a threat to make them take notice. There are innumerable tales of ambushes by Droyne along the lines of ‘they were right on top of us before we saw them’ or ‘we had no idea they were there until they opened fire’.",
+        "Ordinarily, spotting a Droyne using Invisibility requires a Difficult (10+) Recon or INT check. In a situation where an ‘invisible’ Droyne presents a clear threat to someone, such as aiming a weapon, or causes such a disturbance that a Traveller cannot fail to notice it, the Traveller may make an Average (8+) Recon or INT check to realise what is happening. The difficulty falls to Routine (6+) if the Droyne causes harm to the Traveller. It is still possible that the Traveller might get hurt yet fail to perceive the Droyne who just shot them. In this case the Traveller will misinterpret the situation and believe the attack came from some other source but can make another check each round until the reality of the situation finally intrudes.",
+        "A Droyne who is spotted can disappear again once the target loses track of them, either during a chaotic fight or due to losing line of sight.",
+        "Check: None"
+      ]
+    },
+    {
+      "name": "Transfer",
+      "source": "ACS2",
+      "page": 166,
+      "talent": "Telepathy",
+      "psiCost": "20",
+      "reach": "Medium",
+      "difficulty": "Average (8+)",
+      "characteristic": "PSI",
+      "entries": [
+        "The Transfer ability allows a Droyne to transfer anything they know to someone else and is often used to train young Droyne to perform various tasks. If used in this manner, a Droyne can teach another to perform any skill they know, up to their own level of skill. For this reason, large Oytrips often have specialist master-mentors in important skill areas, ensuring the Oytrip has plenty of personnel capable of performing in key areas. Training someone requires one whole day (including some time to rest, eat and perform the appropriate rituals) per skill level and skill levels must be taught one at a time.",
+        "It is also possible to transfer memories or vast amounts of information to a recipient in this manner. There may once have been an idiot-savant caste, which could have acted as a repository for all this information but it apparently became extinct. Any modern Droyne can absorb a great deal of information but it is possible to",
+        "become overloaded when carrying around thousands of years of memories or huge volumes of complex data. The ideal candidates usually come from the Drone caste, combining a relatively low INT with high PSI. Apparently, not thinking too much is the best way to keep everything straight, although even so these living memory-repositories are often distracted to the point of barely being able to function. They will pass on some or all of their memories upon command, but only at the direction of Leaders.",
+        "Whichever way it is used, the Transfer ability requires PSI 10+ and normally requires drugs, Boosting by other Droyne or certain closely-guarded transferfacilitation rituals.",
+        "Check: Average (8+) Telepathy (1 day per skill level, PSI)"
+      ]
+    },
+    {
+      "name": "Homing",
+      "source": "ACS2",
+      "page": 167,
+      "talent": "Clairvoyance",
+      "psiCost": "0",
+      "reach": "Personal",
+      "difficulty": "Routine (6+)",
+      "characteristic": "PSI",
+      "entries": [
+        "All Droyne, Chirpers and related races have an innate ability to know how far they are from their home Oytrip and in what direction. This is permanently active and functions whether or not the Droyne has received any psionic training. It may be that this ability is connected with the distress most Droyne suffer when they are away from their Oytrip. If so, the Homing ability still functions in Sports but may not cause as much distress so long as they have a home to return to. If an Oytrip is destroyed or a Droyne is ejected from it for whatever reason, the Homing ability will cease to function and the Droyne may well lose the will to live. The role of the Oytrip can be temporarily and partially replaced by the creation of a Kroyloss, or fraternity, but the need to belong to an Oytrip is such that sooner or later a wandering Droyne will leave the Kroyloss for an Oytrip or will work towards changing the fraternity into a proper community.",
+        "Check: Routine (6+) Clairvoyance (1D seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Link",
+      "source": "ACS2",
+      "page": 167,
+      "talent": "Clairvoyance",
+      "psiCost": "1",
+      "reach": "Medium",
+      "difficulty": "Easy (4+)",
+      "characteristic": "PSI",
+      "entries": [
+        "All members of a Droyne family (Dreskay) have a psionic Link, whether they are trained in Clairvoyance or not, allowing them to locate any other member of their Oytrip. For the 15 seconds the Droyne can see and hear everything their Linked family member can and will know exactly where they are.",
+        "Check: Easy (4+) Clairvoyance (1D seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Inner Eye",
+      "source": "ACS2",
+      "page": 167,
+      "talent": "Awareness",
+      "psiCost": "0",
+      "reach": "Personal",
+      "difficulty": "Easy (4+)",
+      "characteristic": "PSI",
+      "entries": [
+        "The Inner Eye ability may be connected to the casting abilities of Droyne. It allows control of metabolism and organ function and can be used to temporarily offset the effects of injury. When this ability is activated, damage is applied to the Droyne’s PSI characteristic before END, then STR, then DEX as normal. If the Droyne does not run out of PSI, the natural regeneration of PSI points will remove this ‘stored’ damage without physical harm to the Droyne.",
+        "Check: Easy (4+) Awareness (1D seconds, PSI)"
+      ]
+    },
+    {
+      "name": "Rejuvenation",
+      "source": "ACS2",
+      "page": 167,
+      "talent": "Awareness",
+      "psiCost": "0",
+      "reach": "Personal",
+      "difficulty": "Routine (6+)",
+      "characteristic": "PSI",
+      "entries": [
+        "The Rejuvenation ability is used to avoid the effects of aging. Any time a Droyne with this ability suffers a reduction of any characteristic due to age, chronic illness or similar causes (not physical injury, poisoning and the like), the loss may be taken on PSI instead. Once the Droyne’s PSI reaches zero they can no longer avoid the effects of aging. It is believed that an advanced version of this ability may exist, useable only with PSI 15+ and it was by this means that Yaskoydray achieved immortality. There is no way to prove this, and no other immortal Droyne are known to have existed.",
+        "Check: Routine (6+) Awareness (PSI)"
+      ]
+    }
+  ]
+}
