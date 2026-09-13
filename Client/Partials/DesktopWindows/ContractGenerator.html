@@ -1,0 +1,74 @@
+<div class="WindowContainer ContractGeneratorRoot" id="ContractGeneratorRoot">
+  <div class="VehicleDesignerTopBar">
+    <div class="MGT2EBookBreadcrumb">Bounty Hunter &mdash; Contract Generator (Ch. 5)</div>
+    <div class="MGT2EToolbarActions">
+      <button type="button" id="ContractGeneratorRollButton" class="Button ButtonPrimary MGT2ESmallButton">Generate Contract</button>
+      <button type="button" id="ContractGeneratorCopyJsonButton" class="Button MGT2ESmallButton">Copy JSON</button>
+    </div>
+  </div>
+
+  <div class="VehicleDesignerWorkspace">
+    <div class="VehicleDesignerControlsPane">
+      <div class="VehicleDesignerSection">
+        <div class="VehicleDesignerSectionTitle">Generator Parameters</div>
+        <div class="VehicleDesignerGrid">
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="ContractGenClientSelect">Client</label>
+            <select id="ContractGenClientSelect">
+              <option value="Auto" selected>Roll 2D (Random Client)</option>
+              <option value="Organised Crime">Organised Crime</option>
+              <option value="Corporate">Corporate</option>
+              <option value="Bail Bondsman">Bail Bondsman</option>
+              <option value="Law Enforcement">Law Enforcement</option>
+              <option value="Government">Government</option>
+              <option value="Patron">Patron</option>
+            </select>
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="ContractGenPrioritySelect">Priority</label>
+            <select id="ContractGenPrioritySelect">
+              <option value="Auto" selected>Roll 1D on Client Table</option>
+              <option value="Low">Low Priority</option>
+              <option value="Mid">Mid Priority</option>
+              <option value="High">High Priority</option>
+              <option value="Critical">Critical Priority</option>
+              <option value="Variant">Variant Contract</option>
+            </select>
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="ContractGenHubCount">Location Hubs &amp; Clues</label>
+            <select id="ContractGenHubCount">
+              <option value="1">1 Hub &amp; Clue</option>
+              <option value="2" selected>2 Hubs &amp; Clues</option>
+              <option value="3">3 Hubs &amp; Clues</option>
+            </select>
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="ContractGenIncludeVariant">Include Variant Table</label>
+            <select id="ContractGenIncludeVariant">
+              <option value="No" selected>Priority Table Only</option>
+              <option value="Yes">Also Roll Variant Objective</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="VehicleDesignerSection">
+        <div class="VehicleDesignerSectionTitle">Individual Step Rerolls</div>
+        <div class="ContractGeneratorRerollGrid">
+          <button type="button" class="Button MGT2ESmallButton ContractGenStepBtn" data-step="Objective">Reroll Objective</button>
+          <button type="button" class="Button MGT2ESmallButton ContractGenStepBtn" data-step="Opposition">Reroll Opposition</button>
+          <button type="button" class="Button MGT2ESmallButton ContractGenStepBtn" data-step="Hubs">Reroll Hubs &amp; Clues</button>
+          <button type="button" class="Button MGT2ESmallButton ContractGenStepBtn" data-step="FinalLocation">Reroll Final Location</button>
+          <button type="button" class="Button MGT2ESmallButton ContractGenStepBtn" data-step="Bounty">Reroll Bounty</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="VehicleDesignerOutputPane">
+      <div id="ContractGeneratorOutputCanvas" class="MGT2EStatblockBody">
+        <div class="MGT2EEmptyState">Click &ldquo;Generate Contract&rdquo; to roll a contract using Chapter 5 tables.</div>
+      </div>
+    </div>
+  </div>
+</div>

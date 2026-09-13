@@ -1,0 +1,1510 @@
+{
+  "book": [
+    {
+      "id": "CRB",
+      "source": "CRB",
+      "name": "Core Rulebook Update 2022",
+      "abbreviation": "CRB",
+      "published": "2021-10-22",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 3
+        },
+        {
+          "name": "Traveller Creation",
+          "page": 8
+        },
+        {
+          "name": "Skills and Tasks",
+          "page": 58
+        },
+        {
+          "name": "Combat",
+          "page": 73
+        },
+        {
+          "name": "Encounters and Dangers",
+          "page": 80
+        },
+        {
+          "name": "Equipment",
+          "page": 97
+        },
+        {
+          "name": "Vehicles",
+          "page": 136
+        },
+        {
+          "name": "Spacecraft Operations",
+          "page": 149
+        },
+        {
+          "name": "Space Combat",
+          "page": 164
+        },
+        {
+          "name": "Spacecraft Construction",
+          "page": 176
+        },
+        {
+          "name": "Common Spacecraft",
+          "page": 188
+        },
+        {
+          "name": "Psionics",
+          "page": 228
+        },
+        {
+          "name": "Trade",
+          "page": 238
+        },
+        {
+          "name": "World and Universe Creation",
+          "page": 246
+        }
+      ]
+    },
+    {
+      "id": "CSC",
+      "source": "CSC",
+      "name": "Central Supply Catalogue Update 2023",
+      "abbreviation": "CSC",
+      "published": "2022-12-22",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 3
+        },
+        {
+          "name": "Equipment Availability",
+          "page": 4
+        },
+        {
+          "name": "Armour",
+          "page": 12
+        },
+        {
+          "name": "Augments",
+          "page": 48
+        },
+        {
+          "name": "Communications",
+          "page": 62
+        },
+        {
+          "name": "Computers and Software",
+          "page": 66
+        },
+        {
+          "name": "Electronics",
+          "page": 73
+        },
+        {
+          "name": "Home Comforts",
+          "page": 80
+        },
+        {
+          "name": "Medical and Care Supplies",
+          "page": 88
+        },
+        {
+          "name": "Survival Gear",
+          "page": 97
+        },
+        {
+          "name": "Tools",
+          "page": 125
+        },
+        {
+          "name": "Weaponry",
+          "page": 131
+        },
+        {
+          "name": "Weapon Accessories",
+          "page": 174
+        },
+        {
+          "name": "Specialised Ammunition",
+          "page": 178
+        }
+      ]
+    },
+    {
+      "id": "FC",
+      "source": "FC",
+      "name": "Field Catalogue",
+      "abbreviation": "FC",
+      "published": "2022-04-22",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 2
+        },
+        {
+          "name": "Soldier Loadouts",
+          "page": 4
+        },
+        {
+          "name": "Weapon Traits",
+          "page": 6
+        },
+        {
+          "name": "Concepts and Special Circumstances",
+          "page": 9
+        },
+        {
+          "name": "Personal Weapon Design",
+          "page": 27
+        },
+        {
+          "name": "Personal and Light Support Weaponry",
+          "page": 65
+        },
+        {
+          "name": "Personal Equipment",
+          "page": 127
+        },
+        {
+          "name": "Support Weaponry",
+          "page": 141
+        },
+        {
+          "name": "Support Equipment",
+          "page": 147
+        },
+        {
+          "name": "Heavy Weaponry",
+          "page": 157
+        },
+        {
+          "name": "Heavy Equipment",
+          "page": 168
+        },
+        {
+          "name": "Vehicles",
+          "page": 175
+        },
+        {
+          "name": "Starships",
+          "page": 194
+        }
+      ]
+    },
+    {
+      "id": "HG",
+      "source": "HG",
+      "name": "High Guard Update 2022",
+      "abbreviation": "HG",
+      "published": "2022-07-29",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 3
+        },
+        {
+          "name": "Ship Design",
+          "page": 8
+        },
+        {
+          "name": "Weapons and Screens",
+          "page": 26
+        },
+        {
+          "name": "Spacecraft Options",
+          "page": 43
+        },
+        {
+          "name": "Space Stations",
+          "page": 64
+        },
+        {
+          "name": "Customising Ships",
+          "page": 70
+        },
+        {
+          "name": "The Ship's Computer",
+          "page": 73
+        },
+        {
+          "name": "Sensors",
+          "page": 76
+        },
+        {
+          "name": "Exotic Technology",
+          "page": 79
+        },
+        {
+          "name": "Crew Roles",
+          "page": 85
+        },
+        {
+          "name": "Creating Deck Plans",
+          "page": 100
+        },
+        {
+          "name": "Fighters",
+          "page": 102
+        },
+        {
+          "name": "Fleet Battles",
+          "page": 105
+        },
+        {
+          "name": "Boarding Actions",
+          "page": 125
+        },
+        {
+          "name": "Spacecraft of the Third Imperium",
+          "page": 135
+        }
+      ]
+    },
+    {
+      "id": "VHB",
+      "source": "VHB",
+      "name": "Vehicle Handbook Update 2026",
+      "abbreviation": "VHB",
+      "published": "2026-02-25",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 3
+        },
+        {
+          "name": "New Rules",
+          "page": 5
+        },
+        {
+          "name": "Vehicle Design",
+          "page": 25
+        },
+        {
+          "name": "Options",
+          "page": 57
+        },
+        {
+          "name": "Automation",
+          "page": 92
+        },
+        {
+          "name": "Weapons",
+          "page": 101
+        },
+        {
+          "name": "Modifications",
+          "page": 127
+        },
+        {
+          "name": "Biotech",
+          "page": 131
+        },
+        {
+          "name": "Vehicle Catalogue",
+          "page": 139
+        },
+        {
+          "name": "Appendices",
+          "page": 176
+        }
+      ]
+    },
+    {
+      "id": "BH",
+      "source": "BH",
+      "name": "Bounty Hunter",
+      "abbreviation": "BH",
+      "published": "2024-06-28",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 3
+        },
+        {
+          "name": "Becoming a Bounty Hunter",
+          "page": 5
+        },
+        {
+          "name": "Reputation",
+          "page": 8
+        },
+        {
+          "name": "Being a Bounty Hunter",
+          "page": 11
+        },
+        {
+          "name": "Contract Work",
+          "page": 18
+        },
+        {
+          "name": "Contracts",
+          "page": 28
+        },
+        {
+          "name": "Refereeing Bounty Hunting Campaigns",
+          "page": 78
+        },
+        {
+          "name": "Interactions Between Bounty Hunters",
+          "page": 83
+        },
+        {
+          "name": "Equipment",
+          "page": 84
+        },
+        {
+          "name": "Vehicles",
+          "page": 90
+        },
+        {
+          "name": "High Guard: Bounty Hunter",
+          "page": 95
+        },
+        {
+          "name": "Agencies",
+          "page": 109
+        },
+        {
+          "name": "Safe Houses, Hideouts and Bases of Operation",
+          "page": 120
+        },
+        {
+          "name": "Scoundrels Gallery",
+          "page": 140
+        }
+      ]
+    },
+    {
+      "id": "RHB",
+      "source": "RHB",
+      "name": "Robot Handbook",
+      "abbreviation": "RHB",
+      "published": "2022-06-24",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 2
+        },
+        {
+          "name": "Robot Design",
+          "page": 6
+        },
+        {
+          "name": "Chassis",
+          "page": 13
+        },
+        {
+          "name": "Locomotion",
+          "page": 16
+        },
+        {
+          "name": "Chassis Options",
+          "page": 19
+        },
+        {
+          "name": "Locomotion Modifications",
+          "page": 22
+        },
+        {
+          "name": "Manipulators",
+          "page": 25
+        },
+        {
+          "name": "Default Suite",
+          "page": 29
+        },
+        {
+          "name": "Zero-Slot Options",
+          "page": 31
+        },
+        {
+          "name": "Slot Cost Options",
+          "page": 41
+        },
+        {
+          "name": "Brain",
+          "page": 65
+        },
+        {
+          "name": "Skill Packages",
+          "page": 69
+        },
+        {
+          "name": "Finalisation",
+          "page": 76
+        },
+        {
+          "name": "Special Robots and Other Synthetics",
+          "page": 79
+        },
+        {
+          "name": "Other Considerations",
+          "page": 106
+        },
+        {
+          "name": "Robots as Travellers",
+          "page": 115
+        },
+        {
+          "name": "Central Supply Catalogue: Robots",
+          "page": 118
+        },
+        {
+          "name": "Robotics Control Chart",
+          "page": 124
+        },
+        {
+          "name": "Robot Catalogue",
+          "page": 125
+        },
+        {
+          "name": "Military Robots",
+          "page": 126
+        },
+        {
+          "name": "Service Robots",
+          "page": 145
+        },
+        {
+          "name": "Utility Robots",
+          "page": 175
+        },
+        {
+          "name": "Alien Robots",
+          "page": 189
+        },
+        {
+          "name": "Drones",
+          "page": 208
+        },
+        {
+          "name": "Microbots",
+          "page": 217
+        },
+        {
+          "name": "Nanorobots",
+          "page": 224
+        },
+        {
+          "name": "Androids",
+          "page": 227
+        },
+        {
+          "name": "Biological Robots",
+          "page": 236
+        },
+        {
+          "name": "Cyborgs",
+          "page": 239
+        },
+        {
+          "name": "Avatars",
+          "page": 243
+        },
+        {
+          "name": "Clones",
+          "page": 246
+        },
+        {
+          "name": "Missile Robots",
+          "page": 249
+        },
+        {
+          "name": "Vehicle Brains",
+          "page": 251
+        },
+        {
+          "name": "Ship's Brains",
+          "page": 254
+        },
+        {
+          "name": "High Technology",
+          "page": 256
+        }
+      ]
+    },
+    {
+      "id": "ACS1",
+      "source": "ACS1",
+      "name": "Aliens of Charted Space, Volume 1",
+      "abbreviation": "ACS1",
+      "published": "2020-02-19",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 2
+        },
+        {
+          "name": "Aslan",
+          "page": 4
+        },
+        {
+          "name": "Aslan Travellers",
+          "page": 15
+        },
+        {
+          "name": "Aslan Equipment",
+          "page": 46
+        },
+        {
+          "name": "Vehicles of the Aslan",
+          "page": 64
+        },
+        {
+          "name": "High Guard: Aslan",
+          "page": 68
+        },
+        {
+          "name": "The K'kree",
+          "page": 106
+        },
+        {
+          "name": "K'kree Travellers",
+          "page": 124
+        },
+        {
+          "name": "K'kree Equipment",
+          "page": 140
+        },
+        {
+          "name": "Vehicles of the K'kree",
+          "page": 148
+        },
+        {
+          "name": "High Guard: K'kree",
+          "page": 154
+        },
+        {
+          "name": "K'kree in Traveller",
+          "page": 168
+        },
+        {
+          "name": "Vargr",
+          "page": 169
+        },
+        {
+          "name": "Vargr Travellers",
+          "page": 179
+        },
+        {
+          "name": "Vargr Equipment",
+          "page": 207
+        },
+        {
+          "name": "Vehicles of the Vargr",
+          "page": 218
+        },
+        {
+          "name": "High Guard: Vargr",
+          "page": 223
+        },
+        {
+          "name": "The Zhodani",
+          "page": 242
+        },
+        {
+          "name": "Zhodani Travellers",
+          "page": 253
+        },
+        {
+          "name": "Zhodani Psionics",
+          "page": 276
+        },
+        {
+          "name": "Zhodani Equipment",
+          "page": 278
+        },
+        {
+          "name": "Vehicles of the Zhodani",
+          "page": 285
+        },
+        {
+          "name": "High Guard: Zhodani",
+          "page": 292
+        }
+      ]
+    },
+    {
+      "id": "ACS2",
+      "source": "ACS2",
+      "name": "Aliens of Charted Space, Volume 2",
+      "abbreviation": "ACS2",
+      "published": "2020-12-18",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 2
+        },
+        {
+          "name": "The Solomani",
+          "page": 4
+        },
+        {
+          "name": "A History of the Solomani",
+          "page": 7
+        },
+        {
+          "name": "The Solomani Confederation",
+          "page": 36
+        },
+        {
+          "name": "Solomani Society",
+          "page": 47
+        },
+        {
+          "name": "Governance",
+          "page": 59
+        },
+        {
+          "name": "Confederation Armed Forces",
+          "page": 69
+        },
+        {
+          "name": "Solomani Security",
+          "page": 82
+        },
+        {
+          "name": "Commerce, Law and Economics",
+          "page": 88
+        },
+        {
+          "name": "Worlds of the Confederation",
+          "page": 92
+        },
+        {
+          "name": "High Guard: Solomani",
+          "page": 98
+        },
+        {
+          "name": "Solomani Equipment",
+          "page": 116
+        },
+        {
+          "name": "Solomani Travellers",
+          "page": 123
+        },
+        {
+          "name": "The Droyne",
+          "page": 138
+        },
+        {
+          "name": "A History of the Droyne",
+          "page": 140
+        },
+        {
+          "name": "Droyne, Chirpers and Related Beings",
+          "page": 144
+        },
+        {
+          "name": "Military and Navy",
+          "page": 153
+        },
+        {
+          "name": "Politics and Commerce",
+          "page": 158
+        },
+        {
+          "name": "Droyne Worlds",
+          "page": 160
+        },
+        {
+          "name": "Droyne Psionics",
+          "page": 165
+        },
+        {
+          "name": "High Guard: Droyne",
+          "page": 168
+        },
+        {
+          "name": "Droyne Equipment",
+          "page": 180
+        },
+        {
+          "name": "Droyne Travellers",
+          "page": 187
+        },
+        {
+          "name": "Droyne as Travellers",
+          "page": 208
+        },
+        {
+          "name": "The Hivers",
+          "page": 211
+        },
+        {
+          "name": "History of the Hive Federation",
+          "page": 215
+        },
+        {
+          "name": "Races of the Hive Federation",
+          "page": 219
+        },
+        {
+          "name": "Modern Hiver Society",
+          "page": 220
+        },
+        {
+          "name": "Military and Navy",
+          "page": 222
+        },
+        {
+          "name": "Commerce and Exploration",
+          "page": 224
+        },
+        {
+          "name": "The Hive Federation",
+          "page": 225
+        },
+        {
+          "name": "Hiver Worlds",
+          "page": 230
+        },
+        {
+          "name": "High Guard: Hive Federation",
+          "page": 235
+        },
+        {
+          "name": "Hiver Starships and Spacecraft",
+          "page": 239
+        },
+        {
+          "name": "Hive Federation Equipment",
+          "page": 250
+        },
+        {
+          "name": "Hiver Travellers",
+          "page": 255
+        },
+        {
+          "name": "Hivers as Travellers",
+          "page": 270
+        }
+      ]
+    },
+    {
+      "id": "ACS3",
+      "source": "ACS3",
+      "name": "Aliens of Charted Space, Volume 3",
+      "abbreviation": "ACS3",
+      "published": "2022-09-30",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 2
+        },
+        {
+          "name": "The Darrians",
+          "page": 4
+        },
+        {
+          "name": "Darrian History",
+          "page": 21
+        },
+        {
+          "name": "Darrian Travellers",
+          "page": 36
+        },
+        {
+          "name": "Central Supply Catalogue: Darrian",
+          "page": 62
+        },
+        {
+          "name": "Vehicles of the Darrians",
+          "page": 71
+        },
+        {
+          "name": "High Guard of the Darrians",
+          "page": 75
+        },
+        {
+          "name": "The Geonee",
+          "page": 92
+        },
+        {
+          "name": "Geonee History",
+          "page": 109
+        },
+        {
+          "name": "Geonee Travellers",
+          "page": 118
+        },
+        {
+          "name": "Central Supply Catalogue: Geonee",
+          "page": 126
+        },
+        {
+          "name": "Vehicles of the Geonee",
+          "page": 137
+        },
+        {
+          "name": "High Guard of the Geonee",
+          "page": 139
+        },
+        {
+          "name": "The Dolphins",
+          "page": 155
+        },
+        {
+          "name": "Dolphin Travellers",
+          "page": 168
+        },
+        {
+          "name": "Central Supply Catalogue: Dolphins",
+          "page": 174
+        },
+        {
+          "name": "Vehicles of the Dolphins",
+          "page": 182
+        },
+        {
+          "name": "High Guard: Dolphins",
+          "page": 187
+        },
+        {
+          "name": "The Orca",
+          "page": 196
+        },
+        {
+          "name": "The Orca Homeworld",
+          "page": 206
+        },
+        {
+          "name": "Orca Travellers",
+          "page": 218
+        },
+        {
+          "name": "Central Supply Catalogue: Orca",
+          "page": 224
+        },
+        {
+          "name": "The Bwaps",
+          "page": 228
+        },
+        {
+          "name": "The Bwap Homeworld",
+          "page": 243
+        },
+        {
+          "name": "Bwap Travellers",
+          "page": 253
+        },
+        {
+          "name": "Central Supply Catalogue: Bwaps",
+          "page": 255
+        },
+        {
+          "name": "Vehicles of the Bwaps",
+          "page": 261
+        },
+        {
+          "name": "High Guard of the Bwaps",
+          "page": 267
+        }
+      ]
+    },
+    {
+      "id": "ACS4",
+      "source": "ACS4",
+      "name": "Aliens of Charted Space, Volume 4",
+      "abbreviation": "ACS4",
+      "published": "2023-09-01",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 2
+        },
+        {
+          "name": "The Suerrat",
+          "page": 4
+        },
+        {
+          "name": "The Suerrat Cultural Region",
+          "page": 21
+        },
+        {
+          "name": "The Suerrat Homeworld",
+          "page": 24
+        },
+        {
+          "name": "Suerrat History",
+          "page": 38
+        },
+        {
+          "name": "Suerrat Travellers",
+          "page": 48
+        },
+        {
+          "name": "Central Supply Catalogue: Suerrat",
+          "page": 54
+        },
+        {
+          "name": "High Guard of the Suerrat",
+          "page": 60
+        },
+        {
+          "name": "The Za'tachk",
+          "page": 70
+        },
+        {
+          "name": "The Za'tachk Homeworld",
+          "page": 84
+        },
+        {
+          "name": "Za'tachk History",
+          "page": 95
+        },
+        {
+          "name": "The Za'tachk Alignment",
+          "page": 100
+        },
+        {
+          "name": "Za'tachk Travellers",
+          "page": 104
+        },
+        {
+          "name": "Central Supply Catalogue: Za'tachk",
+          "page": 113
+        },
+        {
+          "name": "Vehicles of the Za'tachk",
+          "page": 118
+        },
+        {
+          "name": "High Guard of the Za'tachk",
+          "page": 123
+        },
+        {
+          "name": "The Gurvin",
+          "page": 142
+        },
+        {
+          "name": "Gurvin History",
+          "page": 158
+        },
+        {
+          "name": "The Gurvin Interstellar Democratic Republic",
+          "page": 163
+        },
+        {
+          "name": "Gurvin Travellers",
+          "page": 167
+        },
+        {
+          "name": "High Guard of the Gurvin",
+          "page": 169
+        },
+        {
+          "name": "The Tezcat",
+          "page": 179
+        },
+        {
+          "name": "The Tezcat Homeworld",
+          "page": 198
+        },
+        {
+          "name": "Tezcat History",
+          "page": 210
+        },
+        {
+          "name": "Tezcat Travellers",
+          "page": 224
+        },
+        {
+          "name": "Central Supply Catalogue: Tezcat",
+          "page": 231
+        },
+        {
+          "name": "High Guard of the Tezcat",
+          "page": 233
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "source": "C",
+      "name": "Traveller Companion Update 2024",
+      "abbreviation": "C",
+      "published": "2024-02-09",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 3
+        },
+        {
+          "name": "Characteristics",
+          "page": 4
+        },
+        {
+          "name": "Alternate Traveller Creation",
+          "page": 13
+        },
+        {
+          "name": "Allies, Contacts, Rivals and Enemies",
+          "page": 25
+        },
+        {
+          "name": "Pre-Career Options",
+          "page": 32
+        },
+        {
+          "name": "Additional Careers",
+          "page": 35
+        },
+        {
+          "name": "Training and Experience",
+          "page": 41
+        },
+        {
+          "name": "Broad Skills and Specialities",
+          "page": 43
+        },
+        {
+          "name": "Alternate Play Styles",
+          "page": 47
+        },
+        {
+          "name": "Combat",
+          "page": 49
+        },
+        {
+          "name": "Gravity and Related Effects",
+          "page": 58
+        },
+        {
+          "name": "Atmosphere and Vacuum",
+          "page": 64
+        },
+        {
+          "name": "Diseases, Toxins and Chemicals",
+          "page": 71
+        },
+        {
+          "name": "Starvation and Thirst",
+          "page": 80
+        },
+        {
+          "name": "Effects of Temperature",
+          "page": 82
+        },
+        {
+          "name": "Terrain, Conditions and Movement",
+          "page": 84
+        },
+        {
+          "name": "Animal Encounters",
+          "page": 93
+        },
+        {
+          "name": "Vehicle Damage",
+          "page": 111
+        },
+        {
+          "name": "Refereeing Traveller",
+          "page": 112
+        },
+        {
+          "name": "Interpreting UWP Data",
+          "page": 120
+        },
+        {
+          "name": "Travellermap and the Wiki",
+          "page": 125
+        },
+        {
+          "name": "Starports and Spaceports",
+          "page": 133
+        },
+        {
+          "name": "Legalities and Lawbreaking",
+          "page": 143
+        },
+        {
+          "name": "Slower-than-Light",
+          "page": 148
+        },
+        {
+          "name": "The Jump Drive",
+          "page": 149
+        },
+        {
+          "name": "Travelling in Normal Space",
+          "page": 156
+        },
+        {
+          "name": "Mine Warfare",
+          "page": 160
+        },
+        {
+          "name": "Gas Giant Operations",
+          "page": 163
+        },
+        {
+          "name": "Transponders, Registry and Mortgages",
+          "page": 165
+        },
+        {
+          "name": "Missiles and Torpedoes",
+          "page": 167
+        },
+        {
+          "name": "Vector-Based Space Combat",
+          "page": 169
+        },
+        {
+          "name": "Starship Automation",
+          "page": 178
+        },
+        {
+          "name": "Gravitic Shielding",
+          "page": 179
+        },
+        {
+          "name": "Starship Weaponry",
+          "page": 180
+        }
+      ]
+    },
+    {
+      "id": "MB1",
+      "source": "MB1",
+      "name": "Mercenary Book 1: Mercenaries in the Far Future",
+      "abbreviation": "MB1",
+      "published": "2022-02-17",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 2
+        },
+        {
+          "name": "Warfare in 5-Dimensional Battlespace",
+          "page": 4
+        },
+        {
+          "name": "Key Concepts",
+          "page": 12
+        },
+        {
+          "name": "Travellers in a Mercenary Campaign",
+          "page": 19
+        },
+        {
+          "name": "Running a Mercenary Campaign",
+          "page": 27
+        },
+        {
+          "name": "Tickets",
+          "page": 38
+        },
+        {
+          "name": "Force Capability Assessment",
+          "page": 49
+        },
+        {
+          "name": "Unit Characteristics",
+          "page": 62
+        },
+        {
+          "name": "Force Capability Record",
+          "page": 71
+        },
+        {
+          "name": "Mission and Operation Resolution",
+          "page": 72
+        },
+        {
+          "name": "Resolving Combat",
+          "page": 80
+        },
+        {
+          "name": "Tactics",
+          "page": 89
+        },
+        {
+          "name": "Environment",
+          "page": 94
+        },
+        {
+          "name": "Detailed Resolution",
+          "page": 98
+        }
+      ]
+    },
+    {
+      "id": "MB2",
+      "source": "MB2",
+      "name": "Mercenary Book 2: Running a Mercenary Force",
+      "abbreviation": "MB2",
+      "published": "2022-02-17",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 2
+        },
+        {
+          "name": "Forming a Unit",
+          "page": 6
+        },
+        {
+          "name": "Recruiting and Training",
+          "page": 12
+        },
+        {
+          "name": "Equipping the Unit",
+          "page": 19
+        },
+        {
+          "name": "Unit and Personnel Traits",
+          "page": 31
+        },
+        {
+          "name": "Finding Employment",
+          "page": 34
+        },
+        {
+          "name": "Running the Unit",
+          "page": 42
+        }
+      ]
+    },
+    {
+      "id": "MB3",
+      "source": "MB3",
+      "name": "Mercenary Book 3: In the Field",
+      "abbreviation": "MB3",
+      "published": "2022-02-17",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 2
+        },
+        {
+          "name": "Using Tickets",
+          "page": 4
+        },
+        {
+          "name": "Background Information",
+          "page": 6
+        },
+        {
+          "name": "Team or Section Tickets",
+          "page": 10
+        },
+        {
+          "name": "Platoon Tickets",
+          "page": 27
+        },
+        {
+          "name": "Company Tickets",
+          "page": 40
+        },
+        {
+          "name": "Battalion Tickets",
+          "page": 55
+        },
+        {
+          "name": "Specialist Tickets",
+          "page": 70
+        },
+        {
+          "name": "Ticket-Adventures",
+          "page": 79
+        },
+        {
+          "name": "Brokers and Dealers",
+          "page": 91
+        },
+        {
+          "name": "Allies and Opposition",
+          "page": 97
+        }
+      ]
+    },
+    {
+      "id": "SF",
+      "source": "SF",
+      "name": "Specialist Forces",
+      "abbreviation": "SF",
+      "published": "2022-05-13",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 2
+        },
+        {
+          "name": "Special Operations and Special Forces",
+          "page": 4
+        },
+        {
+          "name": "Combat Specialists",
+          "page": 8
+        },
+        {
+          "name": "Reconnaissance and Stealth Specialists",
+          "page": 20
+        },
+        {
+          "name": "Engineering and Heavy Weapons Specialists",
+          "page": 29
+        },
+        {
+          "name": "Protected Forces",
+          "page": 54
+        },
+        {
+          "name": "Non-Combat Specialists",
+          "page": 75
+        },
+        {
+          "name": "Security and Intelligence Specialists",
+          "page": 84
+        },
+        {
+          "name": "Starmercs",
+          "page": 94
+        },
+        {
+          "name": "Boarding Actions",
+          "page": 109
+        },
+        {
+          "name": "Mercenary Vessels and Modules",
+          "page": 125
+        }
+      ]
+    },
+    {
+      "id": "AFFW",
+      "source": "AFFW",
+      "name": "Armies of the Fifth Frontier War",
+      "abbreviation": "AFFW",
+      "published": "2025-08-08",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 3
+        },
+        {
+          "name": "Travellers and the Military",
+          "page": 7
+        },
+        {
+          "name": "The Fifth Frontier War",
+          "page": 19
+        },
+        {
+          "name": "Military Organisation",
+          "page": 31
+        },
+        {
+          "name": "Weapons and Equipment",
+          "page": 42
+        },
+        {
+          "name": "The Unified Armies of the Imperium",
+          "page": 78
+        },
+        {
+          "name": "The Armies of the Zhodani Consulate",
+          "page": 126
+        },
+        {
+          "name": "Ground Forces of the Sword Worlds Confederation",
+          "page": 153
+        },
+        {
+          "name": "Ground Forces of the Darrian Confederation",
+          "page": 161
+        }
+      ]
+    },
+    {
+      "id": "WBHB",
+      "source": "WBHB",
+      "name": "World Builder Handbook",
+      "abbreviation": "WBHB",
+      "published": "2024-05-07",
+      "author": "Mongoose Publishing",
+      "group": "sourcebook",
+      "contents": [
+        {
+          "name": "Introduction",
+          "page": 2
+        },
+        {
+          "name": "IISS Overview",
+          "page": 7
+        },
+        {
+          "name": "Stars",
+          "page": 14
+        },
+        {
+          "name": "System Worlds and Orbits",
+          "page": 36
+        },
+        {
+          "name": "World Physical Characteristics",
+          "page": 69
+        },
+        {
+          "name": "World Social Characteristics",
+          "page": 147
+        },
+        {
+          "name": "Special Circumstances",
+          "page": 219
+        },
+        {
+          "name": "Equipment",
+          "page": 235
+        },
+        {
+          "name": "Glossary",
+          "page": 244
+        },
+        {
+          "name": "Checklists",
+          "page": 246
+        },
+        {
+          "name": "Designer's Notes",
+          "page": 255
+        }
+      ]
+    }
+  ]
+}

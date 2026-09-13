@@ -1,0 +1,195 @@
+<div class="WindowContainer VehicleDesignerRoot" id="VehicleDesignerRoot">
+  <div class="VehicleDesignerTopBar">
+    <div class="MGT2EBookBreadcrumb">Vehicle Handbook Update 2026 &mdash; Interactive Vehicle Designer (Ch. 3 &amp; Appendix III)</div>
+    <div class="MGT2EToolbarActions">
+      <button type="button" id="VehicleDesignerResetButton" class="Button MGT2ESmallButton">Reset</button>
+      <button type="button" id="VehicleDesignerCopyJsonButton" class="Button ButtonPrimary MGT2ESmallButton">Copy JSON</button>
+    </div>
+  </div>
+
+  <div class="VehicleDesignerWorkspace">
+    <div class="VehicleDesignerControlsPane">
+      <div class="VehicleDesignerSection">
+        <div class="VehicleDesignerSectionTitle">1. Chassis &amp; Vehicle Type</div>
+        <div class="VehicleDesignerGrid">
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignName">Vehicle Name</label>
+            <input type="text" id="VehicleDesignName" value="Custom Utility Vehicle" />
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignTechLevel">Tech Level</label>
+            <input type="number" id="VehicleDesignTechLevel" min="0" max="19" value="10" />
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignType">Vehicle Type</label>
+            <select id="VehicleDesignType">
+              <option value="Aeroplane">Aeroplane</option>
+              <option value="Airship">Airship</option>
+              <option value="GravVehicle">Grav Vehicle</option>
+              <option value="GroundVehicle" selected>Ground Vehicle</option>
+              <option value="Hovercraft">Hovercraft</option>
+              <option value="Rotorcraft">Rotorcraft</option>
+              <option value="Structure">Structure</option>
+              <option value="Submersible">Submersible</option>
+              <option value="Walker">Walker</option>
+              <option value="Watercraft">Watercraft</option>
+            </select>
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignSpaces">Base Spaces</label>
+            <input type="number" id="VehicleDesignSpaces" min="1" max="50000" value="12" />
+          </div>
+          <div class="VehicleDesignerField HiddenElement" id="VehicleDesignGasField">
+            <label class="FormLabel" for="VehicleDesignGasType">Airship Lift Gas</label>
+            <select id="VehicleDesignGasType">
+              <option value="HotAir">Hot Air (TL 3, 1%)</option>
+              <option value="Helium" selected>Helium (TL 5, 1.5%, x2 Range)</option>
+              <option value="Hydrogen">Hydrogen (TL 4, 2%, x2 Range)</option>
+              <option value="Vacuum">Vacuum (TL 12, 2.5%, Unlimited)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="VehicleDesignerSection">
+        <div class="VehicleDesignerSectionTitle">2. Features</div>
+        <div id="VehicleDesignFeaturesGrid" class="VehicleDesignerCheckboxGrid"></div>
+      </div>
+
+      <div class="VehicleDesignerSection">
+        <div class="VehicleDesignerSectionTitle">3. Customisations</div>
+        <div class="VehicleDesignerGrid">
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignPowerPlant">Power Plant</label>
+            <select id="VehicleDesignPowerPlant">
+              <option value="Standard" selected>Standard (Default)</option>
+              <option value="Unpowered">Unpowered (+25% Spaces, -25% Cost)</option>
+              <option value="Muscle">Muscle Power (TL 0)</option>
+              <option value="Wind">Wind Power (TL 1)</option>
+              <option value="Grid">Grid Power (TL 6)</option>
+              <option value="Beamed">Beamed Power (TL 7)</option>
+              <option value="Fission">Fission Power (TL 6)</option>
+              <option value="Fusion">Fusion Power (TL 9)</option>
+              <option value="FusionPlus">Fusion+ Power (TL 12)</option>
+              <option value="Solar">Solar Power (TL 7)</option>
+              <option value="Antimatter">Antimatter Power (TL 18)</option>
+            </select>
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignSpeedMod">Speed Modification</label>
+            <select id="VehicleDesignSpeedMod">
+              <option value="-3">-3 Bands (+30% Spaces, -30% Cost)</option>
+              <option value="-2">-2 Bands (+20% Spaces, -20% Cost)</option>
+              <option value="-1">-1 Band (+10% Spaces, -10% Cost)</option>
+              <option value="0" selected>Standard (0)</option>
+              <option value="1">+1 Band (-20% Spaces, +100% Cost)</option>
+              <option value="2">+2 Bands (-40% Spaces, +200% Cost)</option>
+              <option value="3">+3 Bands (-60% Spaces, +300% Cost)</option>
+            </select>
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignFuelEff">Fuel Efficiency</label>
+            <select id="VehicleDesignFuelEff">
+              <option value="-3">-75% Range (-30% Cost)</option>
+              <option value="-2">-50% Range (-20% Cost)</option>
+              <option value="-1">-25% Range (-10% Cost)</option>
+              <option value="0" selected>Standard (0)</option>
+              <option value="1">+50% Range (+25% Cost)</option>
+              <option value="2">+100% Range (+50% Cost)</option>
+              <option value="3">+150% Range (+75% Cost)</option>
+            </select>
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignFuelCap">Fuel Capacity</label>
+            <select id="VehicleDesignFuelCap">
+              <option value="-2">-50% Range (+20% Spaces)</option>
+              <option value="-1">-25% Range (+10% Spaces)</option>
+              <option value="0" selected>Standard (0)</option>
+              <option value="1">+25% Range (-10% Spaces)</option>
+              <option value="2">+50% Range (-20% Spaces)</option>
+              <option value="3">+75% Range (-30% Spaces)</option>
+              <option value="4">+100% Range (-40% Spaces)</option>
+            </select>
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignHullMod">Structural Reinforcement</label>
+            <select id="VehicleDesignHullMod">
+              <option value="Standard" selected>Standard Hull</option>
+              <option value="Reinforced">Reinforced Hull (+10% Hull, +50% Cost)</option>
+              <option value="Light">Light Hull (-25% Hull, -25% Cost)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="VehicleDesignerSection">
+        <div class="VehicleDesignerSectionTitle">4. Added Armour (6 Facings)</div>
+        <div class="VehicleDesignerArmourGrid">
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignArmourForward">Forward</label>
+            <input type="number" id="VehicleDesignArmourForward" min="0" max="500" value="0" />
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignArmourPort">Port</label>
+            <input type="number" id="VehicleDesignArmourPort" min="0" max="500" value="0" />
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignArmourDorsal">Dorsal</label>
+            <input type="number" id="VehicleDesignArmourDorsal" min="0" max="500" value="0" />
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignArmourAft">Aft</label>
+            <input type="number" id="VehicleDesignArmourAft" min="0" max="500" value="0" />
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignArmourStarboard">Starboard</label>
+            <input type="number" id="VehicleDesignArmourStarboard" min="0" max="500" value="0" />
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignArmourVentral">Ventral</label>
+            <input type="number" id="VehicleDesignArmourVentral" min="0" max="500" value="0" />
+          </div>
+        </div>
+      </div>
+
+      <div class="VehicleDesignerSection">
+        <div class="VehicleDesignerSectionTitle">5. Crew, Passengers &amp; Cargo</div>
+        <div class="VehicleDesignerGrid">
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignCrew">Crew</label>
+            <input type="number" id="VehicleDesignCrew" min="0" max="5000" value="1" />
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignPassengers">Passengers</label>
+            <input type="number" id="VehicleDesignPassengers" min="0" max="5000" value="3" />
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignComfortBonus">Extra Comfort Points</label>
+            <input type="number" id="VehicleDesignComfortBonus" min="0" max="5000" value="0" />
+          </div>
+          <div class="VehicleDesignerField">
+            <label class="FormLabel" for="VehicleDesignCargoSpaces">Cargo Spaces (250kg each)</label>
+            <input type="number" id="VehicleDesignCargoSpaces" min="0" max="50000" value="2" />
+          </div>
+        </div>
+      </div>
+
+      <div class="VehicleDesignerSection">
+        <div class="VehicleDesignerSectionTitle">6. Options &amp; Weapons</div>
+        <div class="VehicleDesignerAddRow">
+          <input type="text" id="VehicleDesignCustomItemName" placeholder="Option or weapon name..." />
+          <input type="number" id="VehicleDesignCustomItemSpaces" min="0" step="1" value="1" title="Spaces" />
+          <input type="number" id="VehicleDesignCustomItemCost" min="0" step="100" value="1000" title="Cost (Cr)" />
+          <button type="button" id="VehicleDesignAddItemButton" class="Button MGT2ESmallButton">+ Add</button>
+        </div>
+        <div id="VehicleDesignCustomItemsList" class="VehicleDesignerCustomItemsList"></div>
+      </div>
+    </div>
+
+    <div class="CompendiumDivider"></div>
+
+    <div class="VehicleDesignerOutputPane">
+      <div class="MGT2EStatblockCanvas" id="VehicleDesignerOutputCanvas"></div>
+    </div>
+  </div>
+</div>

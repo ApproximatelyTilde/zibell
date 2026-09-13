@@ -1,0 +1,14 @@
+__pycache__/
+.agents/
+.pytest_cache/
+.uv_cache/
+.venv*/
+.vscode/
+node_modules/
+Scratch/
+
+.env
+.env.docker
+debug.log
+Client/Resources/JS/**/*.js
+Client/Resources/JS/**/*.js.map

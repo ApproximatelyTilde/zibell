@@ -1,0 +1,295 @@
+sources:
+- id: CRB
+  name: Core Rulebook Update 2022
+  abbreviation: CRB
+  filename: Core Rulebook Update 2022.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2021-10-22'
+  pdfRevisionDate: '2026-01-01'
+  edition: MGT2E Update 2022
+  pageOffset: 1
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  - name: Index
+    pdfPages: [263, 266]
+    reason: Back-of-book index and cover
+  status: Active
+- id: CSC
+  name: Central Supply Catalogue Update 2023
+  abbreviation: CSC
+  filename: Central Supply Catalogue Update 2023.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2022-12-22'
+  edition: MGT2E Update 2023
+  pageOffset: 1
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  - name: Index
+    pdfPages: [183, 186]
+    reason: Back-of-book index and cover
+  status: Active
+- id: FC
+  name: Field Catalogue
+  abbreviation: FC
+  filename: Field Catalogue.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2022-04-22'
+  edition: MGT2E
+  pageOffset: 1
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  status: Active
+- id: HG
+  name: High Guard Update 2022
+  abbreviation: HG
+  filename: High Guard.new
+  sourceKind: imageDirectory
+  publisher: Mongoose Publishing
+  publishedDate: '2022-07-29'
+  edition: MGT2E Update 2022
+  pageOffset: 1
+  fallbackArtworkFilename: High Guard.old.pdf
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  status: Active
+- id: VHB
+  name: Vehicle Handbook Update 2026
+  abbreviation: VHB
+  filename: Vehicle Handbook Update 2026.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2026-02-25'
+  edition: MGT2E Update 2026
+  pageOffset: 1
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  - name: Index and Back Cover
+    pdfPages: [189, 194]
+    reason: Back-of-book index and cover
+  status: Active
+- id: BH
+  name: Bounty Hunter
+  abbreviation: BH
+  filename: Bounty Hunter.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2024-06-28'
+  edition: MGT2E
+  pageOffset: 1
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  - name: Index and Back Cover
+    pdfPages: [159, 178]
+    reason: Back-of-book index, sheets, and cover
+  status: Active
+- id: RHB
+  name: Robot Handbook
+  abbreviation: RHB
+  filename: Robot Handbook.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2022-06-24'
+  edition: MGT2E
+  pageOffset: 1
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  - name: Index and Back Cover
+    pdfPages: [261, 265]
+    reason: Back-of-book index and cover
+  status: Active
+- id: ACS1
+  name: Aliens of Charted Space, Volume 1
+  abbreviation: ACS1
+  filename: Aliens of Charted Space, Volume 1.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2020-02-19'
+  pdfRevisionDate: '2026-10-28'
+  edition: MGT2E
+  pageOffset: 1
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  - name: Back Cover
+    pdfPages: [306, 306]
+    reason: Back cover
+  status: Active
+- id: ACS2
+  name: Aliens of Charted Space, Volume 2
+  abbreviation: ACS2
+  filename: Aliens of Charted Space, Volume 2.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2020-12-18'
+  edition: MGT2E
+  pageOffset: 1
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  status: Active
+- id: ACS3
+  name: Aliens of Charted Space, Volume 3
+  abbreviation: ACS3
+  filename: Aliens of Charted Space, Volume 3.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2022-09-30'
+  edition: MGT2E
+  pageOffset: 1
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  - name: Index and Back Cover
+    pdfPages: [295, 298]
+    reason: Back-of-book index and cover
+  status: Active
+- id: ACS4
+  name: Aliens of Charted Space, Volume 4
+  abbreviation: ACS4
+  filename: Aliens of Charted Space, Volume 4.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2023-09-01'
+  edition: MGT2E
+  pageOffset: 1
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  - name: Index and Back Cover
+    pdfPages: [264, 266]
+    reason: Back-of-book index and cover
+  status: Active
+- id: C
+  name: Traveller Companion Update 2024
+  abbreviation: C
+  filename: Companion Update 2024.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2024-02-09'
+  edition: MGT2E Update 2024
+  pageOffset: 1
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  - name: Index and Back Cover
+    pdfPages: [184, 186]
+    reason: Back-of-book index and cover
+  status: Active
+- id: MB1
+  name: 'Mercenary Book 1: Mercenaries in the Far Future'
+  abbreviation: MB1
+  filename: Mercenary Box Set.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2022-02-17'
+  edition: MGT2E
+  pageOffset: 1
+  pageRange: [1, 122]
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  status: Active
+- id: MB2
+  name: 'Mercenary Book 2: Running a Mercenary Force'
+  abbreviation: MB2
+  filename: Mercenary Box Set.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2022-02-17'
+  edition: MGT2E
+  pageOffset: 122
+  pageRange: [123, 171]
+  excludedSections:
+  - name: Booklet Cover and Copyright
+    pdfPages: [123, 123]
+    reason: Booklet cover and legal boilerplate
+  status: Active
+- id: MB3
+  name: 'Mercenary Book 3: In the Field'
+  abbreviation: MB3
+  filename: Mercenary Box Set.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2022-02-17'
+  edition: MGT2E
+  pageOffset: 171
+  pageRange: [172, 276]
+  excludedSections:
+  - name: Booklet Cover and Copyright
+    pdfPages: [172, 172]
+    reason: Booklet cover and legal boilerplate
+  - name: 'Mercenary Adventure 0: Trial by Fire'
+    pdfPages: [277, 308]
+    reason: Setting-specific New Moscow tutorial adventure with no unique general rules
+  status: Active
+- id: SF
+  name: Specialist Forces
+  abbreviation: SF
+  filename: Specialist Forces.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2022-05-13'
+  edition: MGT2E
+  pageOffset: 1
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  status: Active
+- id: AFFW
+  name: Armies of the Fifth Frontier War
+  abbreviation: AFFW
+  filename: Armies of the Fifth Frontier War.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2025-08-08'
+  edition: MGT2E
+  pageOffset: 1
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  - name: Index and Back Cover
+    pdfPages: [168, 170]
+    reason: Back-of-book index and cover
+  status: Active
+- id: WBHB
+  name: World Builder Handbook
+  abbreviation: WBHB
+  filename: World Builder Handbook.pdf
+  sourceKind: pdf
+  publisher: Mongoose Publishing
+  publishedDate: '2024-05-07'
+  edition: MGT2E
+  pageOffset: 1
+  excludedSections:
+  - name: Front Cover and Copyright
+    pdfPages: [1, 2]
+    reason: Cover and legal boilerplate
+  - name: Index and Back Cover
+    pdfPages: [257, 258]
+    reason: Back-of-book index and cover
+  status: Active
