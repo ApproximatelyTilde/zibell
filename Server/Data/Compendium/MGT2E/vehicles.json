@@ -1,0 +1,1427 @@
+{
+  "vehicle": [
+    {
+      "name": "Ground Car",
+      "source": "CRB",
+      "page": 137,
+      "techLevel": 8,
+      "skill": "Drive (wheel)",
+      "agility": 0,
+      "speedCruising": "Slow",
+      "speedMaximum": "Medium",
+      "range": "400 (600)",
+      "rangeKilometers": 400,
+      "crew": 1,
+      "passengers": 3,
+      "cargo": "0.5 tons",
+      "cargoCapacityKg": 500,
+      "armor": "Front 2, Rear 2, Sides 2",
+      "armorFront": 2,
+      "armorRear": 2,
+      "armorSides": 2,
+      "hullPoints": 12,
+      "shippingTonnage": 3,
+      "costCredits": 6500,
+      "costDisplay": "Cr6500",
+      "equipment": [
+        "Entertainment system",
+        "Navigation system (basic)"
+      ],
+      "weapons": [],
+      "entries": [
+        "A conventional wheeled automobile. The example shown here represents the next generation our own world can expect to see in the small economy range. It provides cheap, practical motoring."
+      ]
+    },
+    {
+      "name": "Air/Raft",
+      "source": "CRB",
+      "page": 144,
+      "techLevel": 8,
+      "skill": "Flyer (grav)",
+      "agility": 1,
+      "speedCruising": "Medium",
+      "speedMaximum": "High",
+      "range": "1,000 (1,500)",
+      "rangeKilometers": 1000,
+      "crew": 1,
+      "passengers": 5,
+      "cargo": "0.25 tons",
+      "cargoCapacityKg": 250,
+      "armor": "Front 10, Rear 10, Sides 10",
+      "armorFront": 10,
+      "armorRear": 10,
+      "armorSides": 10,
+      "hullPoints": 16,
+      "shippingTonnage": 4,
+      "costCredits": 250000,
+      "costDisplay": "Cr250000",
+      "equipment": [
+        "Open vehicle",
+        "Autopilot (improved)",
+        "Communications System (improved)",
+        "Computer/1",
+        "Entertainment System",
+        "Navigation System (basic)",
+        "Sensor System (basic)"
+      ],
+      "weapons": [],
+      "entries": [
+        "An open-topped vehicle supported by anti-gravity technology, Air/rafts are capable of reaching orbit but passengers must wear vacc suits. They are ubiquitous, remarkably reliable and flexible vehicles.",
+        "NOTE: A cargo carrying version of the aircraft is available. This has Crew: 1, Passengers: 0 and Cargo: 1.5 ton."
+      ]
+    },
+    {
+      "name": "ATV",
+      "source": "CRB",
+      "page": 144,
+      "techLevel": 12,
+      "skill": "Drive (wheel)",
+      "agility": -2,
+      "speedCruising": "Medium",
+      "speedMaximum": "High",
+      "range": "600 (900)",
+      "rangeKilometers": 600,
+      "crew": 1,
+      "passengers": 7,
+      "cargo": "2.5 tons",
+      "cargoCapacityKg": 2500,
+      "armor": "Front 6, Rear 6, Sides 6",
+      "armorFront": 6,
+      "armorRear": 6,
+      "armorSides": 6,
+      "hullPoints": 60,
+      "shippingTonnage": 10,
+      "costCredits": 155000,
+      "costDisplay": "Cr155000",
+      "equipment": [
+        "Aquatic drive",
+        "Communications system (improved)",
+        "Computer/1",
+        "Life support (short term)",
+        "Navigation System (improved)",
+        "Sensor System (improved)",
+        "Small turret"
+      ],
+      "weapons": [],
+      "entries": [
+        "An enclosed, pressurised all-terrain ground vehicle. The vehicle is capable of floating on calm water and has a suit of built-in sensors and communication equipment (usually a laser transceiver) making it ideal for exploration. An ATV has a hardpoint for a turret but does not normally come with a weapon.",
+        "NOTE: A tracked version of the ATV is available. This uses the Drive (track) skill, has Speed: Medium (slow) and costs Cr175000."
+      ]
+    },
+    {
+      "name": "Brutus Heavy Cargo Truck",
+      "source": "CRB",
+      "page": 145,
+      "techLevel": 10,
+      "skill": "Drive (wheel)",
+      "agility": -2,
+      "speedCruising": "Slow",
+      "speedMaximum": "Medium",
+      "range": "500 (750)",
+      "rangeKilometers": 500,
+      "crew": 1,
+      "passengers": 2,
+      "cargo": "12.5 tons",
+      "cargoCapacityKg": 12500,
+      "armor": "Front 8, Rear 8, Sides 8",
+      "armorFront": 8,
+      "armorRear": 8,
+      "armorSides": 8,
+      "hullPoints": 180,
+      "shippingTonnage": 40,
+      "costCredits": 241000,
+      "costDisplay": "Cr241000",
+      "equipment": [
+        "Camouflage (basic)",
+        "Communication system (improved)",
+        "Crane (medium)",
+        "Navigation System (improved)"
+      ],
+      "weapons": [],
+      "entries": [
+        "While lacking the glamour of armoured vehicles and aircraft, the ability to deliver supplies and ammunition to forward bases, not to mention shipping out wounded, is a fundamental requirement for any mercenary force not wanting to rely on their employers. This truck is large, built with the assumption that a mercenary force needs the greatest carrying capability within as few separate vehicles as possible."
+      ]
+    },
+    {
+      "name": "Cargo Lifter",
+      "source": "CRB",
+      "page": 145,
+      "techLevel": 8,
+      "skill": "Drive (walker)",
+      "agility": 0,
+      "speedCruising": "Very slow",
+      "speedMaximum": "Slow",
+      "range": "150 (225)",
+      "rangeKilometers": 150,
+      "crew": 1,
+      "passengers": 0,
+      "cargo": "0.25 ton",
+      "cargoCapacityKg": 250,
+      "armor": "Front 2, Rear 2, Sides 2",
+      "armorFront": 2,
+      "armorRear": 2,
+      "armorSides": 2,
+      "hullPoints": 12,
+      "shippingTonnage": 3,
+      "costCredits": 70000,
+      "costDisplay": "Cr70000",
+      "equipment": [
+        "Communications System (improved)"
+      ],
+      "weapons": [],
+      "entries": [
+        "A common sight around starports and loading bays, the cargo lifter stands around three metres high and is equipped with two heavy duty manipulator arms. The operator can use the strength of the cargo lifter to move containers and other heavy objects quickly and efficiently. A sealed version can be purchased for an extra Cr70000, which includes short term life support and vacuum protection but this upgrade removes the cargo space."
+      ]
+    },
+    {
+      "name": "G/Bike",
+      "source": "CRB",
+      "page": 146,
+      "techLevel": 12,
+      "skill": "Flyer (grav)",
+      "agility": 3,
+      "speedCruising": "Fast",
+      "speedMaximum": "Very fast",
+      "range": "3,000 (4,500)",
+      "rangeKilometers": 3000,
+      "crew": 1,
+      "passengers": 0,
+      "cargo": "—",
+      "cargoCapacityKg": 0,
+      "armor": "Front 4, Rear 4, Sides 4",
+      "armorFront": 4,
+      "armorRear": 4,
+      "armorSides": 4,
+      "hullPoints": 2,
+      "shippingTonnage": 0.5,
+      "costCredits": 46000,
+      "costDisplay": "Cr46000",
+      "equipment": [
+        "Open vehicle",
+        "Communications system (improved)",
+        "Navigation System (improved)",
+        "Sensor System (improved)"
+      ],
+      "weapons": [],
+      "entries": [
+        "Much like its ground based predecessors, the G/bike’s speed and size make it a favourite with many Travellers needing to make their own way around a strange planet. It is also the focus of many subcultures and gangs across Charted space."
+      ]
+    },
+    {
+      "name": "G/Racer",
+      "source": "CRB",
+      "page": 146,
+      "techLevel": 9,
+      "skill": "Flyer (grav)",
+      "agility": 2,
+      "speedCruising": "Very fast",
+      "speedMaximum": "Subsonic",
+      "range": "2,000 (3,000)",
+      "rangeKilometers": 2000,
+      "crew": 1,
+      "passengers": 1,
+      "cargo": "—",
+      "cargoCapacityKg": 0,
+      "armor": "Front 3, Rear 3, Sides 3",
+      "armorFront": 3,
+      "armorRear": 3,
+      "armorSides": 3,
+      "hullPoints": 4,
+      "shippingTonnage": 3,
+      "costCredits": 300000,
+      "costDisplay": "Cr300000",
+      "equipment": [
+        "Communications System (improved)",
+        "Computer/1",
+        "Sensor System (basic)"
+      ],
+      "weapons": [],
+      "entries": [
+        "The natural extension of racing cars, G/racer sports can be found across Charted space, through every conceivable terrain type and with varying casualty rates. These vehicles are extremely fast but notoriously fragile as every ounce of weight is squeezed out in the pursuit of massive speed. The model below features room for a navigator, although G/racers intended for endurance events will substitute the navigator for extra fuel, giving it a range of 2,500 (3,750). Other models have vacuum protection for racing in more extreme environments, at a cost of Cr30000."
+      ]
+    },
+    {
+      "name": "Gecko All-Terrain Assault Vehicle",
+      "source": "CRB",
+      "page": 147,
+      "techLevel": 7,
+      "skill": "Drive (wheel)",
+      "agility": 0,
+      "speedCruising": "Medium",
+      "speedMaximum": "High",
+      "range": "300 (450)",
+      "rangeKilometers": 300,
+      "crew": 2,
+      "passengers": 3,
+      "cargo": "—",
+      "cargoCapacityKg": 0,
+      "armor": "Front 12, Rear 12, Sides 12",
+      "armorFront": 12,
+      "armorRear": 12,
+      "armorSides": 12,
+      "hullPoints": 18,
+      "shippingTonnage": 4.5,
+      "costCredits": 42450,
+      "costDisplay": "Cr42450",
+      "equipment": [
+        "Camouflage (improved)",
+        "Communications System (basic, increased range)",
+        "Twin Light Autocannon",
+        "Pintle Mount (light autocannon x2, front)"
+      ],
+      "weapons": [
+        "Twin Light Autocannon (Range 1km, Front Pintle Mount, Damage 6D+6, Magazine 500, Magazine Cost Cr2000, Traits: Auto 3)"
+      ],
+      "entries": [
+        "Designed to transport a fire team or VIP through a war zone, the Gecko can handle a wide variety of terrain at some speed and, despite being only semi-enclosed, its armour is sufficient to resist small arms fire of an equivalent Tech Level. It also sports a powerful punch, with twin-linked autocannon mounted on the roof.",
+        {
+          "type": "table",
+          "caption": "Weapons",
+          "colLabels": [
+            "Weapon",
+            "Range",
+            "Fire Arcs",
+            "Damage",
+            "Magazine",
+            "Magazine Cost",
+            "Traits"
+          ],
+          "rows": [
+            [
+              "Twin Light Autocannon",
+              "1 km",
+              "90° Pintle Mount Forward",
+              "6D+6",
+              "500",
+              "Cr2000",
+              "{@trait Auto 3}"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gunskiff",
+      "source": "CRB",
+      "page": 147,
+      "techLevel": 10,
+      "skill": "Flyer (grav)",
+      "agility": -1,
+      "speedCruising": "Very slow",
+      "speedMaximum": "Slow",
+      "range": "1,000 (1,500)",
+      "rangeKilometers": 1000,
+      "crew": 2,
+      "passengers": 4,
+      "cargo": "— (1 ton if no passengers)",
+      "cargoCapacityKg": 0,
+      "armor": "Front 3, Rear 3, Sides 3",
+      "armorFront": 3,
+      "armorRear": 3,
+      "armorSides": 3,
+      "hullPoints": 30,
+      "shippingTonnage": 10,
+      "costCredits": 313750,
+      "costDisplay": "Cr313750",
+      "equipment": [
+        "Open vehicle",
+        "Autopilot (basic)",
+        "Communications System (improved)",
+        "Laser Cannon",
+        "Fixed Mount (laser cannon, front)"
+      ],
+      "weapons": [
+        "Laser Cannon (Range 2.5km, Fixed Mount Forward, Damage 1DD, Traits: AP 10)"
+      ],
+      "entries": [
+        "Despite some models featuring extreme styling to conform to standards of fashion, the Gunskiff is essentially an open-topped grav platform mounted with a single heavy weapon. It is a cheap and effective way to bring a heavy weapon to bear over a wide area but its light armour and open nature often means it is best employed against relatively low Tech Level enemies. The flat bed nature of the Gunskiff means that if it does not carry passengers, it can easily accommodate one ton of cargo.",
+        {
+          "type": "table",
+          "caption": "Weapons",
+          "colLabels": [
+            "Weapon",
+            "Range",
+            "Fire Arcs",
+            "Damage",
+            "Magazine",
+            "Magazine Cost",
+            "Traits"
+          ],
+          "rows": [
+            [
+              "Laser Cannon",
+              "2.5 km",
+              "Fixed Mount Forward",
+              "1DD",
+              "—",
+              "—",
+              "{@trait AP 10}"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Personal Land Yacht",
+      "source": "CRB",
+      "page": 148,
+      "techLevel": 3,
+      "skill": "Drive (wheel)",
+      "agility": -1,
+      "speedCruising": "Idle",
+      "speedMaximum": "Very slow",
+      "range": "—",
+      "rangeKilometers": 0,
+      "crew": 1,
+      "passengers": 1,
+      "cargo": "—",
+      "cargoCapacityKg": 0,
+      "armor": "Front 1, Rear 1, Sides 1",
+      "armorFront": 1,
+      "armorRear": 1,
+      "armorSides": 1,
+      "hullPoints": 2,
+      "shippingTonnage": 1,
+      "costCredits": 600,
+      "costDisplay": "Cr600",
+      "equipment": [
+        "Wind powered"
+      ],
+      "weapons": [],
+      "entries": [
+        "This wind-powered vehicle is used on worlds with typically flat terrain and reliable winds. It is capable of traversing great distances with favourable winds but while a passenger can be carried, its cargo capacity while doing so is non-existent."
+      ]
+    },
+    {
+      "name": "G/Carrier",
+      "source": "CRB",
+      "page": 148,
+      "techLevel": 15,
+      "skill": "Flyer (grav)",
+      "agility": -1,
+      "speedCruising": "High",
+      "speedMaximum": "Fast",
+      "range": "5,000 (7,500)",
+      "rangeKilometers": 5000,
+      "crew": 2,
+      "passengers": 8,
+      "cargo": "0.75 ton",
+      "cargoCapacityKg": 750,
+      "armor": "Front 120, Rear 100, Sides 80",
+      "armorFront": 120,
+      "armorRear": 100,
+      "armorSides": 80,
+      "hullPoints": 90,
+      "shippingTonnage": 15,
+      "costCredits": 11580000,
+      "costDisplay": "MCr11.58",
+      "equipment": [
+        "AFV",
+        "Autopilot",
+        "Communications System (advanced)",
+        "Computer/5",
+        "Navigation (advanced)",
+        "Sensor System (advanced)",
+        "Turret (Fusion Gun)"
+      ],
+      "weapons": [
+        "Fusion Gun (Range 5km, 360° Turret, Damage 3DD, Traits: AP 20, Blast 20, Radiation)"
+      ],
+      "entries": [
+        "A grav carrier is effectively a flying armoured personnel carrier and is a standard fighting vehicle of many military forces across Charted Space.",
+        {
+          "type": "table",
+          "caption": "Weapons",
+          "colLabels": [
+            "Weapon",
+            "Range",
+            "Fire Arcs",
+            "Damage",
+            "Magazine",
+            "Magazine Cost",
+            "Traits"
+          ],
+          "rows": [
+            [
+              "Fusion Gun",
+              "5 km",
+              "360° Turret",
+              "3DD",
+              "—",
+              "—",
+              "{@trait AP 20}, {@trait Blast 20}, {@trait Radiation}"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GS-3 Fast Attack Vehicle",
+      "source": "FC",
+      "page": 176,
+      "techLevel": 8,
+      "category": "Ground Vehicles",
+      "skill": "Drive (wheel)",
+      "agility": 2,
+      "speed": "High (Medium)",
+      "rangeDisplay": "400 (600)",
+      "crew": 1,
+      "passengers": 0,
+      "cargoDisplay": "1 ton",
+      "hull": 12,
+      "shippingTons": 3,
+      "costCredits": 20200,
+      "costDisplay": "Cr20200",
+      "armour": {
+        "front": 2,
+        "rear": 2,
+        "sides": 2
+      },
+      "traits": [
+        "Open Vehicle",
+        "Off-Roader"
+      ],
+      "stealthAndSensors": {
+        "autopilot": "—",
+        "communications": "500 km",
+        "navigation": "—",
+        "sensors": "—",
+        "camouflage": "-2",
+        "stealth": "—"
+      },
+      "equipment": [
+        "Camouflage (improved)",
+        "Communication System (improved, encrypted)",
+        "Control Systems (improved)"
+      ],
+      "weapons": [
+        {
+          "name": "Machinegun",
+          "range": "0.4",
+          "damage": "3D",
+          "magazine": "100",
+          "magazineCost": "Cr100",
+          "traits": "Auto 3",
+          "fireControl": "—"
+        },
+        {
+          "name": "Light Anti-Aircraft Missiles",
+          "range": "5",
+          "damage": "6D",
+          "magazine": "4",
+          "magazineCost": "Cr20000",
+          "traits": "One-Shot, Smart",
+          "fireControl": "—"
+        },
+        {
+          "name": "Light Autocannon",
+          "range": "1",
+          "damage": "6D",
+          "magazine": "100",
+          "magazineCost": "Cr2000",
+          "traits": "Auto 3",
+          "fireControl": "—"
+        }
+      ],
+      "entries": [
+        "500 km Navigation (Navigation DM)— Sensors (Electronics",
+        "Camouflage (improved), Communication System (improved, encrypted), Control Systems (improved)",
+        "GS-3 stands for ‘ground strike, 3-wheel’. This slightly unusual offering from Halversten Armaments Incorporated was developed for the fast-response and scouting role but has developed into a general-purpose light weapons carrier. The basic vehicle is a large three-wheel design, with roll bars around the driving position but no significant protection from weapons fire or the elements. The area behind the driver is set up as configurable space, and can carry a cargo box capable of holding 4 Spaces of equipment or 1,000kg of load. In this configuration the GS-3 is occasionally encountered as a ‘last mile’ logistics vehicle running ammunition and supplies at high speed to forward-positioned troops.",
+        "As standard, the vehicle is very basic. It has no sensors or electronics other than a modest driver-assistance package and encrypted comms system. The ‘cargo area’ was designed from the outset to be configurable, though most commonly all that is added is a pintle-mounted weapon for the use of a second crewmember who stands in the vehicle’s rear bed. This is the standard patrol and security configuration for the vehicle, acting as a mobile light support platform or escort for logistics vehicles. An alternate configuration allows two infantry personnel to ride in the bed along with a little cargo, dismounting to fight or make a foot patrol whilst the driver covers them with a pintle-mounted weapon above the driving position. The art of dropping from a standing ‘gunner’ position into the driving seat without inflicting self-injury is an important one.",
+        "WEAPON RANGE DAMAGE MAGAZINE MAGAZINE COST TRAITS FIRE CONTROL",
+        "Light Anti-Aircraft Missiles 5 6D 4 CR20000 One-Shot, Smart",
+        "Light Autocannon 1 6D 100 CR2000 Auto 3 —",
+        "Reconnaissance Variant: The GS-3 makes an effective reconnaissance and artillery observation vehicle, providing it can evade detection. Its small size enables it to find a concealed position on a hillside or behind an obstruction and relay information back to the parent force. In this configuration the vehicle is fitted with a TL9 navigation system providing DM+2, an extended-range communications system and an improved, increased-range sensor system (DM+1) which is hardened and mounted on a mast. These modifications are expensive, bringing the vehicle cost to Cr150350. Communications are handled by a second crewmember who normally is provided with a pintle-mounted weapon for self-defence.",
+        "Electronic Warfare Variant: Like the recon version, the electronic warfare variant of the GS-3 is designed to be a cheap way of getting an expensive piece of equipment into the field. The EW package adds an improved, extended-range electronic countermeasures package to the rear bed. This adds Cr40000 to the vehicle’s price for a readily available TL8 package and is sometimes included in a recon-variant vehicle. The resulting platform is fast and mobile, though vulnerable if attacked. It is often used as a mobile electronic reconnaissance asset, mapping enemy emissions and investigating any anomalies before retiring without making contact. An imported TL11 advanced ECM pack can also be installed, adding Cr80000 to the cost of the vehicle for an extended-range package.",
+        "Strike Variant: Most users retain the GS-3 in its basic role, as a fast and mobile weapons carrier. The strike variant can carry a range of weapons, usually on an open mounting equivalent to a small turret with no armour protection. The turret weapons are directly controlled by a second crewmember. Typically a light autocannon is mounted, increasing the vehicle’s cost by Cr20000, but some GS-3s are used as mobile anti-aerospace platforms and carry a quad-mount light anti-air missile system which increases vehicle cost by Cr30000."
+      ],
+      "range": "400 (600)",
+      "cargo": "1"
+    },
+    {
+      "name": "Field Ranger Utility Vehicle",
+      "source": "FC",
+      "page": 178,
+      "techLevel": 9,
+      "category": "Ground Vehicles",
+      "skill": "Drive (wheel)",
+      "agility": 1,
+      "speed": "High (Medium)",
+      "rangeDisplay": "750 (1125)",
+      "crew": 2,
+      "passengers": 0,
+      "cargoDisplay": "2.75 tons",
+      "hull": 35,
+      "shippingTons": 8,
+      "costCredits": 44400,
+      "costDisplay": "Cr44400",
+      "armour": {
+        "front": 7,
+        "rear": 7,
+        "sides": 10,
+        "under": 7
+      },
+      "traits": [
+        "Off-Roader"
+      ],
+      "stealthAndSensors": {
+        "autopilot": "—",
+        "communications": "500 km",
+        "navigation": "—",
+        "sensors": "—",
+        "camouflage": "-2",
+        "stealth": "—"
+      },
+      "equipment": [
+        "Camouflage (improved)",
+        "Communication System (improved, encrypted)",
+        "Control Systems (improved)",
+        "Fire Extinguishers",
+        "Navigation System (basic)",
+        "Sensors (basic)"
+      ],
+      "weapons": [
+        {
+          "name": "Machinegun",
+          "range": "0.4",
+          "damage": "3D",
+          "magazine": "100",
+          "magazineCost": "Cr100",
+          "traits": "Auto 3",
+          "fireControl": "—"
+        },
+        {
+          "name": "Light Anti-Aircraft Missiles",
+          "range": "5",
+          "damage": "6D",
+          "magazine": "2",
+          "magazineCost": "Cr10000",
+          "traits": "One-Shot, Smart",
+          "fireControl": "—"
+        },
+        {
+          "name": "Light Autocannon",
+          "range": "1",
+          "damage": "6D",
+          "magazine": "100",
+          "magazineCost": "Cr2000",
+          "traits": "Auto 3",
+          "fireControl": "—"
+        },
+        {
+          "name": "LC-85 (high explosive)",
+          "range": "1.5",
+          "damage": "8D",
+          "magazine": "6",
+          "magazineCost": "Cr3000",
+          "traits": "Blast 15",
+          "fireControl": "—"
+        },
+        {
+          "name": "LC-85 (anti-armour)",
+          "range": "1.5",
+          "damage": "8D",
+          "magazine": "6",
+          "magazineCost": "Cr4500",
+          "traits": "AP 15, Blast 5",
+          "fireControl": "—"
+        }
+      ],
+      "entries": [
+        "500 km Navigation (Navigation DM)— Sensors (Electronics",
+        "Camouflage (improved), Communication System (improved, encrypted), Control Systems (improved), Fire Extinguishers, Navigation System (basic), Sensors (basic)",
+        "The Field Ranger is a ubiquitous security and transport vehicle often converted into a light patrol asset for lack of anything better. It is a 6-wheel-drive ground vehicle somewhere between a large SUV and a small truck, with good off-road capability and endurance. The vehicle’s blocky sides maximise internal space at the price of being a good target, whilst the large rear area can be left open-topped or covered with a lightly armoured body shell. The crew area and critical components are protected by light armour plate offering modest protection against most small arms fire from medium range or greater.",
+        "Field Ranger was designed from the outset to be customised, and indeed several standard kits are manufactured. The basic vehicle is set up for a crew of two, with the rear cargo area open or enclosed as the purchaser prefers. There are no weapons as standard, but the cab roof hatch has provision for a pintle mount. The rear area can hold 2,750kg of cargo or 11 Spaces’ worth of equipment and/or personnel. The bed of the rear area is sufficiently well constructed to be able to support a light turret weapon.",
+        "Field Rangers are typically used for personnel transport, in which case they carry 8-10 personnel in the rear, or for light logistics work.",
+        "WEAPON RANGE DAMAGE MAGAZINE MAGAZINE COST TRAITS FIRE CONTROL",
+        "Light Anti-Aircraft Missiles 5 6D 2 CR10000 One-Shot, Smart —",
+        "Light Autocannon 1 6D 100 CR2000 Auto 3 —",
+        "LC-85 (high explosive) 1.5 8D 6 CR3000 Blast 15 —",
+        "LC-85 (anti-armour) 1.5 8D 6 CR4500 AP 15, Blast 5 —",
+        "Survivability Enhancement Package: Survivability can be greatly improved by fitting bolt-on armour panels and defensive systems. The full up-armouring kit increases armour to 20 at the front and rear, and 28 on the sides. Anti-mine protection increases underside armour to 24, and a decoy dispenser and smoke discharger are added on the cab sides. This enhanced protection comes at the cost of reducing internal space; cargo capacity drops to 2,000kg or 8 Spaces. The cost of this upgrade is Cr 12000, slightly more than the cost of building the vehicle in this configuration from new.",
+        "Light Turret Weapon Package: A 4-Space small turret is available to fit the Field Ranger. It takes up only one internal Space but can hold four Spaces of weapons, and costs Cr40,000 without fitted weapons. The turret is capable of high-angle shooting as well as engaging ground targets, and can be controlled from either the cab or rear area according to the user’s preference. A turret will reduce cargo capacity by 250kg or equipment Space by 1.",
+        "Large Turret Weapon Package: If heavier combat capability is desired, a Field Ranger can be configured as an armoured reconnaissance or fire support vehicle. This requires fitting a larger turret as an integral part of the vehicle, taking up 5 Spaces. This will almost entirely take up the available space in a survivability-enhanced Field Ranger, turning it into a light combat vehicle. The cost of a large turret without weapons is Cr150000. The turret has capacity for one crewmember and six Spaces of weapons, though sometimes a second crewmember is carried as a commander, artillery observer or in some other role. This will reduce the turret capacity to 4 Spaces of weapons.",
+        "Most Field Rangers are set up as light transports, with only minor modifications, or as security/personnel transports using the survivability kit. These vehicles typically mount a machinegun on a pintle mount atop the cab and carry 6-10 infantry depending on the unit’s preferences. A light patrol/ logistics escort Field Ranger will typically have the survivability package and a small turret mounting a light autocannon and a pair of light air defence missiles on a rail launcher. The cost of this vehicle with weapons is Cr72500.",
+        "A fire-support or armoured recon vehicle will often mount a heavy autocannon or a medium-calibre direct-fire weapon such as an 85mm gun. These weapons are effective against light to medium combat vehicles but incapable of taking on battle tanks. If an LC-85 cannon is mounted, the revolving-cylinder magazine allows six shots, one per round, before the crewmember operating the weapon has to begin the laborious task of reloading. A pintle-mounted machinegun will usually be carried atop the turret, possibly with another on the cab roof."
+      ],
+      "range": "750 (1125)",
+      "cargo": "2.75"
+    },
+    {
+      "name": "Negav Ten-Wheel Off-Road Transport Vehicle",
+      "source": "FC",
+      "page": 180,
+      "techLevel": 9,
+      "category": "Ground Vehicles",
+      "skill": "Drive (wheel)",
+      "agility": -1,
+      "speed": "Medium (Slow)",
+      "rangeDisplay": "750 (1125)",
+      "crew": 2,
+      "passengers": 0,
+      "cargoDisplay": "9 tons",
+      "hull": 120,
+      "shippingTons": 20,
+      "costCredits": 208800,
+      "costDisplay": "Cr208800",
+      "armour": {
+        "front": 6,
+        "rear": 6,
+        "sides": 8,
+        "under": 6
+      },
+      "traits": [
+        "Off-Roader"
+      ],
+      "stealthAndSensors": {
+        "autopilot": "—",
+        "communications": "500 km",
+        "navigation": "+1",
+        "sensors": "0",
+        "camouflage": "-2",
+        "stealth": "—"
+      },
+      "equipment": [
+        "Camouflage (improved)",
+        "Communication System (improved, encrypted)",
+        "Control Systems (improved)",
+        "Fire Extinguishers",
+        "Navigation System (basic)",
+        "Sensors (basic)",
+        "Smart Wheels"
+      ],
+      "weapons": [
+        {
+          "name": "Machinegun",
+          "range": "0.4",
+          "damage": "3D",
+          "magazine": "100",
+          "magazineCost": "Cr100",
+          "traits": "Auto 3",
+          "fireControl": "—"
+        },
+        {
+          "name": "Light Autocannon",
+          "range": "1",
+          "damage": "6D",
+          "magazine": "100",
+          "magazineCost": "Cr2000",
+          "traits": "Auto 3",
+          "fireControl": "—"
+        },
+        {
+          "name": "Light Laser Cannon",
+          "range": "2",
+          "damage": "8D",
+          "magazine": "—",
+          "magazineCost": "—",
+          "traits": "AP5",
+          "fireControl": "—"
+        },
+        {
+          "name": "LC-85 (high explosive)",
+          "range": "1.5",
+          "damage": "8D",
+          "magazine": "6",
+          "magazineCost": "Cr3000",
+          "traits": "Blast 15",
+          "fireControl": "—"
+        },
+        {
+          "name": "LC-85 (anti-armour)",
+          "range": "1.5",
+          "damage": "8D",
+          "magazine": "6",
+          "magazineCost": "Cr4500",
+          "traits": "AP 15, Blast 5",
+          "fireControl": "—"
+        }
+      ],
+      "entries": [
+        "500 km Navigation (Navigation DM)+1 Sensors (Electronics",
+        "Camouflage (improved), Communication System (improved, encrypted), Control Systems (improved), Fire Extinguishers, Navigation System (basic), Sensors (basic), Smart Wheels",
+        "The Negav is an unusual design of off-road truck, with two articulated body sections. The front, four-wheel, section contains the cab and main driving/working area whilst the six-wheel section at the rear can be configured for a variety of roles. Both sections contain fuel cells, and all wheels are driven and steerable. This gives good off-road manoeuvrability for such a large ground vehicle.",
+        "The basic model is lightly armoured for protection against shell fragments and small arms fire. Underside armour is improved, and shaped to deflect blast from a mine sideways rather than upwards through the crew compartment. Equipment is serviceable but nothing special, with some communications and navigational aids. Nominal crew is two, though many versions carry additional personnel either to operate installed systems or operate dismounted. The basic model has 9 tons (36 spaces) of cargo capacity, which can be used to install a great variety of systems.",
+        "WEAPON RANGE DAMAGE MAGAZINE MAGAZINE COST TRAITS FIRE CONTROL",
+        "Light Autocannon 1 6D 100 CR2000 Auto 3 —",
+        "LC-85 (high explosive) 1.5 8D 6 CR3000 Blast 15 —",
+        "LC-85 (anti-armour) 1.5 8D 6 CR4500 AP 15, Blast 5 —",
+        "Survivability Enhancement Kit: The Negav is not intended to function as a combat vehicle, so its survivability kit focuses more on standoff weapons and air attack than direct fire. Armour is increased to 10 front and rear, 12 on the sides and 12 underneath. In addition an ECM (improved) suite is added along with a decoy dispenser and smoke discharger. A small turret atop the crew compartment replaces the roof hatch. It usually mounts a pair of 25mm autocannon but can take other weapons at need. With autocannon mounted the package costs Cr100000 and takes up 5 Spaces, reducing cargo capacity to 7.75 tons.",
+        "Headquarters Support Vehicle Modification: Using TL12 components, the HQ support vehicle kit is designed to instantly provide a medium-sized mercenary unit or other military formation with key functions. The vehicle’s power system is replaced with a TL9 fusion plant, which takes up 10 spaces in the rear compartment. Power take-offs enable this vehicle to recharge others or run several ground-based systems. Most of the remainder of the rear compartment is taken up with a TL12 nuclear damper. A Computer/3 is also housed in the rear compartment, which additionally mounts a small turret containing a twin-mounted rotary autocannon with advanced TL12 fire control at the front end of its top side. A second small turret housing four light anti-aircraft missiles is mounted at the rear of the cargo section. A laser anti-missile system is mounted atop the crew compartment. As a result of all these modifications only 8 Spaces are left for cargo or additional personnel. This variant of the Negav is very expensive, with the new components plus the cost of the base vehicle bringing the price tag to MCr2.062, but it provides a unit’s headquarters with virtually unlimited power, protection from nuclear attack and defence against aerospace and missile threats – all in a single, mobile package.",
+        "‘Bombus’ Conversion Package: Dubbed the ‘Bombus’ by a notoriously amateurish mercenary force, this conversion is still ‘officially unofficial’ but is requested often enough that many consider it a standard option. The intent is to turn what was designed as a transport vehicle into a mobile raiding platform.",
+        "Against a credible starfaring-tech opponent this vehicle would be questionable at best, but it can smash through most opposition put up by disorganised mid-tech opponents. Armour is heavily upgraded, with 20 points on the top, front and rear, 28 on the sides and 22 underneath.",
+        "The crew compartment is heavily modified, with an LC-85 cannon in a limited-traverse mount pointing forwards. This takes up most of one side of the compartment, limiting the crew to a driver and a gunner/loader whose working space is directly behind the driver. The gun and its associated autoloader take up 7 Spaces within the crew compartment, with most of the remaining area given over to tools and ammunition. Atop the crew compartment is a small turret mounting twin light autocannon in a high-angle turret. These weapons are capable of air defence or engaging ground targets but must be controlled by a crewmember from the rear compartment if the driver and cannon gunner are both busy.",
+        "The rear compartment is divided between a crew area and a TL9 fusion reactor, giving the vehicle more or less unlimited range. A full turret mounting a light laser cannon sits atop the compartment, with space inside for a single gunner. Additionally there are small sponsons on each side of the rear compartment, each carrying a pair of remote-controlled machineguns. There are crew stations for three personnel, plus one in the turret, bringing the vehicle’s complement to six. A small amount of cargo space is used by gun racks and a wet bar.",
+        "The resulting gun-festooned monstrosity can function as a useful fire support vehicle or tank destroyer, though it is expensive and inefficient in either role. It has come to be associated with reports of gangs of trigger-happy yahoos kerb-stomping under-equipped yokels and is considered a questionable purchase by reputable mercenaries. The conversion brings the total cost of the vehicle to MCr1.8. This is more than a variant designed from the outset to follow this configuration and includes the cost of a base vehicle and subsequent modification work."
+      ],
+      "range": "750 (1125)",
+      "cargo": "9"
+    },
+    {
+      "name": "Marrix Light Armoured Combat Vehicle",
+      "source": "FC",
+      "page": 182,
+      "techLevel": 9,
+      "category": "Armoured Vehicles",
+      "skill": "Drive (tracked)",
+      "agility": -1,
+      "speed": "Slow (Very Slow)",
+      "rangeDisplay": "500 (750)",
+      "crew": 3,
+      "passengers": 0,
+      "cargoDisplay": "4.5 tons + 0.75 tons",
+      "hull": 60,
+      "shippingTons": 15,
+      "costCredits": 334500,
+      "costDisplay": "Cr334500",
+      "armour": {
+        "front": 28,
+        "rear": 18,
+        "sides": 22
+      },
+      "traits": [
+        "AFV",
+        "Tracks"
+      ],
+      "stealthAndSensors": {
+        "autopilot": "—",
+        "communications": "500 km",
+        "navigation": "+2",
+        "sensors": "+2",
+        "camouflage": "-2",
+        "stealth": "—"
+      },
+      "equipment": [
+        "Camouflage (improved)",
+        "Communication System (improved, encrypted)",
+        "Control Systems (improved)",
+        "Decoy Dispenser",
+        "Fire Extinguishers",
+        "Navigation System (improved)",
+        "Sensors (improved, hardened)",
+        "Smoke Discharger"
+      ],
+      "weapons": [
+        {
+          "name": "LC-85 (high explosive)",
+          "range": "1.5",
+          "damage": "8D",
+          "magazine": "6",
+          "magazineCost": "Cr3000",
+          "traits": "Blast 15",
+          "fireControl": "—"
+        },
+        {
+          "name": "LC-85 (anti-armour)",
+          "range": "1.5",
+          "damage": "8D",
+          "magazine": "6",
+          "magazineCost": "Cr4500",
+          "traits": "AP 15, Blast 5",
+          "fireControl": "—"
+        },
+        {
+          "name": "MPS-22 Heavy Gauss Cannon",
+          "range": "3",
+          "damage": "16D",
+          "magazine": "150",
+          "magazineCost": "Cr1000",
+          "traits": "AP 16, Auto 3",
+          "fireControl": "—"
+        }
+      ],
+      "entries": [
+        "500 km Navigation (Navigation DM)+2 Sensors (Electronics",
+        "Camouflage (improved), Communication System (improved, encrypted), Control Systems (improved), Decoy Dispenser, Fire Extinguishers, Navigation System (improved), Sensors (improved, hardened), Smoke Discharger",
+        "Named after a venomous scuttling creature, the Marrix is one of the few tracked combat vehicles in widespread service with interstellar mercenary formations. Most forces favour wheeled or grav vehicles, or a combination of them, since they have better strategic mobility. Heavy tracklayers are well protected but can be vulnerable to powerful weapons they are unable to evade, but there is a solid market for light tracked combat and support vehicles in certain roles.",
+        "The Marrix family of vehicles is based on a common chassis and power plant, with fuel cells distributed under the driving and crew compartments, and a front-mounted motive unit which provides the crew with a measure of additional protection against bow hits. Armour protection is adequate to deal with light support weapons in all arcs, and can be upgraded with applique armour packs. All variants are fitted with decoy dispensers and smoke grenade launchers, and the majority of users add at least a pintle-mounted machinegun for self-defence.",
+        "The basic version has no turret although there is provision to fit one. All three crewmembers are housed in the front compartment with 3 Spaces available for additional systems or 750kg of small items. The rear compartment has 16 Spaces available for systems or personnel. Typically this is used to carry an 8-10 soldier section if the Marrix is functioning as an APC, in which case it will usually have a small turret mounting a light autocannon. This does not come as standard and must be bought separately. A pintle-mounted machinegun is typically added atop the driving compartment, though other weapons are possible. If the Marrix is in use as a logistics vehicle it can carry 4,000kg of cargo in the rear compartment, which is of course reduced if systems or weapons are added.",
+        "WEAPON RANGE DAMAGE MAGAZINE MAGAZINE COST TRAITS FIRE CONTROL",
+        "LC-85 (high explosive) 1.5 8D 6 CR3000 Blast 15 —",
+        "LC-85 (anti-armour) 1.5 8D 6 CR4500 AP 15, Blast 5 —",
+        "Infantry Support Upgrade Package: The most basic upgrade package available adds a small turret capable of holding 4 Spaces of weapons. This takes up one Space in the rear compartment, costing Cr40000 for the turret alone. Typically the turret mounts a heavy autocannon such as the AC-60H model, for an additional cost of Cr600000. Turrets are fitted for high-angle fire, permitting a group of vehicles to act as an anti-aircraft battery – ideally under the central direction of a command unit.",
+        "Defensive Upgrade Package: The defensive upgrade package greatly increases armour protection using bolt-on applique sections and adds improved reactive armour. This upgrade costs Cr123000. Armour protection is increased to 86 on the front, 60 on the sides, 50 at the rear and 45 underneath, creating a vehicle capable of functioning as a battle tank. This modification is usually accompanied by a main-calibre gun or similar weapon in a full turret. It uses up 3 Spaces.",
+        "Primary Weapon Upgrade Package: The primary weapon upgrade package usually, but not always, includes a full turret. The standard turret is a 2-crewmember design, which consumes only 6 Spaces inside the vehicle but can hold 10 Spaces of weapons or systems in addition to the crew. The turret alone costs Cr250000. This turret is commonly used with a piece such as the FA-150 gun-howitzer to create a mobile artillery platform. The high angle of fire on these weapons makes them eminently suitable for direct-fire support operations in urban terrain, enabling snipers in high buildings to be taken out in a distinctly heavy-handed but effective manner. Alternatively, a straight tank-killer can be created by mounting a heavy gauss cannon. This weapon is above the nominal TL of the vehicle but several self-contained weapons are available."
+      ],
+      "range": "500 (750)",
+      "cargo": "4.5 + 0.75"
+    },
+    {
+      "name": "Taisben Military Grav Platform",
+      "source": "FC",
+      "page": 184,
+      "techLevel": 8,
+      "category": "Grav Vehicles",
+      "skill": "Flyer (grav)",
+      "agility": 2,
+      "speed": "High (Medium)",
+      "rangeDisplay": "1000 (1500)",
+      "crew": 2,
+      "passengers": 0,
+      "cargoDisplay": "1.5 tons",
+      "hull": 24,
+      "shippingTons": 6,
+      "costCredits": 256900,
+      "costDisplay": "Cr256900",
+      "armour": {
+        "front": 7,
+        "rear": 8,
+        "sides": 7,
+        "under": 9
+      },
+      "traits": [],
+      "stealthAndSensors": {
+        "autopilot": "1",
+        "communications": "500 km",
+        "navigation": "+1",
+        "sensors": "+1",
+        "camouflage": "-2",
+        "stealth": "—"
+      },
+      "equipment": [
+        "Autopilot (improved)",
+        "Camouflage (improved)",
+        "Communication System (improved, encrypted)",
+        "Control Systems (improved)",
+        "Decoy Dispenser",
+        "Fire Extinguishers",
+        "Navigation System (basic)",
+        "Sensors (improved, hardened)"
+      ],
+      "weapons": [
+        {
+          "name": "Machinegun",
+          "range": "0.4",
+          "damage": "3D",
+          "magazine": "100",
+          "magazineCost": "Cr100",
+          "traits": "Auto 3",
+          "fireControl": "—"
+        },
+        {
+          "name": "Light Autocannon",
+          "range": "1",
+          "damage": "6D",
+          "magazine": "100",
+          "magazineCost": "Cr10000",
+          "traits": "Auto 3",
+          "fireControl": "—"
+        },
+        {
+          "name": "LC-85 (high explosive)",
+          "range": "1.5",
+          "damage": "8D",
+          "magazine": "6",
+          "magazineCost": "Cr125000",
+          "traits": "Blast 15",
+          "fireControl": "—"
+        },
+        {
+          "name": "LC-85 (anti-armour)",
+          "range": "1.5",
+          "damage": "8D",
+          "magazine": "6",
+          "magazineCost": "Cr125000",
+          "traits": "AP 15, Blast 5",
+          "fireControl": "—"
+        }
+      ],
+      "entries": [
+        "500 km Navigation (Navigation DM)+1 Sensors (Electronics",
+        "Autopilot (improved), Camouflage (improved), Communication System (improved, encrypted), Control Systems (improved), Decoy Dispenser, Fire Extinguishers, Navigation System (basic), Sensors (improved, hardened)",
+        "For all its martial pretentions, the base-model Taisben is basically a ruggedised civilian air/raft. Vehicles of this sort serve in the liaison role without conversion, and are primarily used for scouting or patrol work when they venture onto the battlefield. Some variants are more combat-worthy and can be encountered as fire support platforms or providing vertical mobility to urban combat formations.",
+        "The rather grandly named ‘cockpit’ has room for a pilot and a second crewmember, and is fully enclosed. It is lightly armoured and capable of withstanding small arms fire from all directions, with slightly better underside protection than elsewhere. The rear bed can be configured as a flatbed, low-sided passenger or cargo compartment, or as a fully enclosed systems compartment.",
+        "No armament is fitted as standard, but it is common to fit a pintle-mounted weapon on the cockpit roof, to be used by a crewmember standing on the seat through the roof hatch. The rear area can carry six Spaces or 1,500kg of cargo, or up to six people if they do not need to move around much. When in diplomacy and liaison mode the rear area is often outfitted to create a comfortable space for two VIPs or officers. This can cost anything from Cr2500 for some basic seats to upwards of Cr50000 for the unit that wants to impress. Outfitting in this manner does not alter the function of the vehicle.",
+        "WEAPON RANGE DAMAGE MAGAZINE MAGAZINE COST TRAITS FIRE CONTROL",
+        "Light Autocannon 1 6D 100 CR10000 Auto 3 —",
+        "LC-85 (high explosive) 1.5 8D 6 CR125000 Blast 15 —",
+        "LC-85 (anti-armour) 1.5 8D 6 CR125000 AP 15, Blast 5 —",
+        "Enhanced Survivability Package: An additional layer of applique armour increases protection to 16 all-round including the underside, allowing the vehicle to survive fire from a heavy machinegun or similar weapon in all arcs except from above. In addition an improved electromagnetic countermeasures suite is fitted in the rear area though it is usually controlled from the cockpit. These measures increase cost by Cr50000 and reduce cargo or passenger capacity by 2 Spaces. Vehicles in this configuration are typically used for light patrol work, often with 2-4 personnel riding in the rear compartment.",
+        "Urban Prowler: The ‘urban prowler’ has an open-topped rear area with a half-ring mount each side. These typically mount a light autocannon on each side, operated by two crewmembers who stand in the rear of the vehicle. If this modification is paired with the enhanced survivability package, all available space and lifting capacity is used up. Fitting the autocannon, with gun shields and ring mounts, increases cost by Cr25000. This modification’s name comes from its initial concept as a close-range fire support vehicle for personnel operating in cities with tall buildings, but in practice it can be encountered as a top-cover and overwatch vehicle on open-country patrols or convoys.",
+        "Tank Destroyer: The tank destroyer variant is an attempt to create an inexpensive fire-support and grav-strike platform on a very limited budget. A heavy weapon, such as the LC-85 cannon, is mounted in a front-firing limited-traverse mount running right through the side of the cockpit normally occupied by the second crewmember. The gunner’s position is in the rear of the vehicle, along with a limited supply of ammunition. With no spare capacity for improved armour, this vehicle is vulnerable but can provide useful fire support or ambush light armoured vehicles in urban or cluttered vertical terrain. Modification to fit the cannon costs Cr150000 including the gun, and takes up all available space."
+      ],
+      "range": "1000 (1500)",
+      "cargo": "1.5"
+    },
+    {
+      "name": "Preplenn Fast Attack Platform",
+      "source": "FC",
+      "page": 186,
+      "techLevel": 12,
+      "category": "Grav Vehicles",
+      "skill": "Flyer (grav)",
+      "agility": 5,
+      "speed": "Very Fast (Fast)",
+      "rangeDisplay": "3000 (4500)",
+      "crew": 2,
+      "passengers": 0,
+      "cargoDisplay": "—",
+      "hull": 6,
+      "shippingTons": 3,
+      "costCredits": 1195000,
+      "costDisplay": "MCr1.195",
+      "armour": {
+        "front": 14,
+        "rear": 14,
+        "sides": 14,
+        "under": 15
+      },
+      "traits": [],
+      "stealthAndSensors": {
+        "autopilot": "3",
+        "communications": "500 km",
+        "navigation": "+4",
+        "sensors": "+1",
+        "camouflage": "—",
+        "stealth": "-2"
+      },
+      "equipment": [
+        "Autopilot (advanced)",
+        "Communication System (advanced, encrypted)",
+        "Control Systems (advanced)",
+        "Decoy Dispenser",
+        "Ejection Seats x2",
+        "Fire Extinguishers",
+        "Navigation System (advanced)",
+        "Sensors (improved, hardened)",
+        "Stealth (improved)"
+      ],
+      "weapons": [
+        {
+          "name": "Gauss Cannon",
+          "range": "2",
+          "damage": "1DD",
+          "magazine": "100",
+          "magazineCost": "Cr1000",
+          "traits": "AP 10, Auto 3",
+          "fireControl": "+4"
+        },
+        {
+          "name": "Light AA Missile",
+          "range": "5",
+          "damage": "6D",
+          "magazine": "1",
+          "magazineCost": "—",
+          "traits": "One Use, Smart",
+          "fireControl": "+4"
+        },
+        {
+          "name": "Guided Bomb",
+          "range": "—",
+          "damage": "1DD",
+          "magazine": "1",
+          "magazineCost": "—",
+          "traits": "One Use, Smart",
+          "fireControl": "+4"
+        },
+        {
+          "name": "Rotary Autocannon",
+          "range": "1",
+          "damage": "6D",
+          "magazine": "500",
+          "magazineCost": "Cr1200",
+          "traits": "Auto 5",
+          "fireControl": "+4"
+        },
+        {
+          "name": "Vulcan Machinegun",
+          "range": "0.5",
+          "damage": "4D",
+          "magazine": "1000",
+          "magazineCost": "Cr1250",
+          "traits": "Auto 6",
+          "fireControl": "+4"
+        },
+        {
+          "name": "HighStrike Missile",
+          "range": "120",
+          "damage": "2DD/12D",
+          "magazine": "1",
+          "magazineCost": "—",
+          "traits": "Blast 8/25, Smart",
+          "fireControl": "+4"
+        }
+      ],
+      "entries": [
+        "500 km Navigation (Navigation DM)+4 Sensors (Electronics",
+        "Autopilot (advanced), Communication System (advanced, encrypted), Control Systems (advanced), Decoy Dispenser, Ejection Seats x2, Fire Extinguishers, Navigation System (advanced), Sensors (improved, hardened), Stealth (improved)",
+        "The Preplenn is a small avian creature native to the homeworld of Dirgess Industries, a medium-sized constructor of military and paramilitary grav craft. Like its namesake, the Preplenn fast attack platform is designed to strike hard and fast, often from behind the concealment of terrain. The fuselage and critical spaces are lightly armoured, making them proof against small arms fire from all likely angles. The underside has been given enhanced protection as is common with vehicles intended for the air support and strike role.",
+        "Primary armament is a gauss cannon in a fixed mount, suitable for ground attack or air-to-air combat against less agile or large targets. In addition the Preplenn has an internal weapons bay capable of holding two one-Space weapons and three underside hardpoints capable of carrying three more. It is not uncommon to encounter Preplenn class strike platforms in a swing-role configuration, equipped with light anti-air missiles on the three external hardpoints and bombs or missiles in the internal bay.",
+        "The usual deployment for this craft – which it was designed for – is as a tankbuster and close-support platform, enabling mercenary forces to provide their own air support without need for runways or extensive infrastructure. Typically the main gun is operated by the pilot, with the weapons operator delivering missiles or guided bombs using the secondary fire control system. Fire control is provided for both crew positions and can be switched between weapons as needed. The cost of the base model includes the gauss cannon but no missiles or bombs.",
+        "Bay (one Space weapon x2) Hardpoints (one Space weapon) x3",
+        "WEAPON RANGE DAMAGE MAGAZINE MAGAZINE COST TRAITS FIRE CONTROL",
+        "Gauss Cannon 2 1DD 100 CR1000 AP 10, Auto 3 +4",
+        "Light AA Missile 5 6D 1 — One Use, Smart +4",
+        "Rotary Autocannon 1 6D 500 CR1200 Auto 5 +4",
+        "Vulcan Machinegun 0.5 4D 1000 CR1250 Auto 6 +4",
+        "HighStrike Missile 120 2DD/12D 1 — Blast 8/25, Smart +4",
+        "Aerospace Supremacy Variant: Where lightly armoured flying targets are more likely than tanks, this variant provides maximum firepower at the expense of penetration. The gauss cannon is replaced with a pair of rotary autocannon, with a pair of rotary machineguns installed in the internal weapons bay. The three underside hardpoints are normally used for light AA missiles but any or all of them can carry rotary machineguns in streamlined packs. This gives the Preplenn a potential of five rotary machineguns and two rotary autocannon, which is enough to chew any mid-tech aircraft out of the sky. The same weapons fit can be used to create a formidable ground-attack platform, at least against lightly armoured targets. The 2-autocannon/2-machinegun package costs Cr80000 which actually reduces the cost of the vehicle by Cr20000. Each rotary machinegun pack costs Cr15000 if added to a hardpoint.",
+        "Interceptor Variant: Intended for area air defence against large aircraft or perhaps ballistic missiles, the interceptor variant replaces its gauss cannon with a pair of rotary autocannon and carries light anti-air missiles in the internal bay. The three underside pylons are merged to support a long-range anti-air missile. In this role the interceptor’s ability to take off from a hidden forward position without the use of a runway and to climb to altitude in a short time are of paramount importance. The large missile is effective against heavy bombers or transport aircraft and can even be used to attack satellites in low orbit. This variant is Cr50000 cheaper than the standard one before missiles are purchased, but if an expensive missile such as HighStrike is used the cost increases considerably."
+      ],
+      "range": "3000 (4500)",
+      "cargo": "—"
+    },
+    {
+      "name": "Chagride Grav Sled",
+      "source": "FC",
+      "page": 188,
+      "techLevel": 10,
+      "category": "Grav Vehicles",
+      "skill": "Flyer (grav)",
+      "agility": 2,
+      "speed": "Fast (Medium)",
+      "rangeDisplay": "2000 (3000)",
+      "crew": 3,
+      "passengers": 0,
+      "cargoDisplay": "5500 kg",
+      "hull": 64,
+      "shippingTons": 16,
+      "costCredits": 309000,
+      "costDisplay": "Cr309000",
+      "armour": {
+        "front": 20,
+        "rear": 18,
+        "sides": 18,
+        "under": 17
+      },
+      "traits": [],
+      "stealthAndSensors": {
+        "autopilot": "0",
+        "communications": "500 km",
+        "navigation": "+2",
+        "sensors": "+1",
+        "camouflage": "-2",
+        "stealth": "—"
+      },
+      "equipment": [
+        "Autopilot (basic)",
+        "Camouflage (improved)",
+        "Communication System (improved, encrypted)",
+        "Control Systems (enhanced)",
+        "Decoy Dispenser",
+        "Fire Extinguishers",
+        "Navigation System (improved)",
+        "Sensors (improved, hardened)"
+      ],
+      "weapons": [
+        {
+          "name": "Machinegun",
+          "range": "0.4",
+          "damage": "3D",
+          "magazine": "100",
+          "magazineCost": "Cr100",
+          "traits": "Auto 3",
+          "fireControl": "—"
+        },
+        {
+          "name": "AC-60H (frag)",
+          "range": "3",
+          "damage": "1DD",
+          "magazine": "100",
+          "magazineCost": "Cr2000",
+          "traits": "Blast 10, Auto 3",
+          "fireControl": "—"
+        },
+        {
+          "name": "AC-60H (anti-armour)",
+          "range": "3",
+          "damage": "1DD",
+          "magazine": "100",
+          "magazineCost": "Cr2000",
+          "traits": "Blast 10, Auto 3",
+          "fireControl": "—"
+        },
+        {
+          "name": "Resgaw-220",
+          "range": "10",
+          "damage": "2DD",
+          "magazine": "12",
+          "magazineCost": "Cr20000",
+          "traits": "Blast 16, One Use",
+          "fireControl": "—"
+        }
+      ],
+      "entries": [
+        "500 km Navigation (Navigation DM)+2 Sensors (Electronics",
+        "Autopilot (basic), Camouflage (improved), Communication System (improved, encrypted), Control Systems (enhanced), Decoy Dispenser, Fire Extinguishers, Navigation System (improved), Sensors (improved, hardened)",
+        "The Chagride was developed as an inexpensive grav APC, and like many vehicles in the marketplace it has been used as the basis for a range of variants. As a result the basic model is known by the designation ‘grav sled’ rather than any role-specific term. The actual role of the vehicle is indicated by a second term, such as Chagride Ambulance or Chagride Fire Support Vehicle. This tells personnel what they need to know – what the vehicle does and which chassis it is based upon.",
+        "The basic Chagride grav sled has three crew positions, all up front in the driving compartment, and can be configured with an open or closed rear structure. No weapons are fitted as standard. Armour is sufficient to give all-round protection from infantry-portable anti-vehicle weapons and light support weaponry, and can be upgraded with a bolt-on armour package. The rear area holds 22 Spaces or 5,500kg of cargo, sufficient to deploy an 8-10 soldier infantry section with room for some supplies or equipment. Limited NBC protection is available as an option, adding a hostile environment package and short-term life support. This consumes one Space and adds Cr170000 to the price. There is no airlock with this package, which is intended to allow the vehicle to survive NBC attack rather than operate for an extended period in a contaminated area.",
+        "WEAPON RANGE DAMAGE MAGAZINE MAGAZINE COST TRAITS FIRE CONTROL",
+        "AC-60H (frag) 3 1DD 100 CR2000 Blast 10, Auto 3 —",
+        "AC-60H (anti-armour) 3 1DD 100 CR2000 Blast 10, Auto 3 —",
+        "Resgaw-220 10 2DD 12 CR20000 Blast 16, One Use —",
+        "Survivability Upgrade: Bolt-on armour plates and inserts increase protection to 28 rear and sides and 24 top and bottom. Frontal armour is 30. The vehicle’s structure cannot carry much more than this without a complete rebuild. This package consumes 2 internal Spaces and adds Cr160000 to the cost.",
+        "Fire Support Upgrade: Adding a full-sized turret uses 4 Spaces inside the vehicle and costs Cr125000. The turret is self-contained and remotely controlled from the crew compartment. Ready ammunition is stored within the turret, with reloading possible from within the vehicle through a pair of hatches in the crew compartment roof. The turret cannot traverse with the reloading mechanism in use. Standard armament is a 60mm autocannon and a co-axial machinegun in a low-profile turret, though other turrets will fit on the mountings. Adding a turret in this configuration costs Cr180000, or Cr325000 if combined with an armour refit. Cargo capacity is reduced to 18 Spaces or 16 Spaces with the armour refit, though 8-10 infantry soldiers can still be carried.",
+        "Artillery Sled Modification: The Chagride is the basis for a variety of artillery platforms, some of which are fairly modest. One common modification adds an enclosed 220mm rocket artillery system protected by the vehicle’s armour until raised into firing position. Eight unguided 220mm artillery rockets are carried, with no reloads. These can be launched singly but are almost always used in multiples. The ability of a grav platform to approach within firing range then retreat quickly allows a suitably equipped force to harass enemies without becoming vulnerable to counter-battery fire. The missile system takes up 12 Spaces and costs Cr40000. No autoloader can be fitted due to space constraints, so typically a Chagride will launch then retire for rearming. Autoloader-equipped vehicles – which might be others on the Chagride chassis or soft-skinned support platforms – can rearm the launcher at a suitable rendezvous point. Some users carry a set of spare missiles in the rear compartment and reload manually, though this is heavy work for a 3-person crew. Others carry no reloads and use the remaining space in the vehicle for defensive weaponry."
+      ],
+      "range": "2000 (3000)",
+      "cargo": "5500 kg"
+    },
+    {
+      "name": "Saita Grav Tank",
+      "source": "FC",
+      "page": 190,
+      "techLevel": 12,
+      "category": "Armoured Vehicles",
+      "skill": "Flyer (grav)",
+      "agility": 2,
+      "speed": "Fast (Medium)",
+      "rangeDisplay": "Unlimited",
+      "crew": 4,
+      "passengers": 0,
+      "cargoDisplay": "1.5 tons",
+      "hull": 80,
+      "shippingTons": 20,
+      "costCredits": 12299000,
+      "costDisplay": "MCr12.299",
+      "armour": {
+        "front": 60,
+        "rear": 40,
+        "sides": 40,
+        "under": 38,
+        "top": 38
+      },
+      "traits": [
+        "AFV"
+      ],
+      "stealthAndSensors": {
+        "autopilot": "3",
+        "communications": "500 km",
+        "navigation": "+2",
+        "sensors": "+1",
+        "camouflage": "—",
+        "stealth": "-2"
+      },
+      "equipment": [
+        "Anti-Missile System (gauss)",
+        "Autopilot (advanced)",
+        "Communication System (advanced, encrypted)",
+        "Computer/3",
+        "Control Systems (advanced)",
+        "Decoy Dispenser",
+        "ECM (advanced)",
+        "Fire Extinguishers",
+        "Fusion Reactor (advanced)",
+        "Hostile Environment",
+        "Life Support (short-term)",
+        "Navigation System (improved)",
+        "Sensors (improved, hardened)",
+        "Stealth (improved)"
+      ],
+      "weapons": [
+        {
+          "name": "Plasma Gun-C",
+          "range": "12",
+          "damage": "2DD",
+          "magazine": "—",
+          "magazineCost": "—",
+          "traits": "AP 30",
+          "fireControl": "+4"
+        }
+      ],
+      "entries": [
+        "500 km Navigation (Navigation DM)+2 Sensors (Electronics",
+        "The Saita grav tank was developed for the commercial market, though it can be encountered in service with many governmental clients as well. Like most grav tanks it is designed for a ground-hugging mode of operation, using terrain for cover and firing over it rather than flying above the battle area and firing down.",
+        "Armour is allocated in a classic tank style, with a heavy frontal glacis plate and lighter armour at the sides and rear. Top and underside protection are good for a vehicle of this class, allowing highly mobile dash-and-strike manoeuvres to be undertaken with relative impunity. This is still a light tank, of course, and by no means invulnerable.",
+        "Internally, the tank is built around two interconnected compartments. The driving compartment contains the driver and commander, with the gunner and a technical crewmember seated in the rear compartment. No personnel are carried in the turret, which is remotely controlled and separated from the rest of the tank. Saitas have survived having the turret blasted off by a fusion gun, through the cost of a rebuild would likely be prohibitive if the fusion reactor were to be damaged in any significant way.",
+        "The fusion reactor is the heart of the vehicle and contributes most to its high price tag. The decision to install one has always been controversial, but was based on an analysis of the likely market. An on-board reactor gives virtually unlimited range and more importantly eliminates downtime for charging. A unit that wants to operate grav tanks will need a reactor to charge them anyway so cannot avoid the cost, and whilst larger forces could get more armoured firepower for their Credits by buying a charging vehicle and non-fusion powered tanks, these would have to rotate through states of readiness.",
+        "Primary armament is a C-type plasma cannon, which takes up the entire 16-Space turret. Smaller or more compact weaponry can be fitted if this is desirable, depending on the intended role of the vehicle. The plasma gun has a nominal range of 12km but this assumes a high position and downward fire over terrain undulations. Against lower-tech foes a grav tank can get away with firing from altitude but against credible opponents it must stay low and use cover, in which case the effective range of the weapons greatly reduced.",
+        "Anti-Missile System (gauss), Autopilot (advanced), Communication System (advanced, encrypted), Computer/3, Control Systems (advanced), Decoy Dispenser, ECM (advanced), Fire Extinguishers, Fusion Reactor (advanced), Hostile Environment, Life Support (short-term), Navigation System (improved), Sensors (improved, hardened), Stealth (improved)",
+        "WEAPON RANGE DAMAGE MAGAZINE MAGAZINE COST TRAITS FIRE CONTROL",
+        "Up-Armoured Variant: Additional armour can be applied, bringing protection to 80 front, 70 sides, 60 rear and 53 top and bottom. This costs Cr900000 and uses up 4 of the vehicle’s 6 remaining Spaces. An additional +30 protection all-round can be added using reactive armour at a cost of Cr200000.",
+        "Non-Fusion Variant: A versionpowered by rechargeable fuel cells is also available, costing MCr2 less than the standard version. Some users purchase one fusion tank to lead a platoon, with the others taking power from it when necessary. The fusion reactor bay can be used for stowage or additional systems, adding 10 Spaces (2.5 tons) to the vehicle’s capacity."
+      ],
+      "range": "Unlimited",
+      "cargo": "1.5"
+    },
+    {
+      "name": "S-Series Grav Transport",
+      "source": "FC",
+      "page": 192,
+      "techLevel": 9,
+      "category": "Grav Vehicles",
+      "skill": "Flyer (grav)",
+      "agility": 1,
+      "speed": "High (Medium)",
+      "rangeDisplay": "2000 (3000)",
+      "crew": 2,
+      "passengers": 0,
+      "cargoDisplay": "12.5 tons",
+      "hull": 120,
+      "shippingTons": 30,
+      "costCredits": 5421000,
+      "costDisplay": "MCr5.421",
+      "armour": {
+        "front": 12,
+        "rear": 12,
+        "sides": 12,
+        "under": 10
+      },
+      "traits": [],
+      "stealthAndSensors": {
+        "autopilot": "1",
+        "communications": "500 km",
+        "navigation": "+2",
+        "sensors": "+1",
+        "camouflage": "—",
+        "stealth": "—"
+      },
+      "equipment": [
+        "Autopilot (basic)",
+        "Communication System (improved, encrypted)",
+        "Computer/2",
+        "Control Systems (enhanced)",
+        "Decoy Dispenser",
+        "Fire Extinguishers",
+        "Navigation System (improved)",
+        "Sensors (improved, hardened)",
+        "Vehicular Citadel (4 spaces)",
+        "Vehicular NBC Protection (standard)"
+      ],
+      "weapons": [
+        {
+          "name": "Laser Anti-Missile System",
+          "range": "0.5",
+          "damage": "1D",
+          "magazine": "—",
+          "magazineCost": "—",
+          "traits": "Auto 3",
+          "fireControl": "—"
+        },
+        {
+          "name": "Machinegun",
+          "range": "0.4",
+          "damage": "3D",
+          "magazine": "100",
+          "magazineCost": "Cr100",
+          "traits": "Auto 3",
+          "fireControl": "—"
+        },
+        {
+          "name": "Blackjack (explosive)",
+          "range": "1",
+          "damage": "10D",
+          "magazine": "6",
+          "magazineCost": "Cr3000",
+          "traits": "Blast 12",
+          "fireControl": "—"
+        },
+        {
+          "name": "Blackjack (canister)",
+          "range": "1",
+          "damage": "8D",
+          "magazine": "6",
+          "magazineCost": "Cr2400",
+          "traits": "Blast 5, Lo-Pen 2",
+          "fireControl": "—"
+        },
+        {
+          "name": "Blackjack (rocket assisted penetrator)",
+          "range": "1.2",
+          "damage": "4D",
+          "magazine": "6",
+          "magazineCost": "Cr6000",
+          "traits": "AP 16, Blast 2",
+          "fireControl": "—"
+        },
+        {
+          "name": "AC-40 (HEDP)",
+          "range": "10",
+          "damage": "9D",
+          "magazine": "100",
+          "magazineCost": "Cr9000",
+          "traits": "Auto 3",
+          "fireControl": "—"
+        },
+        {
+          "name": "AC-40 (canister)",
+          "range": "0.2",
+          "damage": "10D",
+          "magazine": "100",
+          "magazineCost": "Cr9000",
+          "traits": "Auto 3",
+          "fireControl": "—"
+        },
+        {
+          "name": "LC-85 (high explosive)",
+          "range": "1.5",
+          "damage": "8D",
+          "magazine": "6",
+          "magazineCost": "Cr3000",
+          "traits": "Blast 15",
+          "fireControl": "—"
+        },
+        {
+          "name": "LC-85 (anti-armour)",
+          "range": "1.5",
+          "damage": "8D",
+          "magazine": "6",
+          "magazineCost": "Cr4500",
+          "traits": "AP 15, Blast 5",
+          "fireControl": "—"
+        },
+        {
+          "name": "AC-25 (explosive)",
+          "range": "2.5",
+          "damage": "9D",
+          "magazine": "100",
+          "magazineCost": "Cr6000",
+          "traits": "Blast 3, Auto 3, Lo-Pen 2",
+          "fireControl": "—"
+        },
+        {
+          "name": "AC-25 (AP)",
+          "range": "2.5",
+          "damage": "6D-3",
+          "magazine": "100",
+          "magazineCost": "Cr4000",
+          "traits": "AP 7, Auto 3",
+          "fireControl": "—"
+        },
+        {
+          "name": "AirSpace (laser)",
+          "range": "2",
+          "damage": "8D",
+          "magazine": "2",
+          "magazineCost": "—",
+          "traits": "—",
+          "fireControl": "—"
+        },
+        {
+          "name": "AirSpace (missile)",
+          "range": "5",
+          "damage": "6D",
+          "magazine": "1",
+          "magazineCost": "Cr2500",
+          "traits": "—",
+          "fireControl": "—"
+        }
+      ],
+      "entries": [
+        "500 km Navigation (Navigation DM)+2 Sensors (Electronics",
+        "Autopilot (basic), Communication System (improved, encrypted), Computer/2, Control Systems (enhanced), Decoy Dispenser, Fire Extinguishers, Navigation System (improved), Sensors (improved, hardened), Vehicular Citadel (4 spaces), Vehicular NBC Protection (standard)",
+        "The S-series is a large grav transport developed to meet a variety of needs. The basic unit is a lightly armoured ‘grav truck’ suitable for most logistics or personnel movement needs. Its broad oval hull form is reasonably aerodynamic, though awkwardly shaped cargoes carried on an open frame can catch the wind alarmingly. The driving compartment has space for two crewmembers and is separated from the configurable rear area by a bulkhead pierced by a strongly built hatch. The rear area has drop-down sides and rear to allow loading from all angles. These outer walls are only 1m high above the truck bed, with extendable posts to permit a soft covering to be applied at need. A fully-enclosed model with permanent sides is available at no extra cost, used as the basis for most variants.",
+        "The basic S-Series is armoured all round against small-arms fire, including its underside. Top armour is notoriously weak, but this was never intended to be a combat vehicle. The crew ride in an NBC-protected citadel which has an additional 20 points of armour. No weapons are fitted as standard, but many users add a remote-controlled machinegun or similar light support weapon on the cab roof. In its basic logistics configuration the S-series is assigned the reporting name ‘Skate’ whilst when serving as a personnel transport it is referred to as ‘Snake’. A Snake can easily transport an entire platoon of infantry, and some users fit pintle mounts around the periphery of an open-topped vehicle for support weapons.",
+        "WEAPON RANGE DAMAGE MAGAZINE MAGAZINE COST TRAITS FIRE CONTROL",
+        "Laser Anti-Missile System 0.5 1D — — Auto 3 —",
+        "Blackjack (explosive) 1 10D 6 CR3000 Blast 12 —",
+        "Blackjack (canister) 1 8D 6 CR2400 Blast 5, Lo-Pen 2 —",
+        "AC-40 (canister) 0.2 10D 100 CR9000 Auto 3 —",
+        "LC-85 (high explosive) 1.5 8D 6 CR3000 Blast 15 —",
+        "LC-85 (anti-armour) 1.5 8D 6 CR4500 AP 15, Blast 5 —",
+        "AC-25 (explosive) 2.5 9D 100 CR6000 Blast 3, Auto 3, Lo-Pen 2",
+        "AC-25 (AP) 2.5 6D-3 100 CR4000 AP 7, Auto 3 —",
+        "High-Survivability Variant (‘Sermon’): An applique armour package increases armour protection to 20 front, back and sides, with 18 on the underside and 14 on top. A laser anti-missile system is fitted atop the cab roof and an improved ECM unit is built into the front of the cargo area. This adds Cr750000 to the cost of the vehicle and reduces cargo capacity to 42 Spaces (10.5 tons).",
+        "Mobile Hospital Variant (‘Studio’): The mobile hospital variant mounts a TL10 field medical unit inside the rear compartment, carried in ready condition and able to be set up or closed down for travel in a matter of minutes. This variant costs MCr7.171. It has 10 Spaces (2.5 tons) for stores, spares or additional facilities. This space is often turned into a ‘travel lounge’ for the medical professionals assigned to the vehicle.",
+        "Mobile Support Variant (‘Scholar’): The mobile support variant attempts to pack a unit headquarters into a single vehicle. It incorporates the protection of the Sermon variant and in addition carries a TL10 fusion plant and a field nuclear damper. A small command centre, capable of supporting six personnel, is housed within a second citadel connected to the driving chamber by a short tunnel. No weapons are fitted as standard but there are 9 spaces available for weapons, cargo or any additional facilities the user may want. Cost is Cr7,566,575.",
+        "Direct Support Variant (‘Salacious’): The direct support variant was given the reporting name Salacious as a convoluted reference to potential users apparently needing to compensate for something. The basic vehicle has been heavily up-armoured, raising protection to 30 all round and",
+        "27 underneath. The cab has 15 points of top protection but the rest of the vehicle is open-topped. The rear compartment is crossed by two large beams, from which a pair of outriggers are slung along the sides of the vehicle. These have open weapon stations at the front, rear and centre, with a gunner seated directly at the weapon they control.",
+        "Armament can vary but ‘showroom standard’ is a Blackjack gun/missile system in the front position on each side, with a co-axial machinegun. The weapon station for these incudes space for a gunner and loader, with 18 rounds for the gun and three missiles. The central and rear stations mount AC- 40 medium automatic cannon, with a single operator and hopper containing 200 rounds for each gun. All guns have a co-axial machinegun.",
+        "The outriggers take up a lot of the vehicle’s lifting capability, and their supports block off much of the rear compartment. Aft of the rear support is a mounting for an AirSpace defence system and an operator station for it, consuming all available space in that area. Immediately behind the cab, between it and the forward strut, is a built-up framework supporting a turret. This mounts an LC-85 cannon and a co-axial 25mm autocannon, remotely controlled from the cab.",
+        "The conversion process requires some sub-optimal arrangement of components, with the result that only 10 Spaces (2.5 tons) remain in the centre of the open rear section. Some users carry additional ammunition, whilst others find a way to cram more weaponry into this space. Cost without weapons is Cr650000. With the weapons fit listed above the vehicle costs an additional Cr750000."
+      ],
+      "range": "2000 (3000)",
+      "cargo": "12.5"
+    }
+  ]
+}

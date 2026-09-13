@@ -1,0 +1,22 @@
+sources:
+  - id: CRB
+    name: Core Rulebook Update 2022
+    abbreviation: CRB
+    filename: Core Rulebook Update 2022.pdf
+    publisher: Mongoose Publishing
+    year: 2026
+    status: Active
+  - id: CSC
+    name: Central Supply Catalogue Update 2023
+    abbreviation: CSC
+    filename: Central Supply Catalogue Update 2023.pdf
+    publisher: Mongoose Publishing
+    year: 2023
+    status: Active
+  - id: FC
+    name: Field Catalogue
+    abbreviation: FC
+    filename: Field Catalogue.pdf
+    publisher: Mongoose Publishing
+    year: 2021
+    status: Active

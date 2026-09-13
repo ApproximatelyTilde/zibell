@@ -1,0 +1,126 @@
+{
+  "creature": [
+    {
+      "name": "Larker",
+      "source": "CRB",
+      "page": 84,
+      "category": "Animal",
+      "size": "Large (+4)",
+      "hits": "100",
+      "speed": "9m",
+      "armor": "12",
+      "skills": ["Athletics (endurance) 2", "Athletics (strength) 4", "Survival 2"],
+      "attacks": [{"name": "Charge", "damage": "5D"}],
+      "traits": ["Armour (+12)", "Large (+4)"],
+      "behaviours": ["Herbivore", "Grazer"],
+      "entries": [
+        "A massive but gentle insect found on the open grassy plains where it grazes on long foliage."
+      ]
+    },
+    {
+      "name": "Carthus",
+      "source": "CRB",
+      "page": 86,
+      "category": "Animal",
+      "size": "Large (+1)",
+      "hits": "28",
+      "speed": "13m",
+      "armor": "0",
+      "skills": ["Melee (natural) 3", "Recon 2", "Stealth 2", "Survival 2"],
+      "attacks": [{"name": "Bite", "damage": "4D"}],
+      "traits": ["Amphibious", "Camouflaged", "Fast Metabolism (+2)", "Heightened Senses", "Large (+1)"],
+      "behaviours": ["Carnivore", "Hunter"],
+      "entries": [
+        "A tall, pale creature that dwells in deep desert caves. Its four limbs and spine are extremely flexible as it can dislocate joints at will and feel its way through cracks and crevasses in their dark surroundings looking for prey. A huge mouth scrapes the roof of caves sucking moisture from fungus and moss. Although poor sighted the carthus’s other senses are highly tuned to search out prey."
+      ]
+    },
+    {
+      "name": "Erakruul",
+      "source": "CRB",
+      "page": 86,
+      "category": "Animal",
+      "size": "Large (+5)",
+      "hits": "95",
+      "speed": "5m",
+      "armor": "0",
+      "skills": ["Athletics (strength) 3", "Survival 3"],
+      "attacks": [{"name": "Bite", "damage": "6D"}],
+      "traits": ["Bioelectricity (+4D)", "Heightened Senses", "Large (+5)", "Slow Metabolism (-3)"],
+      "behaviours": ["Scavenger", "Reducer"],
+      "entries": [
+        "This is an extremely large sea worm with bioluminescent spots and markings across the length of its body. Its most notable feature is a large sucker-like disk of a mouth filled with hundreds of tiny sharp teeth. The erakruul spends the majority of its life in the very deep, inky black oceans of its homeworld where it feeds on corpses that sink to the bottom of the sea. While it is unknown how large these creatures can grow, the largest sighting to date was over 60 metres in length."
+      ]
+    },
+    {
+      "name": "Gazaal",
+      "source": "CRB",
+      "page": 87,
+      "category": "Animal",
+      "size": "Large (+2)",
+      "hits": "36",
+      "speed": "6m",
+      "armor": "2",
+      "skills": ["Athletics (endurance) +2", "Recon 0", "Survival 2"],
+      "attacks": [
+        {"name": "Horns", "damage": "2D"},
+        {"name": "Trample", "damage": "3D"}
+      ],
+      "traits": ["Armour (+2)", "Heightened Senses", "Large (+2)"],
+      "behaviours": ["Herbivore", "Grazer"],
+      "entries": [
+        "In the wild, the Gazaal is a dangerous animal due to its size and tendency to charge and trample when threatened. The natives of its world have long learned to domesticate it for their own needs, be it as beast of burden or personal mount. Indeed, while it is not a fast runner, the Gazaal is capable of travelling long distances."
+      ]
+    },
+    {
+      "name": "Klian Sea Sifter",
+      "source": "CRB",
+      "page": 87,
+      "category": "Animal",
+      "size": "Small (-2)",
+      "hits": "6",
+      "speed": "2m",
+      "armor": "4",
+      "skills": ["Recon 1", "Stealth 0", "Survival 1"],
+      "attacks": [{"name": "Claws", "damage": "D3"}],
+      "traits": ["Amphibious", "Armour (+4)", "Camouflage", "Small (-2)"],
+      "behaviours": ["Carnivore", "Grazer"],
+      "entries": [
+        "Living in temperate shallows, the sea sifter is a small aquatic mammal that spends its time searching the seabed for tiny invertebrates. Instead of fur, its skin is covered in small articulated plates that protect it against most predators attacking from above while it feeds."
+      ]
+    },
+    {
+      "name": "Nibbon",
+      "source": "CRB",
+      "page": 88,
+      "category": "Animal",
+      "size": "Small",
+      "hits": "3",
+      "speed": "10m",
+      "armor": "0",
+      "skills": ["Athletics (dexterity) 3", "Recon 3", "Stealth 2", "Survival 2"],
+      "attacks": [{"name": "Claws", "damage": "D3"}],
+      "traits": ["Flyer (slow)", "Heightened Senses", "Poison (Difficult/2D/1D hours)"],
+      "behaviours": ["Omnivore", "Hunter"],
+      "entries": [
+        "A small cute creature commonly found in pine forests inside the trunks of trees, they make popular pets and companions due to their friendly and loyal demeanour. Nibbons resemble small green fennec foxes with antennae similar to moths, as well as surprisingly strong and colourful wings to warn off predators. They used to be a delicacy on their homeworld but can only be cooked by extremely talented chefs who know where their deadly poison glands are located. Their favourite foods are small insects and fruit."
+      ]
+    },
+    {
+      "name": "Ruuta",
+      "source": "CRB",
+      "page": 88,
+      "category": "Animal",
+      "size": "Small (-4)",
+      "hits": "1",
+      "speed": "0m",
+      "armor": "0",
+      "skills": ["Athletics (dexterity) 2", "Recon 3", "Survival 0"],
+      "attacks": [],
+      "traits": ["Fast Metabolism (+3)", "Flyer (slow)", "Heightened Senses", "IR/UV Vision", "Small (-4)"],
+      "behaviours": ["Scavenger", "Filter"],
+      "entries": [
+        "The ruuta is a small ball covered in mottled down. There are no apparent eyes or other features apart from webbed spines protruding from each side of its sphere, like wings, which flap at incredible speed and make a deep buzzing noise. It spends the majority of its life in the upper clouds of its homeworld feeding on chemicals by absorption through its wing membranes and only returns to the surface to lay eggs. The males of this species are approximately four centimetres in diameter and tend to be vibrantly coloured in order to attract mates while the females are around eight centimetres in diameter and tend to be mostly black, white and varying shades of grey."
+      ]
+    }
+  ]
+}

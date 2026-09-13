@@ -1,0 +1,78 @@
+{
+  "book": [
+    {
+      "id": "CRB",
+      "source": "CRB",
+      "name": "Core Rulebook Update 2022",
+      "abbreviation": "CRB",
+      "published": "2026",
+      "author": "Mongoose Publishing Ltd.",
+      "group": "Core",
+      "contents": [
+        {"name": "Introduction", "id": "ch-01", "page": 3, "headers": ["Charted Space", "Players and Travellers", "The Referee", "Traveller Rule Zero", "Adventures and Campaigns", "Campaign Ideas", "Further Reading", "Game Conventions", "Tech Levels"]},
+        {"name": "Traveller Creation", "id": "ch-02", "page": 8, "headers": ["Creation Summary", "Characteristics", "Skills & Background Skills", "Careers", "Life Events, Benefits, Ageing & Injuries", "Skills Packages", "Aliens & Post-Career Education"]},
+        {"name": "Skills and Tasks", "id": "ch-03", "page": 58, "headers": ["Specialties & Task Checks", "Task Difficulties, Boon/Bane, Effect, Opposed Checks, Timeframes & Task Chains", "Skill Descriptions"]},
+        {"name": "Combat", "id": "ch-04", "page": 73, "headers": ["Initiative & The Combat Round", "Significant, Minor, Free & Extended Actions", "Reactions, Melee Attacks, Weapons & Damage", "Weapon Traits"]},
+        {"name": "Encounters and Dangers", "id": "ch-05", "page": 80, "headers": ["Environmental Dangers & Hazards", "Healing", "Encounters, Animals & Other Characters"]},
+        {"name": "Equipment", "id": "ch-06", "page": 97, "headers": ["Credits, Selling Equipment, Standards of Living & Encumbrance", "Armour", "Augments, Communications, Computers & Software", "Medical, Sensors, Survival Gear, Toolkits & Weapons"]},
+        {"name": "Vehicles", "id": "ch-07", "page": 136, "headers": ["Movement, Terrain, Airborne & Grav Vehicles", "Vehicle Combat, Critical Hits, Collisions & Repairs"]},
+        {"name": "Spacecraft Operations", "id": "ch-08", "page": 149, "headers": ["Spacecraft Classification & Buying a Ship", "Airlocks, Atmospheres, Docking, Landing & Power", "Running Costs, Encounters, Fuel, Jump Travel, Passengers, Repairs, Sensors, Security & Travel Times"]},
+        {"name": "Space Combat", "id": "ch-09", "page": 164, "headers": ["Combat Rounds, Crew Duties & Initiative", "Manoeuvre, Attack, Damage Scale, Critical Hits, Missiles, Dogfighting & Boarding"]},
+        {"name": "Spacecraft Construction", "id": "ch-10", "page": 176, "headers": ["Spacecraft Design Sequence"]},
+        {"name": "Common Spacecraft", "id": "ch-11", "page": 188, "headers": ["Older Ships & Outdated Spacecraft", "Ships & Small Craft Directory"]},
+        {"name": "Psionics", "id": "ch-12", "page": 228, "headers": ["Psionic Strength, Testing & Training", "Psionic Powers, Technology & Career"]},
+        {"name": "Trade", "id": "ch-13", "page": 238, "headers": ["Passengers, Freight & Mail", "Speculative Trade & Smuggling"]},
+        {"name": "World and Universe Creation", "id": "ch-14", "page": 246, "headers": ["Sectors, Subsectors & Star Mapping", "World Creation Codes & Trade Codes"]}
+      ]
+    },
+    {
+      "id": "CSC",
+      "source": "CSC",
+      "name": "Central Supply Catalogue Update 2023",
+      "abbreviation": "CSC",
+      "published": "2023",
+      "author": "Geir Lanesskog (Mongoose Publishing Ltd.)",
+      "group": "Supplement",
+      "contents": [
+        {"name": "Introduction", "id": "ch-01", "page": 3, "headers": ["Overview"]},
+        {"name": "Equipment Availability", "id": "ch-02", "page": 4, "headers": ["Availability", "The Black Market", "Law Enforcement", "Fabrication Chambers", "Ship's Locker", "Proto- and Retrotech"]},
+        {"name": "Armour", "id": "ch-03", "page": 12, "headers": ["Standard Armour", "Archaic Armour", "Anti-Energy Armour", "General Modifications", "Protective Suits", "Civilian Suits", "Military Suits", "Powered Suits", "Battle Dress", "Battle Dress Modifications"]},
+        {"name": "Augments", "id": "ch-04", "page": 48, "headers": ["Options", "Torso", "Limbs", "Head"]},
+        {"name": "Communications", "id": "ch-05", "page": 62, "headers": ["Retrotech Variants", "Transceiver", "Transceiver Options"]},
+        {"name": "Computers and Software", "id": "ch-06", "page": 66, "headers": ["Using Computers", "Computers", "Portable Computer Options", "Software Packages", "Expert Skill Packages"]},
+        {"name": "Electronics", "id": "ch-07", "page": 73, "headers": ["Vision", "Gadgets and Essentials", "Sensors"]},
+        {"name": "Home Comforts", "id": "ch-08", "page": 80, "headers": ["Home Comforts"]},
+        {"name": "Medical and Care Supplies", "id": "ch-09", "page": 88, "headers": ["Medical Equipment", "Drugs and Pharmaceuticals", "Anagathics Withdrawal", "Addiction and Withdrawal"]},
+        {"name": "Survival Gear", "id": "ch-10", "page": 97, "headers": ["Aerial Environments", "Atmospheric Protection", "Arctic and Cold Environments", "Desert and Arid Environments", "General Survival Gear", "Housing Options", "Marine Environments", "Mountains and Cliffs", "Portable Power Systems", "Vacuum Environments", "Wilderness Housing"]},
+        {"name": "Tools", "id": "ch-11", "page": 125, "headers": ["Toolkits and Equipment"]},
+        {"name": "Weaponry", "id": "ch-12", "page": 131, "headers": ["New Weapon Traits", "Bludgeoning Weapons", "Blade Weapons", "Up Close and Personal Weapons", "Shields", "Specialised Melee Weapons", "Slug Pistols", "Slug Rifles", "Energy Weapons & Pistols", "Energy Rifles", "Archaic Weapons", "Specialised Ranged Weapons", "Grenade Weapons", "Explosives", "Portable Heavy Weapons", "Artillery Weapons", "Vehicle Heavy Weapons", "Rockets, Missiles and Bombs"]},
+        {"name": "Weapon Accessories", "id": "ch-13", "page": 174, "headers": ["Weapon Accessories"]},
+        {"name": "Specialised Ammunition", "id": "ch-14", "page": 178, "headers": ["Ammunition-Specific Weapons", "Modifications"]}
+      ]
+    },
+    {
+      "id": "FC",
+      "source": "FC",
+      "name": "Field Catalogue",
+      "abbreviation": "FC",
+      "published": "2021",
+      "author": "M J Dougherty (Mongoose Publishing Ltd.)",
+      "group": "Supplement",
+      "contents": [
+        {"name": "Introduction", "id": "ch-01", "page": 2, "headers": ["Introduction"]},
+        {"name": "Soldier Loadouts", "id": "ch-02", "page": 4, "headers": ["Revised Encumbrance"]},
+        {"name": "Weapon Traits", "id": "ch-03", "page": 6, "headers": ["Weapon Hazard Levels", "Malfunction"]},
+        {"name": "Concepts and Special Circumstances", "id": "ch-04", "page": 9, "headers": ["Range Conditions", "Quickdraw", "Penetration", "Recoil"]},
+        {"name": "Personal Weapon Design", "id": "ch-05", "page": 27, "headers": ["Weapon Design Process", "The Advanced Weapon Design Worksheet"]},
+        {"name": "Personal and Light Support Weaponry", "id": "ch-06", "page": 65, "headers": ["Hand Weapons", "Pistols", "Rifles", "Submachineguns", "Shotguns", "Energy Weapons"]},
+        {"name": "Personal Equipment", "id": "ch-07", "page": 127, "headers": ["Personal Equipment"]},
+        {"name": "Support Weaponry", "id": "ch-08", "page": 141, "headers": ["Support Weaponry"]},
+        {"name": "Support Equipment", "id": "ch-09", "page": 147, "headers": ["Personal and General Equipment"]},
+        {"name": "Heavy Weaponry", "id": "ch-10", "page": 157, "headers": ["Direct-Fire Weapons"]},
+        {"name": "Heavy Equipment", "id": "ch-11", "page": 168, "headers": ["Heavy Equipment"]},
+        {"name": "Vehicles", "id": "ch-12", "page": 175, "headers": ["Vehicles"]},
+        {"name": "Starships", "id": "ch-13", "page": 194, "headers": ["Starships"]}
+      ]
+    }
+  ]
+}

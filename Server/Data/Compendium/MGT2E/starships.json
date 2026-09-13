@@ -1,0 +1,1735 @@
+{
+  "starship": [
+    {
+      "name": "Scout/Courier (Type S)",
+      "source": "CRB",
+      "page": 190,
+      "shipClass": "Starship",
+      "shipTypeCode": "Type S",
+      "techLevel": 12,
+      "hullTonnage": 100,
+      "hullPoints": 40,
+      "configuration": "Streamlined",
+      "thrust": 2,
+      "jump": 2,
+      "maneuverDrive": "Thrust 2 (2 tons, MCr4)",
+      "jumpDrive": "Jump-2 (10 tons, MCr15)",
+      "powerPlant": "Fusion, Power 60 (4 tons, MCr4)",
+      "fuelTonnage": 23,
+      "fuelNote": "J-2, 12 weeks operation",
+      "bridge": "10 tons (MCr0.5)",
+      "electronics": "Computer/5bis (MCr0.045)",
+      "sensors": "Military Grade (2 tons, MCr4.1)",
+      "armor": "Crystaliron, Armour: 4 (5 tons, MCr1.2)",
+      "cargoTonnage": 12,
+      "crewRequirement": "Pilot, Astrogator, Engineer",
+      "staterooms": "Standard x4 (16 tons, MCr2)",
+      "costMegaCredits": 36.9405,
+      "runningCostCredits": 3078,
+      "powerRequirements": {
+        "Basic Ship Systems": 20,
+        "Manoeuvre Drive": 20,
+        "Jump Drive": 20,
+        "Sensors": 2
+      },
+      "armament": [
+        "Double Turret (1 ton, MCr0.5)"
+      ],
+      "systems": [
+        "Fuel Scoop",
+        "Fuel Processors (40 tons/day, 2 tons, MCr0.1)",
+        "Probe Drones x10 (2 tons, MCr1)",
+        "Docking Space (4 tons, 5 tons, MCr1.25)",
+        "Air/Raft (MCr0.25)",
+        "Workshop (6 tons, MCr0.9)"
+      ],
+      "software": [
+        "Jump Control/2 (MCr0.2)",
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Workshop",
+        "3. Cargo Bay"
+      ],
+      "entries": [
+        "The scout ship is built for exploration, survey and courier duties, with many thousands in service throughout Charted space. Despite the small 100 ton hull, the scout is faster than most merchant ships and can jump further too.",
+        "While multiple crew positions are technically required, it is standard practice for a scout to be crewed by just one or two highly skilled individuals who understand the requirements needed for self-sufficiency."
+      ]
+    },
+    {
+      "name": "Seeker Mining Ship (Type J)",
+      "source": "CRB",
+      "page": 192,
+      "shipClass": "Starship",
+      "shipTypeCode": "Type J",
+      "techLevel": 12,
+      "hullTonnage": 100,
+      "hullPoints": 40,
+      "configuration": "Streamlined",
+      "thrust": 2,
+      "jump": 2,
+      "maneuverDrive": "Thrust 2 (2 tons, MCr4)",
+      "jumpDrive": "Jump-2 (10 tons, MCr15)",
+      "powerPlant": "Fusion, Power 60 (4 tons, MCr4)",
+      "fuelTonnage": 21,
+      "fuelNote": "J-2, 4 weeks operation",
+      "bridge": "10 tons (MCr0.5)",
+      "electronics": "Computer/5bis (MCr0.045)",
+      "sensors": "Military Grade (2 tons, MCr4.1)",
+      "armor": "Crystaliron, Armour: 4 (5 tons, MCr1.2)",
+      "cargoTonnage": 26,
+      "crewRequirement": "Pilot, Astrogator, Engineer",
+      "staterooms": "Standard x2 (8 tons, MCr1)",
+      "costMegaCredits": 33.8355,
+      "runningCostCredits": 2804,
+      "powerRequirements": {
+        "Basic Ship Systems": 20,
+        "Manoeuvre Drive": 20,
+        "Jump Drive": 20,
+        "Sensors": 2
+      },
+      "armament": [
+        "Double Turret (1 ton, MCr0.5)"
+      ],
+      "systems": [
+        "Fuel Scoop",
+        "Fuel Processors (20 tons/day, 1 ton, MCr0.05)",
+        "Mining Drones x5 (10 tons, MCr1)"
+      ],
+      "software": [
+        "Jump Control/2 (MCr0.2)",
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Cargo Bay"
+      ],
+      "entries": [
+        "A variation on the traditional scout/courier, the seeker is occasionally produced in this configuration by shipyards but it is far more common for it to be created by re-fitting an old Scout retired from active service.",
+        "A seeker has fewer staterooms and a smaller fuel tank but its larger cargo bay and mining drones allow a single well-skilled prospector to scavenge asteroids and make a living looking for deposits of valuable minerals."
+      ]
+    },
+    {
+      "name": "Free Trader (Type A)",
+      "source": "CRB",
+      "page": 194,
+      "shipClass": "Starship",
+      "shipTypeCode": "Type A",
+      "techLevel": 12,
+      "hullTonnage": 200,
+      "hullPoints": 80,
+      "configuration": "Streamlined",
+      "thrust": 1,
+      "jump": 1,
+      "maneuverDrive": "Thrust 1 (2 tons, MCr4)",
+      "jumpDrive": "Jump-1 (10 tons, MCr15)",
+      "powerPlant": "Fusion, Power 75 (5 tons, MCr5)",
+      "fuelTonnage": 21,
+      "fuelNote": "J-1, 4 weeks operation",
+      "bridge": "10 tons (MCr1)",
+      "electronics": "Computer/5 (MCr0.03)",
+      "sensors": "Civilian Grade (1 ton, MCr3)",
+      "armor": "Crystaliron, Armour: 2 (5 tons, MCr1.2)",
+      "cargoTonnage": 81,
+      "lowBerths": 20,
+      "crewRequirement": "Pilot, Astrogator, Engineer, Medic, Steward",
+      "staterooms": "Standard x10 (40 tons, MCr5), Low Berths x20 (10 tons, MCr1)",
+      "commonAreas": "11 tons (MCr1.1)",
+      "costMegaCredits": 46.332,
+      "runningCostCredits": 3861,
+      "powerRequirements": {
+        "Basic Ship Systems": 40,
+        "Manoeuvre Drive": 20,
+        "Jump Drive": 20,
+        "Sensors": 1
+      },
+      "armament": [],
+      "systems": [
+        "Fuel Scoop",
+        "Fuel Processors (20 tons/day, 1 ton, MCr0.05)",
+        "Cargo Crane (3 tons, MCr3)"
+      ],
+      "software": [
+        "Jump Control/1 (MCr0.1)",
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Cargo Bay"
+      ],
+      "entries": [
+        "Using a 200-ton hull, the free trader is an elementary interstellar merchant ship designed to ply the space lanes while carrying a mixture of cargo and passengers. It is the archetypal tramp freighter and common among adventuring groups and mercenary bands, often retrofitted with turrets, weapons and other 'special' modifications. As such, actual specifications can vary wildly, often being proportional to the age of the ship but the free trader presented here is typical of a vessel fresh out of a shipyard."
+      ]
+    },
+    {
+      "name": "Far Trader (Type A2)",
+      "source": "CRB",
+      "page": 196,
+      "shipClass": "Starship",
+      "shipTypeCode": "Type A2",
+      "techLevel": 12,
+      "hullTonnage": 200,
+      "hullPoints": 80,
+      "configuration": "Streamlined",
+      "thrust": 1,
+      "jump": 2,
+      "maneuverDrive": "Thrust 1 (2 tons, MCr4)",
+      "jumpDrive": "Jump-2 (15 tons, MCr22.5)",
+      "powerPlant": "Fusion, Power 90 (6 tons, MCr6)",
+      "fuelTonnage": 41,
+      "fuelNote": "J-2, 4 weeks operation",
+      "bridge": "10 tons (MCr1)",
+      "electronics": "Computer/5bis (MCr0.045)",
+      "sensors": "Civilian Grade (1 ton, MCr3)",
+      "armor": "Crystaliron, Armour: 2 (5 tons, MCr1.2)",
+      "cargoTonnage": 63,
+      "lowBerths": 6,
+      "crewRequirement": "Pilot, Astrogator, Engineer, Medic, Steward",
+      "staterooms": "Standard x10 (40 tons, MCr5), Low Berths x6 (3 tons, MCr0.3)",
+      "commonAreas": "9 tons (MCr0.9)",
+      "costMegaCredits": 53.3205,
+      "runningCostCredits": 4443,
+      "powerRequirements": {
+        "Basic Ship Systems": 40,
+        "Manoeuvre Drive": 20,
+        "Jump Drive": 40,
+        "Sensors": 1
+      },
+      "armament": [],
+      "systems": [
+        "Fuel Scoop",
+        "Fuel Processors (40 tons/day, 2 tons, MCr0.1)",
+        "Cargo Crane (3 tons, MCr3)"
+      ],
+      "software": [
+        "Jump Control/2 (MCr0.2)",
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Cargo Bay"
+      ],
+      "entries": [
+        "While normally a modified free trader, the far trader has a series of modifications that have become accepted as standard and many free traders are either modified to this specification or are built this way from new. The far trader swaps cargo space and low berths for a larger jump drive and fuel tank, allowing it to reach systems a basic free trader cannot travel to. While less cargo can mean less profits, the ability to reach further systems or to travel between stars at a faster rate can more than make up for this in the hands of a clever captain."
+      ]
+    },
+    {
+      "name": "Safari Ship (Type K)",
+      "source": "CRB",
+      "page": 198,
+      "shipClass": "Starship",
+      "shipTypeCode": "Type K",
+      "techLevel": 12,
+      "hullTonnage": 200,
+      "hullPoints": 80,
+      "configuration": "Streamlined",
+      "thrust": 1,
+      "jump": 2,
+      "maneuverDrive": "Thrust 1 (2 tons, MCr4)",
+      "jumpDrive": "Jump-2 (15 tons, MCr22.5)",
+      "powerPlant": "Fusion, Power 105 (7 tons, MCr7)",
+      "fuelTonnage": 41,
+      "fuelNote": "J-2, 4 weeks operation",
+      "bridge": "10 tons (MCr1)",
+      "electronics": "Computer/5bis (MCr0.045)",
+      "sensors": "Civilian Grade (1 ton, MCr3)",
+      "armor": "None",
+      "cargoTonnage": 14,
+      "crewRequirement": "Pilot, Astrogator, Engineer, Medic, Steward",
+      "staterooms": "Standard x11 (44 tons, MCr5.5)",
+      "commonAreas": "13 tons (MCr1.3), Trophy Lounge (7 tons, MCr0.7)",
+      "costMegaCredits": 61.5303,
+      "runningCostCredits": 5128,
+      "powerRequirements": {
+        "Basic Ship Systems": 40,
+        "Manoeuvre Drive": 20,
+        "Jump Drive": 40,
+        "Sensors": 1
+      },
+      "armament": [
+        "Double Turret (1 ton, MCr0.5)"
+      ],
+      "systems": [
+        "Docking Space (20 tons, 22 tons, MCr5.5)",
+        "Launch (MCr2.367)",
+        "Docking Space (4 tons, 5 tons, MCr1.25)",
+        "Air/Raft (MCr0.25)",
+        "Fuel Scoop",
+        "Fuel Processors (40 tons/day, 2 tons, MCr0.1)",
+        "Multi-Environment Space x2 (16 tons, MCr1.0)",
+        "ATV on Launch (MCr0.155)"
+      ],
+      "software": [
+        "Jump Control/2 (MCr0.2)",
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Trophy Lounge",
+        "3. Multi-environment Space",
+        "4. Launch Docking Space",
+        "5. Cargo Bay"
+      ],
+      "entries": [
+        "Although at first appearance uniquely specialised, the safari ship is relatively common throughout the galaxy. It is primarily designed as an excursion vessel, capable of conducting trophy-taking expeditions (photographic or real) to distant worlds, all in a high degree of comfort. Indeed, some owners will outfit their safari ship to higher standards of luxury than many yachts.",
+        "Included within the hull are two holding tanks with variable environments for live specimens and a trophy lounge that makes for a very comfortable mess area for passengers and crew. While the ship is streamlined and can land planetside, a launch and ATV permit expeditions across a planet's surface without requiring the whole vessel to leave orbit."
+      ]
+    },
+    {
+      "name": "System Defence Boat",
+      "source": "CRB",
+      "page": 200,
+      "shipClass": "Starship",
+      "shipTypeCode": "SDB",
+      "techLevel": 15,
+      "hullTonnage": 200,
+      "hullPoints": 88,
+      "configuration": "Standard Reinforced",
+      "thrust": 9,
+      "jump": 0,
+      "maneuverDrive": "Thrust 9 (18 tons, MCr36)",
+      "jumpDrive": "None",
+      "powerPlant": "Fusion, Power 240 (16 tons, MCr16)",
+      "fuelTonnage": 6,
+      "fuelNote": "12 weeks operation",
+      "bridge": "10 tons (MCr1)",
+      "electronics": "Computer/35 (MCr30)",
+      "sensors": "Improved, Countermeasures (5 tons, MCr12.3)",
+      "armor": "Crystaliron, Armour: 13 (33 tons, MCr9.75)",
+      "cargoTonnage": 22.85,
+      "crewRequirement": "Captain, Pilots x3, Engineer, Maintenance, Medic, Gunners x4, Administrator, Officer",
+      "staterooms": "Standard x15 (60 tons, MCr7.5)",
+      "commonAreas": "4 tons (MCr0.4)",
+      "costMegaCredits": 134.217,
+      "runningCostCredits": 11184,
+      "powerRequirements": {
+        "Basic Ship Systems": 40,
+        "Manoeuvre Drive": 180,
+        "Fuel Processor": 1,
+        "Sensors": 5
+      },
+      "armament": [
+        "Triple Turret (beam lasers, 1 ton, MCr2.5)",
+        "Triple Turret (missile rack, 1 ton, MCr3.25)"
+      ],
+      "systems": [
+        "Missile Storage (144 missiles, 12 tons)",
+        "Armoured Bulkheads (Bridge 1 ton/MCr0.2, M-Drive 1.8 tons/MCr0.36, Power Plant 1.6 tons/MCr0.32, Sensors 0.5 ton/MCr0.1)",
+        "Repair Drones (2 tons, MCr0.4)",
+        "Fuel Scoops (MCr1)",
+        "Fuel Processor (20 tons/day, 1 ton, MCr0.05)",
+        "Medical Bay (4 tons, MCr2)"
+      ],
+      "software": [
+        "Auto Repair/1 (MCr5)",
+        "Evade/2 (MCr2)",
+        "Fire Control/2 (MCr4)",
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Missile Storage",
+        "3. Medical Bay",
+        "4. Cargo Bay"
+      ],
+      "entries": [
+        "The range of possible system defence boat (SDB) configurations is huge, if not actually infinite. This example is typical for Tech Level 15 systems; heavily armoured and equipped with both missile and laser weaponry. Its function is to operate within a star system and defend it from invading forces. SDBs can be used in space combat against starships or they may be pressed into service as air and orbital superiority craft in operations against ground forces.",
+        "Because SDBs have no jump drives, shifting them from system-to-system can be a problem. Some have jump shuttles that attach themselves to the boat and provide jump capability. Another method is simple transport in large bulk cargo carriers; the SDBs are loaded into 10,000-ton or 20,000-ton bulk carriers for the multi-parsec journey. This method, of course, is not recommended if immediate combat is expected at the destination."
+      ]
+    },
+    {
+      "name": "Yacht (Type Y)",
+      "source": "CRB",
+      "page": 202,
+      "shipClass": "Starship",
+      "shipTypeCode": "Type Y",
+      "techLevel": 12,
+      "hullTonnage": 200,
+      "hullPoints": 80,
+      "configuration": "Standard",
+      "thrust": 1,
+      "jump": 1,
+      "maneuverDrive": "Thrust 1 (2 tons, MCr4)",
+      "jumpDrive": "Jump-1 (10 tons, MCr15)",
+      "powerPlant": "Fusion, Power 90 (6 tons, MCr6)",
+      "fuelTonnage": 22,
+      "fuelNote": "J-1, 8 weeks operation",
+      "bridge": "10 tons (MCr1)",
+      "electronics": "Computer/5 (MCr0.03)",
+      "sensors": "Civilian Grade (1 ton, MCr3)",
+      "armor": "None",
+      "cargoTonnage": 21,
+      "crewRequirement": "Pilot, Astrogator, Engineer, Medic, Steward",
+      "staterooms": "Standard x12 (48 tons, MCr6), Luxury x1 (10 tons, MCr1.5)",
+      "commonAreas": "32 tons (MCr3.2)",
+      "costMegaCredits": 67.007,
+      "runningCostCredits": 5584,
+      "powerRequirements": {
+        "Basic Ship Systems": 40,
+        "Manoeuvre Drive": 20,
+        "Jump Drive": 20,
+        "Sensors": 1
+      },
+      "armament": [],
+      "systems": [
+        "Docking Space (4 tons, 5 tons, MCr1.25)",
+        "Air/Raft (MCr0.25)",
+        "Docking Space (30 tons, 33 tons, MCr8.25)",
+        "Ship's Boat (MCr7.272)",
+        "ATV on ship's boat (MCr0.155)"
+      ],
+      "software": [
+        "Jump Control/1 (MCr0.1)",
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Ship's Boat Docking Space",
+        "3. Cargo Bay",
+        "4. Luxury Room"
+      ],
+      "entries": [
+        "The yacht is a noble's plaything, used to entertain friends and undertake political or commercial missions. The staterooms are all well-appointed but even they fail to make the grade in comparison to the luxury stateroom intended for the yacht's owner. The yacht carries an air/raft and a ship's boat within docking compartments; an ATV is also carried, with the ship's boat being used to ferry it from orbit to surface and back again."
+      ]
+    },
+    {
+      "name": "Close Escort (Gazelle Class)",
+      "source": "CRB",
+      "page": 204,
+      "shipClass": "Starship",
+      "shipTypeCode": "Gazelle Class",
+      "techLevel": 15,
+      "hullTonnage": 400,
+      "hullPoints": 176,
+      "configuration": "Standard Reinforced",
+      "thrust": 6,
+      "jump": 5,
+      "maneuverDrive": "Thrust 6 (24 tons, MCr48)",
+      "jumpDrive": "Jump-5 (55 tons, MCr82.5)",
+      "powerPlant": "Fusion, Power 540 (36 tons, MCr36)",
+      "fuelTonnage": 128,
+      "fuelNote": "J-3, 8 weeks operation (J-5 with drop tanks, J-4 with drop tanks retained)",
+      "bridge": "Small (10 tons, MCr1)",
+      "electronics": "Computer/30 (MCr20)",
+      "sensors": "Military Grade (2 tons, MCr4.1)",
+      "armor": "Crystaliron, Armour: 3 (15 tons, MCr4.5)",
+      "cargoTonnage": 33.68,
+      "crewRequirement": "Captain, Pilots x3, Astrogator, Engineers x4, Medic, Gunners x8, Administrator, Maintenance, Officer",
+      "staterooms": "Standard x11 (44 tons, MCr5.5)",
+      "commonAreas": "11 tons (MCr1.1)",
+      "costMegaCredits": 249.0003,
+      "runningCostCredits": 20750,
+      "powerRequirements": {
+        "Basic Ship Systems": 80,
+        "Manoeuvre Drive": 240,
+        "Jump Drive": 200,
+        "Sensors": 2
+      },
+      "armament": [
+        "Particle Barbettes x2 (10 tons, MCr16)",
+        "Triple Turrets (beam lasers) x2 (2 tons, MCr5)"
+      ],
+      "systems": [
+        "Drop Tank Mount (80 tons, 0.32 tons, MCr0.16)",
+        "Fuel Processor (120 tons/day, 6 tons, MCr0.3)",
+        "Armoury (1 ton, MCr0.25)",
+        "Fuel Scoops (MCr1)",
+        "Docking Space (20 tons, 22 tons, MCr5.5)",
+        "Gig (MCr6.257)"
+      ],
+      "software": [
+        "Evade/1 (MCr1)",
+        "Fire Control/4 (MCr8)",
+        "Jump Control/5 (MCr0.5)",
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Armoury",
+        "3. Cargo Bay",
+        "4. Gig Docking Space"
+      ],
+      "entries": [
+        "Hundreds of Gazelle-class escorts have been built and many remain in service in the Imperial Navy, despite the fact that in a combat situation, they are nearly worthless. The close escort, even when new, was not intended to stand up to close combat vessels; rather it was envisioned as an anti-piracy and revenue patrol ship. In that role, it has performed well but when pressed into combat duties it has invariably suffered disproportionate losses.",
+        "With the internal tankage Jump-3 can be achieved, with drop tanks Jump-5, with the drop tanks retained Jump-4."
+      ]
+    },
+    {
+      "name": "Laboratory Ship (Type L)",
+      "source": "CRB",
+      "page": 206,
+      "shipClass": "Starship",
+      "shipTypeCode": "Type L",
+      "techLevel": 12,
+      "hullTonnage": 400,
+      "hullPoints": 160,
+      "configuration": "Standard",
+      "thrust": 2,
+      "jump": 2,
+      "maneuverDrive": "Thrust 2 (8 tons, MCr16)",
+      "jumpDrive": "Jump-2 (25 tons, MCr37.5)",
+      "powerPlant": "Fusion, Power 180 (12 tons, MCr12)",
+      "fuelTonnage": 82,
+      "fuelNote": "J-2, 4 weeks operation",
+      "bridge": "20 tons (MCr2)",
+      "electronics": "Computer/10 (MCr0.16)",
+      "sensors": "Improved (3 tons, MCr4.3)",
+      "armor": "None",
+      "cargoTonnage": 3,
+      "crewRequirement": "Pilot, Astrogator, Engineer, Medic",
+      "staterooms": "Standard x20 (80 tons, MCr10)",
+      "commonAreas": "15 tons (MCr1.5)",
+      "costMegaCredits": 136.3743,
+      "runningCostCredits": 11365,
+      "powerRequirements": {
+        "Basic Ship Systems": 80,
+        "Manoeuvre Drive": 80,
+        "Jump Drive": 80,
+        "Sensors": 4
+      },
+      "armament": [],
+      "systems": [
+        "Probe Drones x15 (3 tons, MCr1.5)",
+        "Docking Space (40 tons, 44 tons, MCr11)",
+        "Pinnace (MCr8.712)",
+        "Laboratories (100 tons, MCr25)",
+        "Docking Space (4 tons, 5 tons, MCr1.25)",
+        "Air/Raft (MCr0.25)",
+        "ATV stored in pinnace (MCr0.155)"
+      ],
+      "software": [
+        "Jump Control/2 (MCr0.2)",
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Pinnace Docking Space",
+        "3. Laboratories",
+        "4. Cargo Bay"
+      ],
+      "entries": [
+        "A highly specialised vessel, the laboratory ship is built to transport scientists and their equipment across the stars in order to conduct research, usually in remote locations. The ship itself is fitted with highly advanced sensors, while a pinnace can carry an ATV down to a planet's surface in order to conduct field expeditions. A special feature of this ship is that it is built so internal gravity can be created by spinning the hull. This is done to permit experiments to be carried out that might otherwise be affected by the gravitic plates installed as standard on all ships."
+      ]
+    },
+    {
+      "name": "Patrol Corvette (Type T)",
+      "source": "CRB",
+      "page": 208,
+      "shipClass": "Starship",
+      "shipTypeCode": "Type T",
+      "techLevel": 12,
+      "hullTonnage": 400,
+      "hullPoints": 160,
+      "configuration": "Streamlined",
+      "thrust": 4,
+      "jump": 3,
+      "maneuverDrive": "Thrust 4 (16 tons, MCr32)",
+      "jumpDrive": "Jump-3 (35 tons, MCr52.5)",
+      "powerPlant": "Fusion, Power 405 (27 tons, MCr27)",
+      "fuelTonnage": 124,
+      "fuelNote": "J-3, 4 weeks operation, plus Ship's Boat",
+      "bridge": "20 tons (MCr2)",
+      "electronics": "Computer/15 (MCr2)",
+      "sensors": "Military Grade (2 tons, MCr4.1)",
+      "armor": "Crystaliron, Armour: 4 (20 tons, MCr4.8)",
+      "cargoTonnage": 38,
+      "lowBerths": 4,
+      "crewRequirement": "Pilot, Astrogator, Engineers x2, Medic, Gunners x4, Marines x8",
+      "staterooms": "Standard x12 (48 tons, MCr6), Low Berths x4 (2 tons, MCr0.2)",
+      "commonAreas": "10 tons (MCr1)",
+      "costMegaCredits": 184.4568,
+      "runningCostCredits": 15371,
+      "powerRequirements": {
+        "Basic Ship Systems": 80,
+        "Manoeuvre Drive": 160,
+        "Jump Drive": 120,
+        "Sensors": 2,
+        "Weapons": 28
+      },
+      "armament": [
+        "Triple Turrets (pulse lasers) x2 (2 tons, MCr8)",
+        "Triple Turrets (missile racks) x2 (2 tons, MCr6.5)"
+      ],
+      "systems": [
+        "Docking Space (30 tons, 33 tons, MCr8.25)",
+        "Ship's Boat (MCr7.272)",
+        "Docking Space (15 tons, 17 tons, MCr4.25)",
+        "G/Carrier (MCr11.58)",
+        "Fuel Scoop",
+        "Fuel Processors (80 tons a day, 4 tons, MCr0.2)"
+      ],
+      "software": [
+        "Evade/1 (MCr1)",
+        "Fire Control/1 (MCr2)",
+        "Jump Control/3 (MCr0.3)",
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Ship's Boat Docking Space",
+        "3. G/Carrier Docking Space",
+        "4. Cargo Bay"
+      ],
+      "entries": [
+        "The patrol corvette is used by military organisations as a cheap but effective vessel for customs patrols, anti-piracy work and system defence. Despite being only a 400 ton hull, this corvette remains more than a match for typical pirate vessels of a similar size. The auxiliary ship's boat and G/carrier on board, combined with a streamlined hull, allow the patrol corvette to pursue targets through atmospheres and down onto planetary surfaces, ensuring there is no escape."
+      ]
+    },
+    {
+      "name": "Subsidised Merchant (Type R)",
+      "source": "CRB",
+      "page": 210,
+      "shipClass": "Starship",
+      "shipTypeCode": "Type R",
+      "techLevel": 12,
+      "hullTonnage": 400,
+      "hullPoints": 160,
+      "configuration": "Streamlined",
+      "thrust": 1,
+      "jump": 1,
+      "maneuverDrive": "Thrust 1 (4 tons, MCr8)",
+      "jumpDrive": "Jump-1 (15 tons, MCr22.5)",
+      "powerPlant": "Fusion, Power 135 (9 tons, MCr9)",
+      "fuelTonnage": 41,
+      "fuelNote": "J-1, 4 weeks operation",
+      "bridge": "20 tons (MCr2)",
+      "electronics": "Computer/5 (MCr0.03)",
+      "sensors": "Civilian Grade (1 ton, MCr3)",
+      "armor": "None",
+      "cargoTonnage": 201,
+      "lowBerths": 9,
+      "crewRequirement": "Pilot, Astrogator, Engineer, Medic, Steward",
+      "staterooms": "Standard x19 (76 tons, MCr9.5), Low Berths x9 (4.5 tons, MCr0.45)",
+      "commonAreas": "5.5 tons (MCr0.55)",
+      "costMegaCredits": 78.3423,
+      "runningCostCredits": 6529,
+      "powerRequirements": {
+        "Basic Ship Systems": 80,
+        "Manoeuvre Drive": 40,
+        "Jump Drive": 40,
+        "Sensors": 1
+      },
+      "armament": [],
+      "systems": [
+        "Fuel Scoop",
+        "Fuel Processors (20 tons/day, 1 ton, MCr0.05)",
+        "Docking Space (20 tons, 22 tons, MCr5.5)",
+        "Launch (MCr2.367)"
+      ],
+      "software": [
+        "Jump Control/1 (MCr0.1)",
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Launch Docking Space",
+        "3. Cargo Bay"
+      ],
+      "entries": [
+        "The subsidised merchant (also called the fat trader) is a trading vessel intended to meet the commercial needs of clusters of worlds. It is twice the size of a free trader but carries cargo far more efficiently with a cavernous cargo bay more than twice the size of that within its little cousin. In fact, if its cargo bay doors were larger, the subsidised merchant could theoretically swallow a free trader whole. This ship normally requires a crew of five, although the pilot also operates the launch, a steward is only necessary if carrying commercial passengers and gunners may be added to the list if weapons are installed."
+      ]
+    },
+    {
+      "name": "Survey Scout (Donosev Class)",
+      "source": "CRB",
+      "page": 212,
+      "shipClass": "Starship",
+      "shipTypeCode": "Donosev Class",
+      "techLevel": 14,
+      "hullTonnage": 400,
+      "hullPoints": 160,
+      "configuration": "Standard",
+      "thrust": 2,
+      "jump": 3,
+      "maneuverDrive": "Thrust 2 (12 tons, MCr16)",
+      "jumpDrive": "Jump-3 (reduced size x2, 28 tons, MCr52.5)",
+      "powerPlant": "Fusion, Power 210 (14 tons, MCr14)",
+      "fuelTonnage": 124,
+      "fuelNote": "J-3, 8 weeks operation",
+      "bridge": "20 tons (MCr2)",
+      "electronics": "Computer/25 (MCr10)",
+      "sensors": "Improved (3 tons, MCr4.3)",
+      "armor": "None",
+      "cargoTonnage": 21,
+      "crewRequirement": "Pilot, Astrogator, Engineers x2, Maintenance",
+      "staterooms": "Standard x10 (40 tons, MCr5)",
+      "commonAreas": "10 tons (MCr1)",
+      "costMegaCredits": 152.3583,
+      "runningCostCredits": 12697,
+      "powerRequirements": {
+        "Basic Ship Systems": 80,
+        "Manoeuvre Drive": 80,
+        "Jump Drive": 120,
+        "Sensors": 4
+      },
+      "armament": [],
+      "systems": [
+        "Workshop (6 tons, MCr0.9)",
+        "Advanced Probe Drones x20 (4 tons, MCr3.2)",
+        "Fuel Processor (120 tons/day, 6 tons, MCr0.3)",
+        "Sensor Station (1 ton, MCr0.5)",
+        "Laboratories x2 (8 tons, MCr2)",
+        "Docking Space (50 tons, 55 tons, MCr13.75)",
+        "Modular Cutter (MCr11.93)",
+        "Docking Space (30 tons, 33 tons, MCr8.25)",
+        "Module",
+        "Docking Space (4 tons) x3 (15 tons, MCr3.75)",
+        "Air/Raft x3 (MCr0.75)"
+      ],
+      "software": [
+        "Jump Control/3 (MCr0.3)",
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Modular Cutter Docking Space",
+        "3. Cargo Bay",
+        "4. Extra Module",
+        "5. Workshop",
+        "6. Laboratories"
+      ],
+      "entries": [
+        "The survey scout is a typical ship in service with the Imperial Interstellar Scout Service. Its function is to continually re-survey the interior regions of the Imperium, updating maps and charts, and maintaining beacons and markers for astrogation hazards.",
+        "The survey scout is a peaceful vessel, typically unarmed and inoffensive. It does, however, mount four hardpoints and can be armed with a variety of turrets and weaponry if necessary.",
+        "The Donosev-class survey scout is named for famous scouts in the Imperial service."
+      ]
+    },
+    {
+      "name": "Subsidised Liner (Type M)",
+      "source": "CRB",
+      "page": 214,
+      "shipClass": "Starship",
+      "shipTypeCode": "Type M",
+      "techLevel": 14,
+      "hullTonnage": 600,
+      "hullPoints": 240,
+      "configuration": "Standard",
+      "thrust": 1,
+      "jump": 3,
+      "maneuverDrive": "Thrust 1 (6 tons, MCr12)",
+      "jumpDrive": "Jump-3 (50 tons, MCr75)",
+      "powerPlant": "Fusion, Power 360 (24 tons, MCr24)",
+      "fuelTonnage": 183,
+      "fuelNote": "J-3, 4 weeks operation",
+      "bridge": "20 tons (MCr3)",
+      "electronics": "Computer/10bis (MCr0.24)",
+      "sensors": "Civilian Grade (1 ton, MCr3)",
+      "armor": "None",
+      "cargoTonnage": 119,
+      "passengers": "24 (plus 20 in low berths)",
+      "lowBerths": 20,
+      "crewRequirement": "Pilot, Astrogator, Engineers x2, Medic, Steward",
+      "staterooms": "Standard x30 (120 tons, MCr15), Low Berths x20 (10 tons, MCr1)",
+      "commonAreas": "45 tons (MCr4.5)",
+      "costMegaCredits": 158.3163,
+      "runningCostCredits": 13193,
+      "powerRequirements": {
+        "Basic Ship Systems": 120,
+        "Manoeuvre Drive": 60,
+        "Jump Drive": 180,
+        "Sensors": 1
+      },
+      "armament": [],
+      "systems": [
+        "Docking Space (20 tons, 22 tons, MCr5.5)",
+        "Launch (MCr2.367)"
+      ],
+      "software": [
+        "Jump Control/3 (MCr0.3)",
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Launch Docking Space",
+        "3. Cargo Bay"
+      ],
+      "entries": [
+        "The subsidised liner is built for carrying passengers and cargo on long haul routes, in a modicum of comfort; while a steward is present, passengers should expect cheap interstellar rather than luxury. Overall the ship is capable of carrying 24 passengers in addition to its crew, with a further 20 in low berths. With a three parsec jump capability, a lot of destinations are possible. Although the hull of the ship itself is understreamlined, a launch allows passengers to be ferried to the surface of a world or act as a life boat in emergencies."
+      ]
+    },
+    {
+      "name": "Mercenary Cruiser (Type C)",
+      "source": "CRB",
+      "page": 216,
+      "shipClass": "Starship",
+      "shipTypeCode": "Type C",
+      "techLevel": 12,
+      "hullTonnage": 800,
+      "hullPoints": 320,
+      "configuration": "Sphere",
+      "thrust": 3,
+      "jump": 3,
+      "maneuverDrive": "Thrust 3 (24 tons, MCr48)",
+      "jumpDrive": "Jump-3 (65 tons, MCr97.5)",
+      "powerPlant": "Fusion, Power 750 (50 tons, MCr50)",
+      "fuelTonnage": 252,
+      "fuelNote": "J-3, 4 weeks operation, fuel for Cutters",
+      "bridge": "20 tons (MCr4)",
+      "electronics": "Computer/20fib (MCr7.5)",
+      "sensors": "Military Grade (2 tons, MCr4.1)",
+      "armor": "Crystaliron, Armour: 4 (40 tons, MCr6.4)",
+      "cargoTonnage": 72,
+      "crewRequirement": "Pilot, Astrogator, Engineers x3, Medic",
+      "staterooms": "Standard x25 (100 tons, MCr12.5)",
+      "commonAreas": "44 tons (MCr4.4)",
+      "costMegaCredits": 292.4646,
+      "runningCostCredits": 24372,
+      "powerRequirements": {
+        "Basic Ship Systems": 160,
+        "Manoeuvre Drive": 240,
+        "Jump Drive": 240,
+        "Sensors": 2,
+        "Turrets": 8
+      },
+      "armament": [
+        "Triple Turrets x8 (8 tons, MCr8)"
+      ],
+      "systems": [
+        "Docking Space (4 tons, 5 tons, MCr1.25)",
+        "Air/Raft (MCr0.25)",
+        "Docking Space (50 tons) x2 (110 tons, MCr27.5)",
+        "Modular Cutter x2 (MCr20.574)",
+        "Repair Drones (8 tons, MCr1.6)",
+        "ATV x2 on cutters (MCr0.31)"
+      ],
+      "software": [
+        "Auto-Repair/2 (MCr10)",
+        "Evade/1 (MCr1)",
+        "Fire Control/1 (MCr2)",
+        "Jump Control/3 (MCr0.3)",
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Modular Cutter Docking space",
+        "3. Cargo Bay"
+      ],
+      "entries": [
+        "The mercenary cruiser is built to carry small troop units for corporate, governmental or, more commonly, mercenary operations. It has enough space to carry a combat platoon, plus crew and support personnel, along with their equipment, albeit in fairly cramped confines.",
+        "The platoon can be deployed to a planet's surface within the two modular cutters housed inside the ship and can then disembark using the ATVs the two cutters carry. Turrets are fitted as standard but while shipyards do not generally include weapons, it is a rare mercenary cruiser that is not armed to the teeth."
+      ]
+    },
+    {
+      "name": "Light Fighter",
+      "source": "CRB",
+      "page": 218,
+      "shipClass": "Small Craft",
+      "shipTypeCode": "Small Craft",
+      "techLevel": 12,
+      "hullTonnage": 10,
+      "hullPoints": 4,
+      "configuration": "Streamlined",
+      "thrust": 6,
+      "jump": 0,
+      "maneuverDrive": "Thrust 6 (0.6 tons, MCr1.2)",
+      "jumpDrive": "None",
+      "powerPlant": "Fusion, Power 15 (1 ton, MCr1)",
+      "fuelTonnage": 1,
+      "fuelNote": "4 weeks operation",
+      "bridge": "Cockpit (1.5 tons, MCr0.01)",
+      "electronics": "Computer/5 (MCr0.03)",
+      "sensors": "Military Grade (2 tons, MCr4.1)",
+      "armor": "Crystaliron, Armour: 2 (0.25 tons, MCr0.06)",
+      "cargoTonnage": 3.65,
+      "crewRequirement": "Pilot",
+      "costMegaCredits": 9.09,
+      "runningCostCredits": 758,
+      "powerRequirements": {
+        "Basic Ship Systems": 2,
+        "Manoeuvre Drive": 6,
+        "Sensors": 2,
+        "Weapons": 3
+      },
+      "armament": [
+        "Fixed Mount (pulse laser, MCr1.1)"
+      ],
+      "systems": [],
+      "software": [
+        "Fire Control/1 (MCr2)",
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Cargo Bay"
+      ],
+      "entries": [
+        "Consisting of little more than a power plant and pulse laser with a pilot strapped to the top, the light fighter is a small, fast and highly manoeuvrable craft designed to make high-speed runs on enemy ships and destroy other small craft.",
+        "Designed to adhere to a strict budget, the Light Fighter allows even the poorest worlds a chance at self-defence."
+      ]
+    },
+    {
+      "name": "Gig",
+      "source": "CRB",
+      "page": 219,
+      "shipClass": "Small Craft",
+      "shipTypeCode": "Small Craft",
+      "techLevel": 12,
+      "hullTonnage": 20,
+      "hullPoints": 8,
+      "configuration": "Streamlined",
+      "thrust": 7,
+      "jump": 0,
+      "maneuverDrive": "Thrust 7 (1.4 tons, MCr2.8)",
+      "jumpDrive": "None",
+      "powerPlant": "Fusion, Power 30 (2 tons, MCr2)",
+      "fuelTonnage": 1,
+      "fuelNote": "4 weeks operation",
+      "bridge": "3 tons (MCr0.5)",
+      "electronics": "Computer/5 (MCr0.03)",
+      "sensors": "Basic",
+      "armor": "None",
+      "cargoTonnage": 8.6,
+      "crewRequirement": "Pilot",
+      "costMegaCredits": 7.272,
+      "runningCostCredits": 606,
+      "powerRequirements": {
+        "Basic Ship Systems": 4,
+        "Manoeuvre Drive": 14,
+        "Turret": 1
+      },
+      "armament": [
+        "Single Turret, Empty (1 ton, MCr0.2)"
+      ],
+      "systems": [
+        "Cabin Space x2 (3 tons, MCr0.15)",
+        "Fuel Scoops"
+      ],
+      "software": [
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Cargo Bay"
+      ],
+      "entries": [
+        "This Tech Level 12 Gig is an often encountered institution at starports throughout the Imperium.",
+        "Technically a vessel of the Imperial Navy, it is crewed by local starport personnel and used to perform orbital inspections and other light duties."
+      ]
+    },
+    {
+      "name": "Launch",
+      "source": "CRB",
+      "page": 220,
+      "shipClass": "Small Craft",
+      "shipTypeCode": "Small Craft",
+      "techLevel": 12,
+      "hullTonnage": 20,
+      "hullPoints": 8,
+      "configuration": "Streamlined",
+      "thrust": 1,
+      "jump": 0,
+      "maneuverDrive": "Thrust 1 (0.2 tons, MCr0.4)",
+      "jumpDrive": "None",
+      "powerPlant": "Fusion (TL 8), Power 10 (1 ton, MCr0.5)",
+      "fuelTonnage": 1,
+      "fuelNote": "4 weeks operation",
+      "bridge": "3 tons (MCr0.5)",
+      "electronics": "Computer/5 (MCr0.03)",
+      "sensors": "Basic",
+      "armor": "None",
+      "cargoTonnage": 14.8,
+      "crewRequirement": "Pilot",
+      "costMegaCredits": 2.367,
+      "runningCostCredits": 197.25,
+      "powerRequirements": {
+        "Basic Ship Systems": 4,
+        "Manoeuvre Drive": 2
+      },
+      "armament": [],
+      "systems": [],
+      "software": [
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Cargo Bay"
+      ],
+      "entries": [
+        "Also called a life boat, due to one of its expected roles, this craft uses a 20-ton hull and can easily be flown by a single skilled individual. A launch can be configured to engage in a wide variety of roles but ambitious schemes will find themselves limited by the small hull and weak power plant. However, for the price, the launch provides a means to very cheap space travel."
+      ]
+    },
+    {
+      "name": "Ship's Boat",
+      "source": "CRB",
+      "page": 221,
+      "shipClass": "Small Craft",
+      "shipTypeCode": "Small Craft",
+      "techLevel": 12,
+      "hullTonnage": 30,
+      "hullPoints": 12,
+      "configuration": "Streamlined",
+      "thrust": 5,
+      "jump": 0,
+      "maneuverDrive": "Thrust 5 (1.5 tons, MCr3)",
+      "jumpDrive": "None",
+      "powerPlant": "Fusion, Power 30 (2 tons, MCr2)",
+      "fuelTonnage": 1,
+      "fuelNote": "4 weeks operation",
+      "bridge": "3 tons (MCr0.5)",
+      "electronics": "Computer/5 (MCr0.03)",
+      "sensors": "Basic",
+      "armor": "None",
+      "cargoTonnage": 13.5,
+      "crewRequirement": "Pilot",
+      "costMegaCredits": 7.092,
+      "runningCostCredits": 591,
+      "powerRequirements": {
+        "Basic Ship Systems": 6,
+        "Manoeuvre Drive": 15
+      },
+      "armament": [
+        "Fixed Mount (MCr0.1)"
+      ],
+      "systems": [
+        "Cabin Space x6 (9 tons, MCr0.45)"
+      ],
+      "software": [
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Cargo Bay"
+      ],
+      "entries": [
+        "The ship's boat is both fast and versatile, making it a popular choice for auxiliary craft. While most commonly seen hauling small cargo and passenger loads between ships and worlds, in smaller militaries the ship's boat is also used as a boarding craft by marine assault teams."
+      ]
+    },
+    {
+      "name": "Slow Boat",
+      "source": "CRB",
+      "page": 222,
+      "shipClass": "Small Craft",
+      "shipTypeCode": "Small Craft",
+      "techLevel": 12,
+      "hullTonnage": 30,
+      "hullPoints": 12,
+      "configuration": "Streamlined",
+      "thrust": 3,
+      "jump": 0,
+      "maneuverDrive": "Thrust 3 (0.9 tons, MCr1.8)",
+      "jumpDrive": "None",
+      "powerPlant": "Fusion, Power 15 (1 ton, MCr1)",
+      "fuelTonnage": 1,
+      "fuelNote": "4 weeks operation",
+      "bridge": "3 tons (MCr0.5)",
+      "electronics": "Computer/5 (MCr0.03)",
+      "sensors": "Basic",
+      "armor": "None",
+      "cargoTonnage": 21.1,
+      "crewRequirement": "Pilot",
+      "costMegaCredits": 4.842,
+      "runningCostCredits": 403.5,
+      "powerRequirements": {
+        "Basic Ship Systems": 6,
+        "Manoeuvre Drive": 9
+      },
+      "armament": [
+        "Fixed Mount (MCr0.1)"
+      ],
+      "systems": [
+        "Cabin Space x2 (3 tons, MCr0.15)"
+      ],
+      "software": [
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Cargo Bay"
+      ],
+      "entries": [
+        "The slow boat appears either as an early design of the ship's boat, before power cells and manoeuvre drives become more efficient, or as an intentional throttling back of the ship's boat performance.",
+        "Either way, the slow boat is comparable to the ship's boat but it trades speed for increased cargo space."
+      ]
+    },
+    {
+      "name": "Pinnace",
+      "source": "CRB",
+      "page": 223,
+      "shipClass": "Small Craft",
+      "shipTypeCode": "Small Craft",
+      "techLevel": 12,
+      "hullTonnage": 40,
+      "hullPoints": 16,
+      "configuration": "Streamlined",
+      "thrust": 5,
+      "jump": 0,
+      "maneuverDrive": "Thrust 5 (2 tons, MCr4)",
+      "jumpDrive": "None",
+      "powerPlant": "Fusion, Power 30 (2 tons, MCr2)",
+      "fuelTonnage": 1,
+      "fuelNote": "4 weeks operation",
+      "bridge": "3 tons (MCr0.5)",
+      "electronics": "Computer/5 (MCr0.03)",
+      "sensors": "Basic",
+      "armor": "None",
+      "cargoTonnage": 23,
+      "crewRequirement": "Pilot",
+      "costMegaCredits": 8.712,
+      "runningCostCredits": 726,
+      "powerRequirements": {
+        "Basic Ship Systems": 8,
+        "Manoeuvre Drive": 20
+      },
+      "armament": [
+        "Fixed Mount (MCr0.1)"
+      ],
+      "systems": [
+        "Cabin Space x6 (9 tons, MCr0.45)"
+      ],
+      "software": [
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Cargo Bay"
+      ],
+      "entries": [
+        "The pinnace is a popular choice as an auxiliary vessel for adventuring or exploratory ships, as it has the speed, range and cargo capacity to support extended missions.",
+        "It combines a generous cargo hold with a speed that leaves most star ships trailing far behind and can be configured for light combat operations with the addition of weaponry to its fixed mount."
+      ]
+    },
+    {
+      "name": "Slow Pinnace",
+      "source": "CRB",
+      "page": 224,
+      "shipClass": "Small Craft",
+      "shipTypeCode": "Small Craft",
+      "techLevel": 12,
+      "hullTonnage": 40,
+      "hullPoints": 16,
+      "configuration": "Streamlined",
+      "thrust": 3,
+      "jump": 0,
+      "maneuverDrive": "Thrust 3 (2.4 tons, MCr1.2)",
+      "jumpDrive": "None",
+      "powerPlant": "Fusion, Power 20 (2 tons, MCr1)",
+      "fuelTonnage": 1,
+      "fuelNote": "4 weeks operation",
+      "bridge": "3 tons (MCr0.5)",
+      "electronics": "Computer/5 (MCr0.03)",
+      "sensors": "Basic",
+      "armor": "None",
+      "cargoTonnage": 32.8,
+      "crewRequirement": "Pilot",
+      "costMegaCredits": 5.787,
+      "runningCostCredits": 482,
+      "powerRequirements": {
+        "Basic Ship Systems": 8,
+        "Manoeuvre Drive": 12
+      },
+      "armament": [
+        "Fixed Mount (MCr0.1)"
+      ],
+      "systems": [],
+      "software": [
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Cargo Bay"
+      ],
+      "entries": [
+        "Like the slow boat, the slow pinnace trades speed and raw performance for increased cargo space, although this craft is based on the traditional pinnace.",
+        "As a larger hull, it provides even more cargo carrying capacity than a slow boat and many are customised to become troop or vehicle transports, or to serve as fuel skimmers for larger ships."
+      ]
+    },
+    {
+      "name": "Modular Cutter",
+      "source": "CRB",
+      "page": 225,
+      "shipClass": "Small Craft",
+      "shipTypeCode": "Small Craft",
+      "techLevel": 12,
+      "hullTonnage": 50,
+      "hullPoints": 20,
+      "configuration": "Streamlined",
+      "thrust": 4,
+      "jump": 0,
+      "maneuverDrive": "Thrust 4 (2 tons, MCr4)",
+      "jumpDrive": "None",
+      "powerPlant": "Fusion (TL8), Power 30 (3 tons, MCr1.5)",
+      "fuelTonnage": 1,
+      "fuelNote": "4 weeks operation",
+      "bridge": "3 tons (MCr0.5)",
+      "electronics": "Computer/5 (MCr0.03)",
+      "sensors": "Basic",
+      "armor": "None",
+      "cargoTonnage": 3,
+      "crewRequirement": "Pilot",
+      "costMegaCredits": 10.107,
+      "runningCostCredits": 842,
+      "powerRequirements": {
+        "Basic Ship Systems": 10,
+        "Manoeuvre Drive": 20
+      },
+      "armament": [
+        "Fixed Mount (MCr0.1)"
+      ],
+      "systems": [
+        "Modular Hull (30 tons, MCr1.8)",
+        "Cabin Space x4 (6 tons, MCr0.3)"
+      ],
+      "software": [
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Module Docking Space",
+        "3. Cargo Bay"
+      ],
+      "entries": [
+        "The modular cutter is notable for having 30 tons dedicated to a detachable module; this allows the cutter to quickly and efficiently change roles during a voyage without needing extensive refits at a starport. While there are a great many customised modules available for the cutter, the three most common and routinely available for the cutter are listed below.",
+        {
+          "type": "list",
+          "items": [
+            "ATV module: The ATV module costs MCr1.8",
+            "Fuel module: The fuel module costs MCr1",
+            "Open module: The open module costs MCr2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Modular Cutter: ATV Module",
+      "source": "CRB",
+      "page": 225,
+      "shipClass": "Module",
+      "shipTypeCode": "Cutter Module",
+      "techLevel": 12,
+      "hullTonnage": 30,
+      "configuration": "Module",
+      "costMegaCredits": 1.8,
+      "entries": [
+        "A 30-ton detachable ATV module for the Modular Cutter. Costs MCr1.8."
+      ]
+    },
+    {
+      "name": "Modular Cutter: Fuel Module",
+      "source": "CRB",
+      "page": 225,
+      "shipClass": "Module",
+      "shipTypeCode": "Cutter Module",
+      "techLevel": 12,
+      "hullTonnage": 30,
+      "configuration": "Module",
+      "costMegaCredits": 1.0,
+      "entries": [
+        "A 30-ton detachable fuel skimming/storage module for the Modular Cutter. Costs MCr1."
+      ]
+    },
+    {
+      "name": "Modular Cutter: Open Module",
+      "source": "CRB",
+      "page": 225,
+      "shipClass": "Module",
+      "shipTypeCode": "Cutter Module",
+      "techLevel": 12,
+      "hullTonnage": 30,
+      "configuration": "Module",
+      "costMegaCredits": 2.0,
+      "entries": [
+        "A 30-ton detachable open cargo/utility module for the Modular Cutter. Costs MCr2."
+      ]
+    },
+    {
+      "name": "Shuttle",
+      "source": "CRB",
+      "page": 226,
+      "shipClass": "Small Craft",
+      "shipTypeCode": "Small Craft",
+      "techLevel": 12,
+      "hullTonnage": 95,
+      "hullPoints": 38,
+      "configuration": "Streamlined",
+      "thrust": 3,
+      "jump": 0,
+      "maneuverDrive": "Thrust 3 (2.85 tons, MCr5.7)",
+      "jumpDrive": "None",
+      "powerPlant": "Fusion, Power 60 (4 tons, MCr4)",
+      "fuelTonnage": 1,
+      "fuelNote": "4 weeks operation",
+      "bridge": "6 tons (MCr0.5)",
+      "electronics": "Computer/5 (MCr0.03)",
+      "sensors": "Basic",
+      "armor": "None",
+      "cargoTonnage": 67.15,
+      "crewRequirement": "Pilot",
+      "costMegaCredits": 15.147,
+      "runningCostCredits": 1262,
+      "powerRequirements": {
+        "Basic Ship Systems": 19,
+        "Manoeuvre Drive": 29
+      },
+      "armament": [
+        "Fixed Mount (MCr0.1)"
+      ],
+      "systems": [
+        "Cabin Space x8 (12 tons, MCr0.6)"
+      ],
+      "software": [
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Cargo Bay"
+      ],
+      "entries": [
+        "One of the most common small craft seen in space, the shuttle is present throughout the galaxy and becomes a standard vessel for orbital operations as soon as a civilisation makes its first firm steps into space.",
+        "It is designed to carry passengers and cargo from orbit to surface and back again, as well as act as an interplanetary transport."
+      ]
+    },
+    {
+      "name": "Passenger Shuttle",
+      "source": "CRB",
+      "page": 227,
+      "shipClass": "Small Craft",
+      "shipTypeCode": "Small Craft",
+      "techLevel": 12,
+      "hullTonnage": 95,
+      "hullPoints": 38,
+      "configuration": "Streamlined",
+      "thrust": 1,
+      "jump": 0,
+      "maneuverDrive": "Thrust 1 (0.95 tons, MCr1.9)",
+      "jumpDrive": "None",
+      "powerPlant": "Fusion (TL8), Power 30 (3 tons, MCr1.5)",
+      "fuelTonnage": 1,
+      "fuelNote": "4 weeks operation",
+      "bridge": "6 tons (MCr0.5)",
+      "electronics": "Computer/5 (MCr0.03)",
+      "sensors": "Basic",
+      "armor": "None",
+      "cargoTonnage": 16.05,
+      "passengers": "240 (Acceleration Bench x60, 60 tons, MCr0.6)",
+      "crewRequirement": "Pilot, Co-pilot",
+      "commonAreas": "8 tons (MCr0.8)",
+      "costMegaCredits": 9.927,
+      "runningCostCredits": 827.25,
+      "powerRequirements": {
+        "Basic Ship Systems": 19,
+        "Manoeuvre Drive": 10,
+        "Sensors": 1
+      },
+      "armament": [],
+      "systems": [
+        "Acceleration Bench x60 (240 passengers, 60 tons, MCr0.6)"
+      ],
+      "software": [
+        "Library",
+        "Manoeuvre",
+        "Intellect"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Cargo Bay"
+      ],
+      "entries": [
+        "Intended for routine passenger transport this shuttle fills the need at a reasonable price point. Capable of carrying up to 240 passengers.",
+        "The shuttle has a small cargo bay, passenger area and crew section separated by internal bulkheads.",
+        "Normally only the passenger area is accessible to non-crew and operations are sufficiently routine that no stewards are carried. Nor do the crew interact with the passengers except to pass on announcements when necessary."
+      ]
+    },
+    {
+      "name": "Diplomatic Skiff (Gravitas-Class)",
+      "source": "FC",
+      "page": 195,
+      "shipClass": "Starship",
+      "shipTypeCode": "Gravitas-Class",
+      "techLevel": 12,
+      "hullTonnage": 200,
+      "hullPoints": 80,
+      "configuration": "Streamlined",
+      "thrust": 4,
+      "jump": 2,
+      "maneuverDrive": "Thrust 4 (8 tons, MCr16)",
+      "jumpDrive": "Jump 2 (15 tons, MCr22.5)",
+      "powerPlant": "Fusion (TL12), Power 180 (12 tons, MCr12)",
+      "fuelTonnage": 42.4,
+      "fuelNote": "J-2, 8 weeks of operation",
+      "bridge": "Holographic Controls (10 tons, MCr1.25)",
+      "electronics": "Computer/20 (MCr5)",
+      "sensors": "Improved (3 tons, MCr4.3), Sensor Stations x4 (4 tons, MCr2), Improved Signal Processing (1 ton, MCr4)",
+      "armor": "Crystaliron, Armour: 4 (10 tons, MCr2.4)",
+      "cargoTonnage": 0.6,
+      "crewRequirement": "Captain, Pilot, Astrogator, Engineer",
+      "staterooms": "High x2 (12 tons, MCr1.6), Standard x4 (16 tons, MCr2), Barracks x8 (16 tons, MCr0.4)",
+      "costMegaCredits": 97.85,
+      "runningCostCredits": 8154.17,
+      "powerRequirements": {
+        "Manoeuvre Drive": 80,
+        "Basic Ship Systems": 40,
+        "Jump Drive": 40,
+        "Systems": 1,
+        "Weapons": 14,
+        "Sensors": 5
+      },
+      "armament": [
+        "Double Turret (pulse lasers) (1 ton, MCr2.5)",
+        "Triple Turret (beam laser, sandcaster, missile rack) (1 ton, MCr2.5)",
+        "Munitions Bays x2 (2 tons)"
+      ],
+      "systems": [
+        "Repair Drones (2 tons, MCr0.4)",
+        "Medical Bay (4 tons, MCr2)",
+        "Briefing Rooms x2 (8 tons, MCr1)",
+        "Armouries x2 (2 tons, MCr0.5)",
+        "Workshop (6 tons, MCr0.9)",
+        "Common Areas (24 tons, MCr2.4)"
+      ],
+      "software": [
+        "Manoeuvre/0",
+        "Jump Control/2 (MCr0.2)",
+        "Library"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Sensors",
+        "3. Power plant",
+        "4. M-drive",
+        "5. J-drive",
+        "6. Sensor stations",
+        "7. Double turret",
+        "8. Triple turret",
+        "9. Munitions bays",
+        "10. Repair drones",
+        "11. Medical bay",
+        "12. Briefing rooms",
+        "13. Armouries",
+        "14. Workshop",
+        "15. Staterooms",
+        "16. High Staterooms",
+        "17. Barracks",
+        "18. Common area",
+        "19. Cargo hold"
+      ],
+      "entries": [
+        "The Gravitas-class is intended to function as a diplomatic or headquarters vessel. Most commonly, it is used by well-off mercenary units to transport representatives. These may be attending conferences or meetings with potential clients, visiting arms fairs or negotiating with a weaponry supplier. The ability to house emissaries in a secure and mobile facility is also useful during delicate negotiations with unreliable opponents. The Gravitas provides all this, as well as the capability to bring a client close to the combat zone and keep them informed without placing them in danger.",
+        "Some specialist formations operate the Gravitas as a major asset. These are not starmercs per se, since they provide strategic or groundside services such as electronic warfare, intelligence and strategic analysis and the like. In this role the vessel essentially serves as a mobile command post rather than combat asset, though it may be armed for self-defence.",
+        "Hull form is a typical ‘humped cylinder’, arranged as two primary decks. The drives and engineering spaces are housed in a two-deck-high section right aft, with the bridge above these on a dorsal hump. Forward of engineering is the accommodation block. On the upper deck are four standard staterooms and two high-quality staterooms, with a lounge area forward of these. On the lower deck is a block of barracks- like accommodation with its own associated leisure/ working area. This is not required on some vessels and often converted to other uses. Forward of the accommodation/barracks block on the lower deck are the medical and workshop areas, plus an oversized armoury. The forward section of the upper deck contains a briefing/analysis/command suite whose operation is the primary function of many vessels.",
+        "Performance is quite lively, which can be useful when getting into and out of a combat zone and which also allows the Gravitas to act as a coordination platform for long-range missile strikes or control vessel for fighters. It is not commonly deployed in a space combat operations role, however, and would normally host an intelligence or cyber-warfare staff in its mission chambers. These can also be used as a command post or to impress a potential client.",
+        "Weaponry is defensive, and backed up by a lightly armoured hull. Both turrets are carried on the dorsal surface, in a pronounced central hump and a smaller forward one. Standard armament is a dual pulse laser turret forward to engage enemy craft and a multi-purpose turret mounted centrally. As standard this has a beam laser and a sandcaster for defensive work plus a missile rack which can be used to deploy satellites or in a more conventional combat role.",
+        "Hull 200 tons, Streamlined — 12 Armour Crystaliron, Armour: 4 10 2.4 M-Drive Thrust 4 8 16 Jump Drive Jump 2 15 22.5 Power Plant Fusion (TL12), Power 180 12 12",
+        "Bridge Holographic Controls 10 1.25 Computer Computer/20 — 5 Sensors Improved 3 4.3 Sensor Stations x4 4 2 Improved Signal Processing",
+        "Triple Turret (beam laser, sandcaster, missile rack)",
+        "Ammunition Munitions Bays x2 2 — Systems Repair Drones 2 0.4 Medical Bay 4 2 Briefing Rooms x2 8 1 Armouries x2 2 0.5 Workshop 6 0.9 Staterooms High x2 12 1.6 Standard x4 16 2 Barracks x8 16 0.4 Common Areas",
+        "Software Manoeuvre/0 — — Jump Control/2 — 0.2 Library — — Cargo Space 0.6 —",
+        "L E G E N D 1 . B r i d g e 2 . S e n s o r s 3 . P o w e r p l a n t 4 . M - d r i v e 5 . J - d r i v e 6 . S e n s o r s t a t i o n s 7 . D o u b l e t u r r e t 8 . Tr i p l e t u r r e t 9 . M u n i t i o n s b a y s 1 0 . R e p a i r d r o n e s",
+        "1 1 . M e d i c a l b a y 1 2 . B r i e f i n g r o o m s 1 3 . A r m o u r i e s 1 4 . W o r k s h o p 1 5 . S t a t e r o o m s 1 6 . H i g h S t a t e r o o m s 1 7 . B a r r a c k s 1 8 . C o m m o n a r e a 1 9 . C a r g o h o l d"
+      ]
+    },
+    {
+      "name": "Gunship (Shadow-Class)",
+      "source": "FC",
+      "page": 198,
+      "shipClass": "Starship",
+      "shipTypeCode": "Shadow-Class",
+      "techLevel": 12,
+      "hullTonnage": 400,
+      "hullPoints": 160,
+      "configuration": "Standard",
+      "thrust": 4,
+      "jump": 2,
+      "maneuverDrive": "Thrust 4 (16 tons, MCr32)",
+      "jumpDrive": "Jump 2 (25 tons, MCr37.5)",
+      "powerPlant": "Fusion (TL12), Power 375 (25 tons, MCr25)",
+      "fuelTonnage": 85,
+      "fuelNote": "J-2, 8 weeks of operation",
+      "bridge": "Holographic Controls (2 tons, MCr2.5)",
+      "electronics": "Computer/20 (MCr5)",
+      "sensors": "Improved (3 tons, MCr4.3)",
+      "armor": "Crystaliron, Armour: 8 (40 tons, MCr8)",
+      "cargoTonnage": 4,
+      "crewRequirement": "Captain, Pilot, Astrogator, Engineers x2, Gunners x4",
+      "staterooms": "Standard x12 (48 tons, MCr12), Barracks x40 (80 tons, MCr2), Low Berths x4 (2 tons, MCr0.2)",
+      "costMegaCredits": 168,
+      "runningCostCredits": 14000,
+      "powerRequirements": {
+        "Manoeuvre Drive": 160,
+        "Basic Ship Systems": 80,
+        "Jump Drive": 80,
+        "Systems": 2,
+        "Weapons": 36,
+        "Sensors": 4
+      },
+      "armament": [
+        "Triple Turrets (pulse laser x2) x2 (2 tons, MCr8)",
+        "Triple Turrets (beam laser, missile rack x2) x2 (2 tons, MCr4)",
+        "Munitions Bays x2 (2 tons)"
+      ],
+      "systems": [
+        "Repair Drones (4 tons, MCr0.8)",
+        "Medical Bay (4 tons, MCr2)",
+        "Armouries x2 (2 tons, MCr0.5)",
+        "Workshop (6 tons, MCr0.9)",
+        "Briefing Room (4 tons, MCr0.5)",
+        "Common Areas (26 tons, MCr2.6)"
+      ],
+      "software": [
+        "Manoeuvre/0",
+        "Jump Control/2 (MCr0.2)",
+        "Library"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Sensors",
+        "3. Power plant",
+        "4. M-drive",
+        "5. J-drive",
+        "6. Triple turrets (pulse lasers)",
+        "7. Triple turrets (beam laser, missile rack)",
+        "8. Munitions bays",
+        "9. Repair drones",
+        "10. Medical bay",
+        "11. Briefing rooms",
+        "12. Armouries",
+        "13. Workshop",
+        "14. Staterooms",
+        "15. Low berths",
+        "16. Barracks",
+        "17. Common area",
+        "18. Cargo hold"
+      ],
+      "entries": [
+        "The Shadow was developed from the outset as a space combat vessel to be used by mercenaries or small navies. It is not designed to fight larger vessels unless they are very lightly armed, as its intended space-combat role is piracy suppression and protection of commerce. It does make an effective commerce raider or light combat vessel, and was designed to operate with or protect the Gravitas-class diplomatic vessel. The Shadow can also transport a platoon of ground troops, though long-term occupancy is inadvisable. In this role, the gunship can deliver troops and their personal equipment but relies on a support vessel to transport heavy equipment and supplies for a long-term deployment. If troop transport capability is not desired the barracks and its associated common area can be converted to other uses.",
+        "Hull form is a ‘cranked wedge’ configuration, with a wide 2-deck high section at the rear and a narrower single-deck section projecting forward from it. Drives are located aft on both decks, with the barracks area, workshops, medical bay and armoury forward of them. The upper deck contains crew staterooms and a small common area, forward of which lie the bridge and command spaces.",
+        "The dual-purpose turrets are located atop the wedge section, each with a small missile magazine. When not launching missiles these turrets can provide defensive fire. The two triple turrets rest atop the main dorsal surface and are primarily used to engage enemy vessels.",
+        "The vessel requires a crew of 9 for normal operations, though adding a medic is advisable. Some users dispense with the barracks and convert the lower deck into a vehicle bay and deployment area. Giving the ship’s commander and the leader of ground troops their own stateroom and moving all other crew into double occupancy leaves six staterooms which can be used by up to twelve groundside personnel. This frees up the whole barracks and troops’ common area for spares and supplies or vehicles and combat equipment.",
+        "Hull 400 tons, Standard — 20 Armour Crystaliron, Armour: 8 40 8 M-Drive Thrust 4 16 32 Jump Drive Jump 2 25 37.5 Power Plant Fusion (TL12), Power 375 25 25",
+        "Bridge Holographic Controls 2 2.5 Computer Computer/20 — 5 Sensors Improved 3 4.3 Weapons Triple Turrets (pulse laser x2) x2",
+        "Triple Turrets (beam laser, missile rack x2) x2",
+        "Ammunition Munitions Bays x2 2 — Systems Repair Drones 4 0.8 Medical Bay 4 2 Armouries x2 2 0.5 Workshop 6 0.9 Briefing Room 4 0.5 Staterooms Standard x12 48 12 Barracks x40 80 2 Low Berths x4 2 0.2 Common Areas",
+        "Software Manoeuvre/0 — 0 Jump Control/2 — 0.2 Library — — Cargo Space 4 —",
+        "L E G E N D 1 . B r i d g e 2 . S e n s o r s 3 . P o w e r p l a n t 4 . M - d r i v e 5 . J - d r i v e 6 . Tr i p l e t u r r e t s ( p u l s e l a s e r s ) 7 . Tr i p l e t u r r e t s ( b e a m l a s e r, m i s s i l e r a c k ) 8 . M u n i t i o n s b a y s",
+        "9 . R e p a i r d r o n e s 1 0 . M e d i c a l b a y 1 1 . B r i e f i n g r o o m s 1 2 . A r m o u r i e s 1 3 . W o r k s h o p 1 4 . S t a t e r o o m s 1 5 . L o w b e r t h s 1 6 . B a r r a c k s 1 7 . C o m m o n a r e a 1 8 . C a r g o h o l d"
+      ]
+    },
+    {
+      "name": "Assault Ship (Deyst-Class)",
+      "source": "FC",
+      "page": 201,
+      "shipClass": "Starship",
+      "shipTypeCode": "Deyst-Class",
+      "techLevel": 12,
+      "hullTonnage": 600,
+      "hullPoints": 240,
+      "configuration": "Streamlined",
+      "thrust": 4,
+      "jump": 2,
+      "maneuverDrive": "Thrust 4 (24 tons, MCr48)",
+      "jumpDrive": "Jump 2 (35 tons, MCr52.5)",
+      "powerPlant": "Fusion (TL12), Power 615 (41 tons, MCr41)",
+      "fuelTonnage": 128.2,
+      "fuelNote": "J-2, 8 weeks of operation",
+      "bridge": "Holographic Controls (20 tons, MCr3.75)",
+      "electronics": "Computer/20 (MCr5)",
+      "sensors": "Improved (3 tons, MCr4.3)",
+      "armor": "Crystaliron, Armour: 10 (75 tons, MCr18)",
+      "cargoTonnage": 17,
+      "crewRequirement": "Captain, Pilot, Astrogator, Engineers x3, Gunners x6",
+      "staterooms": "Standard x16 (64 tons, MCr8), Barracks x40 (80 tons, MCr2), Emergency Low Berth x2 (2 tons, MCr2)",
+      "costMegaCredits": 261.25,
+      "runningCostCredits": 21770.83,
+      "powerRequirements": {
+        "Manoeuvre Drive": 240,
+        "Basic Ship Systems": 120,
+        "Jump Drive": 120,
+        "Systems": 28,
+        "Weapons": 92,
+        "Sensors": 4
+      },
+      "armament": [
+        "Triple Turrets (pulse lasers) x4 (4 tons, MCr16)",
+        "Fusion Barbettes x2 (10 tons, MCr8)"
+      ],
+      "systems": [
+        "Repair Drones (6 tons, MCr1.2)",
+        "Medical Bay x2 (8 tons, MCr4)",
+        "Armouries x2 (2 tons, MCr0.5)",
+        "Workshop (6 tons, MCr0.9)",
+        "Briefing Room (4 tons, MCr0.5)",
+        "Assault Capsules x12 (6 tons, MCr0.6)",
+        "Training Facilities (capacity 12, 24 tons, MCr4.8)",
+        "Common Areas (40 tons, MCr4)"
+      ],
+      "software": [
+        "Manoeuvre/0",
+        "Jump Control/2 (MCr0.2)",
+        "Library"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Sensors",
+        "3. Power plant",
+        "4. M-drive",
+        "5. J-drive",
+        "6. Triple turrets (pulse lasers)",
+        "7. Fusion barbettes",
+        "8. Assault capsules",
+        "9. Training facilities",
+        "10. Repair drones",
+        "11. Medical bay",
+        "12. Briefing rooms",
+        "13. Armouries",
+        "14. Workshop",
+        "15. Staterooms",
+        "16. Low berths",
+        "17. Barracks",
+        "18. Common area",
+        "19. Cargo hold"
+      ],
+      "entries": [
+        "The Deyst was conceived as a strike-and-retrieve transport for a small force of heavily armed troops, intended to be the spearhead of an assault or a facilitator of commando missions. The hull is well armoured and performance in space or atmosphere is generally good, enabling the Deyst to bring its primary armament of twin fusion barbettes into action against most targets.",
+        "Hull form is a streamlined wedge, two decks high at the rear and tapering forwards. Drives and command spaces are located aft on the upper deck, with the staterooms, some common areas and utility spaces split between the port and starboard sections of the upper wedge. The fusion gun barbettes are mounted at the front of the dorsal surface. Two triple laser turrets are positioned aft and slightly outboard of these, with the other pair on the outer edges of the wedge to provide all-round firepower.",
+        "The lower deck is almost entirely given over to troop operations. A platoon of infantry can be easily accommodated in the barracks, with senior personnel assigned cabins on the deck above. Cargo, training and common spaces are specified in the standard design but many users customise their vessels by swapping functions around. The assault capsule system is the heart of the ship for some operators and wholly irrelevant to others, in which case the area is usually repurposed. If it is used, the system can put a dozen troopers on the ground from orbit, with a second wave landing in the ship.",
+        "Nominal crew is twelve including gunners, though typically medics and armament technicians are carried – especially by those rare units with access to battle dress. Some operators do away with the barracks and associated areas, adding a few staterooms if necessary and creating a large cargo space. This is useful for vessels that undertake planetary raiding or piracy, but does have some less nefarious applications.",
+        "Hull 600 tons, Streamlined — 36 Armour Crystaliron, Armour: 10 75 18",
+        "M-Drive Thrust 4 24 48 Jump Drive Jump 2 35 52.5 Power Plant Fusion (TL12), Power 615 41 41",
+        "Bridge Holographic Controls 20 3.75 Computer Computer/20 — 5 Sensors Improved 3 4.3 Weapons Triple Turrets (pulse lasers) x4",
+        "Fusion Barbettes x2 10 8 Systems Repair Drones 6 1.2 Medical Bay X2 8 4 Armouries x2 2 0.5 Workshop 6 0.9 Briefing Room 4 0.5 Assault Capsules x 12 6 0.6 Training Facilities (capacity 12)",
+        "Staterooms Standard x16 64 8 Barracks x40 80 2 Emergency Low Berth x2",
+        "Software Manoeuvre/0 — — Jump Control/2 — 0.2 Library — — Cargo Space 17 —",
+        "L E G E N D 1 . B r i d g e 2 . S e n s o r s 3 . P o w e r p l a n t 4 . M - d r i v e 5 . J - d r i v e 6 . Tr i p l e t u r r e t s ( p u l s e l a s e r s ) 7 . F u s i o n b a r b e t t e s 8 . A s s a u l t c a p s u l e s 9 . Tr a i n i n g f a c i l i t i e s",
+        "1 0 . R e p a i r d r o n e s 1 1 . M e d i c a l b a y 1 2 . B r i e f i n g r o o m s 1 3 . A r m o u r i e s 1 4 . W o r k s h o p 1 5 . S t a t e r o o m s 1 6 . L o w b e r t h s 1 7 . B a r r a c k s 1 8 . C o m m o n a r e a 1 9 . C a r g o h o l d"
+      ]
+    },
+    {
+      "name": "Transport (Borwen-Class)",
+      "source": "FC",
+      "page": 204,
+      "shipClass": "Starship",
+      "shipTypeCode": "Borwen-Class",
+      "techLevel": 12,
+      "hullTonnage": 1000,
+      "hullPoints": 400,
+      "configuration": "Standard",
+      "thrust": 2,
+      "jump": 2,
+      "maneuverDrive": "Thrust 2 (20 tons, MCr40)",
+      "jumpDrive": "Jump 2 (55 tons, MCr82.5)",
+      "powerPlant": "Fusion (TL8), Power 765 (51 tons, MCr51)",
+      "fuelTonnage": 85,
+      "fuelNote": "J-2, 8 weeks of operation",
+      "bridge": "Holographic Controls (2 tons, MCr2.5)",
+      "electronics": "Computer/20 (MCr5)",
+      "sensors": "Military Grade (3 tons, MCr4.3)",
+      "armor": "Crystaliron, Armour: 4 (50 tons, MCr12)",
+      "cargoTonnage": 99.8,
+      "crewRequirement": "Captain, Pilot, Astrogator, Engineers x5, Maintenance, Gunners x10",
+      "staterooms": "Standard x32 (128 tons, MCr16), Barracks x40 (80 tons, MCr2), Low Berths x160 (80 tons, MCr8)",
+      "costMegaCredits": 343.25,
+      "runningCostCredits": 28604.17,
+      "powerRequirements": {
+        "Manoeuvre Drive": 200,
+        "Basic Ship Systems": 200,
+        "Jump Drive": 200,
+        "Systems": 101,
+        "Weapons": 50,
+        "Sensors": 2
+      },
+      "armament": [
+        "Double Turrets (pulse lasers x2) x4 (4 tons, MCr10)",
+        "Double Turrets (sandcasters x2) x4 (4 tons, MCr5)",
+        "Double Turrets (beam laser, missile rack) x2 (2 tons, MCr3.5)",
+        "Munitions Bays x6 (6 tons)"
+      ],
+      "systems": [
+        "Repair Drones (10 tons, MCr2)",
+        "Medical Bay x5 (20 tons, MCr10)",
+        "Briefing Rooms x4 (16 tons, MCr2)",
+        "Armouries x8 (8 tons, MCr2)",
+        "Workshop (6 tons, MCr0.9)",
+        "Training Facilities (capacity 40, 80 tons, MCr16)",
+        "Common Areas (26 tons, MCr4.8)"
+      ],
+      "software": [
+        "Manoeuvre/0",
+        "Jump Control/2 (MCr0.2)",
+        "Library"
+      ],
+      "deckplan": [
+        "1. Bridge",
+        "2. Sensors",
+        "3. Power plant",
+        "4. M-drive",
+        "5. J-drive",
+        "6. Double turrets (pulse lasers)",
+        "7. Double turrets (sandcasters)",
+        "8. Double turrets (beam laser, missile racks)",
+        "9. Training facilities",
+        "10. Repair drones",
+        "11. Medical bay",
+        "12. Briefing rooms",
+        "13. Armouries",
+        "14. Workshop",
+        "15. Staterooms",
+        "16. Low berths",
+        "17. Barracks",
+        "18. Common area",
+        "19. Cargo hold",
+        "20. Munitions bays"
+      ],
+      "entries": [
+        "The Borwen was developed as a small and inexpensive troop transport for mercenary and government clients. It is not an assault ship, though inevitably there are users who will try to use it as one. Like many paramilitary ships, the Borwen has a lightly armoured hull and some weaponry fitted as standard for self-defence.",
+        "General hull form is a ‘flared cylinder’, formed from a primary hull with three compartmentalised sections below. The central secondary hull is much longer and larger than the other two, which flank it to create a broad rear section. The primary, or ‘working’, hull is dedicated to ‘ship’ operations, with the drives and power plant conventionally located aft. Crew accommodation is forward of this, with common areas and the bridge positioned right forward. 32 staterooms are provided, which is far more than a standard working crew would need even with all crewmembers being allocated a cabin of their own.",
+        "Nominal working crew is 20 including gunners and one medic, though when troops are aboard the usual medical complement is one medical officer and six assistants, all of whom are familiar with emergency low berth revival protocols. With 25 crew aboard it is possible to jam a platoon of infantry into the remaining staterooms, more or less, though normally cabins are reserved for officers and senior NCOs.",
+        "Weapons fit is above average for a transport ship, with ten dual turrets. Eight are grouped into two clusters on the dorsal surface of the main hull, each containing a twin pulse laser turret, two sandcaster turrets and a missile/beam laser turret, with ammunition bays serving each. Most vessels carry a few missiles for combat work or even ground attack, with the rest of their capacity available to launch satellites or surveillance probes. The remaining dual pulse laser turrets are mounted singly to give a wider arc of fire.",
+        "The lower deck contains three almost identical ‘platoon transport segments’ arranged in parallel. The outer two each contain 60 low berths each plus a small ready area, cargo stowage and a medical bay. The central one is has 40 low berths and a double-sized medical bay that serves as a trauma centre when the vessel is supporting groundside operations. Forward of this are training areas, a barracks capable of transporting a platoon-sized unit and an extensive armoury/workshop for the unit’s weaponry.",
+        "A company of up to 200 infantry can be transported aboard a Borwen, with one platoon and command personnel travelling ‘awake’ and the remainder in low berths. A limited amount of supplies and support equipment can be carried, though a unit with a lot of vehicles may need a bigger ship. One of the key factors in deciding what equipment to purchase is whether it will fit aboard the unit’s transport vessel. Common variants replace the three low berth bays with cargo space, creating a logistics ship, or with garages for combat vehicles. An armoured company will often be able to squeeze its personnel into the barracks and spare staterooms, raising carrying capacity to around 200 tons depending on the nature of modifications undertaken.",
+        "Hull 1,000 tons, Standard — 60 Armour Crystaliron, Armour: 4 50 12 M-Drive Thrust 2 20 40 Jump Drive Jump 2 55 82.5 Power Plant Fusion (TL8), Power 765 51 51",
+        "Bridge Holographic Controls 2 2.5 Computer Computer/20 — 5 Sensors Military Grade 3 4.3 Weapons Double Turrets (pulse lasers x2) x4",
+        "Ammunition Munitions Bays x6 6 — Systems Repair Drones 10 2 Medical Bay x5 20 10 Briefing Rooms x4 16 2 Armouries x8 8 2 Workshop 6 0.9 Training Facilities (capacity 40)",
+        "Staterooms Standard x32 128 16 Barracks x40 80 2 Low Berths x160 80 8 Common Areas",
+        "Software Manoeuvre/0 — — Jump Control/2 — 0.2 Library — — Cargo Space 99.8 —",
+        "CAPTAIN, PILOT, ASTROGATOR, ENGINEERS X5, MAINTENANCE, GUNNERS X10",
+        "L E G E N D 1 . B r i d g e 2 . S e n s o r s 3 . P o w e r p l a n t 4 . M - d r i v e 5 . J - d r i v e 6 . D o u b l e t u r r e t s ( p u l s e l a s e r s ) 7 . D o u b l e t u r r e t s ( s a n d c a s t e r s ) 8 . D o u b l e t u r r e t s ( b e a m l a s e r, m i s s i l e r a c k s )",
+        "9 . Tr a i n i n g f a c i l i t i e s 1 0 . R e p a i r d r o n e s 1 1 . M e d i c a l b a y 1 2 . B r i e f i n g r o o m s 1 3 . A r m o u r i e s 1 4 . W o r k s h o p 1 5 . S t a t e r o o m s 1 6 . L o w b e r t h s 1 7 . B a r r a c k s 1 8 . C o m m o n a r e a 1 9 . C a r g o h o l d 2 0 . M u n i t i o n s b a y s"
+      ]
+    }
+  ]
+}

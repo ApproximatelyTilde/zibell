@@ -1,0 +1,14 @@
+.MGT2EListSourceBadge[data-source="CRB" i] {
+    background-color: #600cea;
+    color: var(--Color15);
+}
+
+.MGT2EListSourceBadge[data-source="CSC" i] {
+    background-color: #eb5350;
+    color: var(--Color0);
+}
+
+.MGT2EListSourceBadge[data-source="FC" i] {
+    background-color: #b4777c;
+    color: var(--Color0);
+}

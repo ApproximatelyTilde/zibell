@@ -1,0 +1,5047 @@
+{
+  "table": [
+    {
+      "name": "Pre-Career Events",
+      "source": "CRB",
+      "page": 17,
+      "category": "Character Creation",
+      "rollExpression": "2D",
+      "columns": [
+        "2D",
+        "Event"
+      ],
+      "rows": [
+        [
+          "2",
+          "You are approached by an underground (and highly illegal) psionic group who sense potential in you. You may test your PSI and attempt to enter the Psion career in any subsequent term (see page 236)."
+        ],
+        [
+          "3",
+          "Your time in education is not a happy one and you suffer a deep tragedy; perhaps you become hopelessly addicted to drink or drugs, a failed romance leaves you in tatters or a fatal accident involving a close friend shakes your confidence. You crash and fail to graduate."
+        ],
+        [
+          "4",
+          "A supposedly harmless prank goes wrong and someone gets hurt, physically or emotionally. Roll SOC 8+. If you succeed, gain a Rival. If you fail, gain an Enemy. If you roll 2, you fail to graduate and must take the Prisoner career in your next term."
+        ],
+        [
+          "5",
+          "Taking advantage of youth, you party as much as you study. Gain Carouse 1."
+        ],
+        [
+          "6",
+          "You become involved in a tightly knit clique or group and make a pact to remain friends forever, wherever in the galaxy you may end. Gain D3 Allies."
+        ],
+        [
+          "7",
+          "Life Event. Roll on the Life Events table (see page 46)."
+        ],
+        [
+          "8",
+          "You join a political movement. Roll SOC 8+. If successful, you become a leading figure. Gain one Ally within the movement but gain one Enemy in wider society."
+        ],
+        [
+          "9",
+          "You develop a healthy interest in a hobby or other area of study. Gain any skill of your choice, with the exception of Jack-of-all-Trades, at level 0."
+        ],
+        [
+          "10",
+          "A newly arrived tutor rubs you up the wrong way and you work hard to overturn their conclusions. Roll 9+ on any skill you have learned during this term. If successful, you provide a truly elegant proof that soon becomes accepted as the standard approach. Gain a level in the skill you rolled on and the tutor as a Rival."
+        ],
+        [
+          "11",
+          "War comes and a wide-ranging draft is instigated. You can either flee and join the Drifter career next term or be drafted (roll 1D: 1–3 Army, 4–5 Marine, 6 Navy). Either way, you do not graduate this term. However, if you roll SOC 9+, you can get enough strings pulled to avoid the draft and complete your education – you may attempt graduation normally and are not drafted."
+        ],
+        [
+          "12",
+          "You gain wide-ranging recognition of your initiative and innovative approach to study. Increase your SOC by +1."
+        ]
+      ]
+    },
+    {
+      "name": "Draft Table",
+      "source": "CRB",
+      "page": 19,
+      "category": "Character Creation",
+      "rollExpression": "1D",
+      "columns": [
+        "1D",
+        "Career (assignment)"
+      ],
+      "rows": [
+        [
+          "1",
+          "Navy (any)"
+        ],
+        [
+          "2",
+          "Army (any)"
+        ],
+        [
+          "3",
+          "Marine (any)"
+        ],
+        [
+          "4",
+          "Merchant (merchant marine)"
+        ],
+        [
+          "5",
+          "Scout (any)"
+        ],
+        [
+          "6",
+          "Agent (law enforcement)"
+        ]
+      ]
+    },
+    {
+      "name": "Life Events",
+      "source": "CRB",
+      "page": 46,
+      "category": "Character Creation",
+      "rollExpression": "2D",
+      "columns": [
+        "2D",
+        "Event"
+      ],
+      "rows": [
+        [
+          "2",
+          "Sickness or Injury: You are injured or become sick. Roll on the Injury table (see page 49)."
+        ],
+        [
+          "3",
+          "Birth or Death: Someone close to you dies, like a friend or family member. Alternatively, someone close to you gives birth (or is born!). You are involved in some fashion (father or mother, relative, godparent and so forth)."
+        ],
+        [
+          "4",
+          "Ending of Relationship: A romantic relationship involving you ends. Badly. Gain a Rival or Enemy."
+        ],
+        [
+          "5",
+          "Improved Relationship: A romantic relationship involving you deepens, possibly leading to marriage or some other emotional commitment. Gain an Ally."
+        ],
+        [
+          "6",
+          "New Relationship: You become involved in a romantic relationship. Gain an Ally."
+        ],
+        [
+          "7",
+          "New Contact: You gain a new Contact."
+        ],
+        [
+          "8",
+          "Betrayal: You are betrayed in some fashion by a friend. If you have any Contacts or Allies, convert one into a Rival or Enemy. Otherwise, gain a Rival or an Enemy."
+        ],
+        [
+          "9",
+          "Travel: You move to another world. You gain DM+2 to your next qualification roll."
+        ],
+        [
+          "10",
+          "Good Fortune: Something good happens to you; you come into money unexpectedly, have a lifelong dream come true, get a book published or have some other stroke of good fortune. Gain DM+2 to any one Benefit roll."
+        ],
+        [
+          "11",
+          "Crime: You commit or are the victim (or are accused) of a crime. Lose one Benefit roll or take the Prisoner career in your next term."
+        ],
+        [
+          "12",
+          "Unusual Event: Something weird happens. Roll 1D: 1 – Psionics; 2 – Aliens; 3 – Alien Artefact; 4 – Amnesia; 5 – Contact with Government; 6 – Ancient Technology."
+        ]
+      ]
+    },
+    {
+      "name": "Ageing",
+      "source": "CRB",
+      "page": 49,
+      "category": "Character Creation",
+      "rollExpression": "2D-6",
+      "columns": [
+        "2D-6",
+        "Effects of Ageing"
+      ],
+      "rows": [
+        [
+          "-6",
+          "Reduce three physical characteristics by 2, reduce one mental characteristic by 1"
+        ],
+        [
+          "-5",
+          "Reduce three physical characteristics by 2"
+        ],
+        [
+          "-4",
+          "Reduce two physical characteristics by 2, reduce one physical characteristic by 1"
+        ],
+        [
+          "-3",
+          "Reduce one physical characteristic by 2, reduce two physical characteristics by 1"
+        ],
+        [
+          "-2",
+          "Reduce three physical characteristics by 1"
+        ],
+        [
+          "-1",
+          "Reduce two physical characteristics by 1"
+        ],
+        [
+          "0",
+          "Reduce one physical characteristic by 1"
+        ],
+        [
+          "1+",
+          "No effect"
+        ]
+      ]
+    },
+    {
+      "name": "Injury",
+      "source": "CRB",
+      "page": 49,
+      "category": "Character Creation",
+      "rollExpression": "1D",
+      "columns": [
+        "1D",
+        "Injury"
+      ],
+      "rows": [
+        [
+          "1",
+          "Nearly killed – reduce one physical characteristic by 1D, reduce two other physical characteristics by 2."
+        ],
+        [
+          "2",
+          "Severely injured – reduce one physical characteristic by 1D."
+        ],
+        [
+          "3",
+          "Missing Eye or Limb – reduce STR or DEX by 2."
+        ],
+        [
+          "4",
+          "Scarred – you are scarred and injured. Reduce any physical characteristic by 2."
+        ],
+        [
+          "5",
+          "Injured. Reduce any physical characteristic by 1."
+        ],
+        [
+          "6",
+          "Lightly Injured. No permanent effect."
+        ]
+      ]
+    },
+    {
+      "name": "Allies and Enemies",
+      "source": "CRB",
+      "page": 92,
+      "category": "Encounters & NPCs",
+      "rollExpression": "D66",
+      "columns": [
+        "D66",
+        "Character"
+      ],
+      "rows": [
+        [
+          "11",
+          "Naval Officer"
+        ],
+        [
+          "12",
+          "Imperial Diplomat"
+        ],
+        [
+          "13",
+          "Crooked Trader"
+        ],
+        [
+          "14",
+          "Medical Doctor"
+        ],
+        [
+          "15",
+          "Eccentric Scientist"
+        ],
+        [
+          "16",
+          "Mercenary"
+        ],
+        [
+          "21",
+          "Famous Performer"
+        ],
+        [
+          "22",
+          "Alien Thief"
+        ],
+        [
+          "23",
+          "Free Trader"
+        ],
+        [
+          "24",
+          "Explorer"
+        ],
+        [
+          "25",
+          "Marine Captain"
+        ],
+        [
+          "26",
+          "Corporate Executive"
+        ],
+        [
+          "31",
+          "Researcher"
+        ],
+        [
+          "32",
+          "Cultural Attaché"
+        ],
+        [
+          "33",
+          "Religious Leader"
+        ],
+        [
+          "34",
+          "Conspirator"
+        ],
+        [
+          "35",
+          "Rich Noble"
+        ],
+        [
+          "36",
+          "Artificial Intelligence"
+        ],
+        [
+          "41",
+          "Bored Noble"
+        ],
+        [
+          "42",
+          "Planetary Governor"
+        ],
+        [
+          "43",
+          "Inveterate Gambler"
+        ],
+        [
+          "44",
+          "Crusading Journalist"
+        ],
+        [
+          "45",
+          "Doomsday Cultist"
+        ],
+        [
+          "46",
+          "Corporate Agent"
+        ],
+        [
+          "51",
+          "Criminal Syndicate"
+        ],
+        [
+          "52",
+          "Military Governor"
+        ],
+        [
+          "53",
+          "Army Quartermaster"
+        ],
+        [
+          "54",
+          "Private Investigator"
+        ],
+        [
+          "55",
+          "Starport Administrator"
+        ],
+        [
+          "56",
+          "Retired Admiral"
+        ],
+        [
+          "61",
+          "Alien Ambassador"
+        ],
+        [
+          "62",
+          "Smuggler"
+        ],
+        [
+          "63",
+          "Weapons Inspector"
+        ],
+        [
+          "64",
+          "Elder Statesman"
+        ],
+        [
+          "65",
+          "Planetary Warlord"
+        ],
+        [
+          "66",
+          "Imperial Agent"
+        ]
+      ]
+    },
+    {
+      "name": "Character Quirks",
+      "source": "CRB",
+      "page": 92,
+      "category": "Encounters & NPCs",
+      "rollExpression": "D66",
+      "columns": [
+        "D66",
+        "Quirk"
+      ],
+      "rows": [
+        [
+          "11",
+          "Loyal"
+        ],
+        [
+          "12",
+          "Distracted by other worries"
+        ],
+        [
+          "13",
+          "In debt to criminals"
+        ],
+        [
+          "14",
+          "Makes very bad jokes"
+        ],
+        [
+          "15",
+          "Will betray characters"
+        ],
+        [
+          "16",
+          "Aggressive"
+        ],
+        [
+          "21",
+          "Has secret allies"
+        ],
+        [
+          "22",
+          "Secret anagathic user"
+        ],
+        [
+          "23",
+          "Looking for something"
+        ],
+        [
+          "24",
+          "Helpful"
+        ],
+        [
+          "25",
+          "Forgetful"
+        ],
+        [
+          "26",
+          "Wants to hire the Travellers"
+        ],
+        [
+          "31",
+          "Has useful contacts"
+        ],
+        [
+          "32",
+          "Artistic"
+        ],
+        [
+          "33",
+          "Easily confused"
+        ],
+        [
+          "34",
+          "Unusually ugly"
+        ],
+        [
+          "35",
+          "Worried about current situation"
+        ],
+        [
+          "36",
+          "Shows pictures of their children"
+        ],
+        [
+          "41",
+          "Rumour-monger"
+        ],
+        [
+          "42",
+          "Unusually provincial"
+        ],
+        [
+          "43",
+          "Drunkard or drug addict"
+        ],
+        [
+          "44",
+          "Government informant"
+        ],
+        [
+          "45",
+          "Mistakes a Traveller for someone else"
+        ],
+        [
+          "46",
+          "Possesses unusually advanced technology"
+        ],
+        [
+          "51",
+          "Unusually handsome or beautiful"
+        ],
+        [
+          "52",
+          "Spying on the Travellers"
+        ],
+        [
+          "53",
+          "Possesses TAS membership"
+        ],
+        [
+          "54",
+          "Is secretly hostile towards the Travellers"
+        ],
+        [
+          "55",
+          "Wants to borrow money"
+        ],
+        [
+          "56",
+          "Is convinced the Travellers are dangerous"
+        ],
+        [
+          "61",
+          "Involved in political intrigue"
+        ],
+        [
+          "62",
+          "Has a dangerous secret"
+        ],
+        [
+          "63",
+          "Wants to get off planet as soon as possible"
+        ],
+        [
+          "64",
+          "Attracted to a Traveller"
+        ],
+        [
+          "65",
+          "From offworld"
+        ],
+        [
+          "66",
+          "Possesses telepathy or other unusual quality"
+        ]
+      ]
+    },
+    {
+      "name": "Random Patrons",
+      "source": "CRB",
+      "page": 93,
+      "category": "Patrons & Missions",
+      "rollExpression": "D66",
+      "columns": [
+        "D66",
+        "Patron"
+      ],
+      "rows": [
+        [
+          "11",
+          "Assassin"
+        ],
+        [
+          "12",
+          "Smuggler"
+        ],
+        [
+          "13",
+          "Terrorist"
+        ],
+        [
+          "14",
+          "Embezzler"
+        ],
+        [
+          "15",
+          "Thief"
+        ],
+        [
+          "16",
+          "Revolutionary"
+        ],
+        [
+          "21",
+          "Clerk"
+        ],
+        [
+          "22",
+          "Administrator"
+        ],
+        [
+          "23",
+          "Mayor"
+        ],
+        [
+          "24",
+          "Minor Noble"
+        ],
+        [
+          "25",
+          "Physician"
+        ],
+        [
+          "26",
+          "Tribal Leader"
+        ],
+        [
+          "31",
+          "Diplomat"
+        ],
+        [
+          "32",
+          "Courier"
+        ],
+        [
+          "33",
+          "Spy"
+        ],
+        [
+          "34",
+          "Ambassador"
+        ],
+        [
+          "35",
+          "Noble"
+        ],
+        [
+          "36",
+          "Police Officer"
+        ],
+        [
+          "41",
+          "Merchant"
+        ],
+        [
+          "42",
+          "Free Trader"
+        ],
+        [
+          "43",
+          "Broker"
+        ],
+        [
+          "44",
+          "Corporate Executive"
+        ],
+        [
+          "45",
+          "Corporate Agent"
+        ],
+        [
+          "46",
+          "Financier"
+        ],
+        [
+          "51",
+          "Belter"
+        ],
+        [
+          "52",
+          "Researcher"
+        ],
+        [
+          "53",
+          "Naval Officer"
+        ],
+        [
+          "54",
+          "Pilot"
+        ],
+        [
+          "55",
+          "Starport Administrator"
+        ],
+        [
+          "56",
+          "Scout"
+        ],
+        [
+          "61",
+          "Alien"
+        ],
+        [
+          "62",
+          "Playboy"
+        ],
+        [
+          "63",
+          "Stowaway"
+        ],
+        [
+          "64",
+          "Family Relative"
+        ],
+        [
+          "65",
+          "Agent of a Foreign Power"
+        ],
+        [
+          "66",
+          "Imperial Agent"
+        ]
+      ]
+    },
+    {
+      "name": "Random Mission",
+      "source": "CRB",
+      "page": 93,
+      "category": "Patrons & Missions",
+      "rollExpression": "D66",
+      "columns": [
+        "D66",
+        "Mission"
+      ],
+      "rows": [
+        [
+          "11",
+          "Assassinate a target"
+        ],
+        [
+          "12",
+          "Frame a target"
+        ],
+        [
+          "13",
+          "Destroy a target"
+        ],
+        [
+          "14",
+          "Steal from a target"
+        ],
+        [
+          "15",
+          "Aid in a burglary"
+        ],
+        [
+          "16",
+          "Stop a burglary"
+        ],
+        [
+          "21",
+          "Retrieve data or an object from a secure facility"
+        ],
+        [
+          "22",
+          "Discredit a target"
+        ],
+        [
+          "23",
+          "Find a lost cargo"
+        ],
+        [
+          "24",
+          "Find a lost person"
+        ],
+        [
+          "25",
+          "Deceive a target"
+        ],
+        [
+          "26",
+          "Sabotage a target"
+        ],
+        [
+          "31",
+          "Transport goods"
+        ],
+        [
+          "32",
+          "Transport a person"
+        ],
+        [
+          "33",
+          "Transport data"
+        ],
+        [
+          "34",
+          "Transport goods secretly"
+        ],
+        [
+          "35",
+          "Transport goods quickly"
+        ],
+        [
+          "36",
+          "Transport dangerous goods"
+        ],
+        [
+          "41",
+          "Investigate a crime"
+        ],
+        [
+          "42",
+          "Investigate a theft"
+        ],
+        [
+          "43",
+          "Investigate a murder"
+        ],
+        [
+          "44",
+          "Investigate a mystery"
+        ],
+        [
+          "45",
+          "Investigate a target"
+        ],
+        [
+          "46",
+          "Investigate an event"
+        ],
+        [
+          "51",
+          "Join an expedition"
+        ],
+        [
+          "52",
+          "Survey a planet"
+        ],
+        [
+          "53",
+          "Explore a new system"
+        ],
+        [
+          "54",
+          "Explore a ruin"
+        ],
+        [
+          "55",
+          "Salvage a ship"
+        ],
+        [
+          "56",
+          "Capture a creature"
+        ],
+        [
+          "61",
+          "Hijack a ship"
+        ],
+        [
+          "62",
+          "Entertain a noble"
+        ],
+        [
+          "63",
+          "Protect a target"
+        ],
+        [
+          "64",
+          "Save a target"
+        ],
+        [
+          "65",
+          "Aid a target"
+        ],
+        [
+          "66",
+          "It is a trap – the Patron intends to betray the Traveller"
+        ]
+      ]
+    },
+    {
+      "name": "Random Targets",
+      "source": "CRB",
+      "page": 94,
+      "category": "Patrons & Missions",
+      "rollExpression": "D66",
+      "columns": [
+        "D66",
+        "Target"
+      ],
+      "rows": [
+        [
+          "11",
+          "Common Trade Goods"
+        ],
+        [
+          "12",
+          "Common Trade Goods"
+        ],
+        [
+          "13",
+          "Random Trade Goods"
+        ],
+        [
+          "14",
+          "Random Trade Goods"
+        ],
+        [
+          "15",
+          "Illegal Trade Goods"
+        ],
+        [
+          "16",
+          "Illegal Trade Goods"
+        ],
+        [
+          "21",
+          "Computer Data"
+        ],
+        [
+          "22",
+          "Alien Artefact"
+        ],
+        [
+          "23",
+          "Personal Effects"
+        ],
+        [
+          "24",
+          "Work of Art"
+        ],
+        [
+          "25",
+          "Historical Artefact"
+        ],
+        [
+          "26",
+          "Weapon"
+        ],
+        [
+          "31",
+          "Starport"
+        ],
+        [
+          "32",
+          "Asteroid Base"
+        ],
+        [
+          "33",
+          "City"
+        ],
+        [
+          "34",
+          "Research station"
+        ],
+        [
+          "35",
+          "Bar or Nightclub"
+        ],
+        [
+          "36",
+          "Medical Facility"
+        ],
+        [
+          "41",
+          "Roll on the Random Patron table"
+        ],
+        [
+          "42",
+          "Roll on the Random Patron table"
+        ],
+        [
+          "43",
+          "Roll on the Random Patron table"
+        ],
+        [
+          "44",
+          "Roll on the Allies and Enemies table"
+        ],
+        [
+          "45",
+          "Roll on the Allies and Enemies table"
+        ],
+        [
+          "46",
+          "Roll on the Allies and Enemies table"
+        ],
+        [
+          "51",
+          "Local Government"
+        ],
+        [
+          "52",
+          "Planetary Government"
+        ],
+        [
+          "53",
+          "Corporation"
+        ],
+        [
+          "54",
+          "Imperial Intelligence"
+        ],
+        [
+          "55",
+          "Criminal Syndicate"
+        ],
+        [
+          "56",
+          "Criminal Gang"
+        ],
+        [
+          "61",
+          "Free Trader"
+        ],
+        [
+          "62",
+          "Yacht"
+        ],
+        [
+          "63",
+          "Cargo Hauler"
+        ],
+        [
+          "64",
+          "Police Cutter"
+        ],
+        [
+          "65",
+          "Space Station"
+        ],
+        [
+          "66",
+          "Warship"
+        ]
+      ]
+    },
+    {
+      "name": "Random Opposition",
+      "source": "CRB",
+      "page": 94,
+      "category": "Patrons & Missions",
+      "rollExpression": "D66",
+      "columns": [
+        "D66",
+        "Opposition"
+      ],
+      "rows": [
+        [
+          "11",
+          "Animals"
+        ],
+        [
+          "12",
+          "Large animal"
+        ],
+        [
+          "13",
+          "Bandits & thieves"
+        ],
+        [
+          "14",
+          "Fearful peasants"
+        ],
+        [
+          "15",
+          "Local authorities"
+        ],
+        [
+          "16",
+          "Local lord"
+        ],
+        [
+          "21",
+          "Criminals – thugs or corsairs"
+        ],
+        [
+          "22",
+          "Criminals – thieves or saboteurs"
+        ],
+        [
+          "23",
+          "Police – ordinary security forces"
+        ],
+        [
+          "24",
+          "Police – inspectors & detectives"
+        ],
+        [
+          "25",
+          "Corporate – agents"
+        ],
+        [
+          "26",
+          "Corporate – legal"
+        ],
+        [
+          "31",
+          "Starport security"
+        ],
+        [
+          "32",
+          "Imperial marines"
+        ],
+        [
+          "33",
+          "Interstellar corporation"
+        ],
+        [
+          "34",
+          "Alien – private citizen or corporation"
+        ],
+        [
+          "35",
+          "Alien – government"
+        ],
+        [
+          "36",
+          "Space travellers or rival ship"
+        ],
+        [
+          "41",
+          "Target is in deep space"
+        ],
+        [
+          "42",
+          "Target is in orbit"
+        ],
+        [
+          "43",
+          "Hostile weather conditions"
+        ],
+        [
+          "44",
+          "Dangerous organisms or radiation"
+        ],
+        [
+          "45",
+          "Target is in a dangerous region"
+        ],
+        [
+          "46",
+          "Target is in a restricted area"
+        ],
+        [
+          "51",
+          "Target is under electronic observation"
+        ],
+        [
+          "52",
+          "Hostile guard robots or ships"
+        ],
+        [
+          "53",
+          "Biometric identification required"
+        ],
+        [
+          "54",
+          "Mechanical failure or computer hacking"
+        ],
+        [
+          "55",
+          "Travellers are under surveillance"
+        ],
+        [
+          "56",
+          "Out of fuel or ammunition"
+        ],
+        [
+          "61",
+          "Police investigation"
+        ],
+        [
+          "62",
+          "Legal barriers"
+        ],
+        [
+          "63",
+          "Nobility"
+        ],
+        [
+          "64",
+          "Government officials"
+        ],
+        [
+          "65",
+          "Target is protected by a third party"
+        ],
+        [
+          "66",
+          "Hostages"
+        ]
+      ]
+    },
+    {
+      "name": "Starport Encounters",
+      "source": "CRB",
+      "page": 95,
+      "category": "Encounters & NPCs",
+      "rollExpression": "D66",
+      "columns": [
+        "D66",
+        "Encounter"
+      ],
+      "rows": [
+        [
+          "11",
+          "Maintenance robot at work"
+        ],
+        [
+          "12",
+          "Trade ship arrives or departs"
+        ],
+        [
+          "13",
+          "Captain argues about fuel prices"
+        ],
+        [
+          "14",
+          "News report about pirate activity on a starport screen draws a crowd"
+        ],
+        [
+          "15",
+          "Bored clerk makes life difficult for the Travellers"
+        ],
+        [
+          "16",
+          "Local merchant with cargo to transport seeks a ship"
+        ],
+        [
+          "21",
+          "Dissident tries to claim sanctuary from planetary authorities"
+        ],
+        [
+          "22",
+          "Traders from offworld argue with local brokers"
+        ],
+        [
+          "23",
+          "Technician repairing starport computer system"
+        ],
+        [
+          "24",
+          "Reporter asks for news from offworld"
+        ],
+        [
+          "25",
+          "Bizarre cultural performance"
+        ],
+        [
+          "26",
+          "Patron argues with another group of Travellers"
+        ],
+        [
+          "31",
+          "Military vessel arrives or departs"
+        ],
+        [
+          "32",
+          "Demonstration outside starport"
+        ],
+        [
+          "33",
+          "Escaped prisoners begs for passage offworld"
+        ],
+        [
+          "34",
+          "Impromptu bazaar of bizarre items"
+        ],
+        [
+          "35",
+          "Security patrol"
+        ],
+        [
+          "36",
+          "Unusual alien"
+        ],
+        [
+          "41",
+          "Traders offer spare parts and supplies at cut-price rates"
+        ],
+        [
+          "42",
+          "Repair yard catches fire"
+        ],
+        [
+          "43",
+          "Passenger liner arrives or departs"
+        ],
+        [
+          "44",
+          "Servant robot offers to guide Travellers around the spaceport"
+        ],
+        [
+          "45",
+          "Trader from a distant system selling strange curios"
+        ],
+        [
+          "46",
+          "Old crippled belter asks for spare change and complains about drones taking their job"
+        ],
+        [
+          "51",
+          "Patron offers the Travellers a job"
+        ],
+        [
+          "52",
+          "Passenger looking for a ship"
+        ],
+        [
+          "53",
+          "Religious pilgrims try to convert the Travellers"
+        ],
+        [
+          "54",
+          "Cargo hauler arrives or departs"
+        ],
+        [
+          "55",
+          "Scout ship arrives or departs"
+        ],
+        [
+          "56",
+          "Illegal or dangerous goods are impounded"
+        ],
+        [
+          "61",
+          "Pickpocket tries to steal from the Travellers"
+        ],
+        [
+          "62",
+          "Drunken crew pick a fight"
+        ],
+        [
+          "63",
+          "Government officials investigate the characters"
+        ],
+        [
+          "64",
+          "Random security sweep scans Travellers and their baggage"
+        ],
+        [
+          "65",
+          "Starport is temporarily shut down for security reasons"
+        ],
+        [
+          "66",
+          "Damaged ship makes emergency docking"
+        ]
+      ]
+    },
+    {
+      "name": "Rural Encounters",
+      "source": "CRB",
+      "page": 95,
+      "category": "Encounters & NPCs",
+      "rollExpression": "D66",
+      "columns": [
+        "D66",
+        "Encounter"
+      ],
+      "rows": [
+        [
+          "11",
+          "Wild Animal"
+        ],
+        [
+          "12",
+          "Agricultural robots"
+        ],
+        [
+          "13",
+          "Crop sprayer drone flies overhead"
+        ],
+        [
+          "14",
+          "Damaged agricultural robot being repaired"
+        ],
+        [
+          "15",
+          "Small, isolationist community"
+        ],
+        [
+          "16",
+          "Noble hunting party"
+        ],
+        [
+          "21",
+          "Wild Animal"
+        ],
+        [
+          "22",
+          "Local landing field"
+        ],
+        [
+          "23",
+          "Lost child"
+        ],
+        [
+          "24",
+          "Travelling merchant caravan"
+        ],
+        [
+          "25",
+          "Cargo convoy"
+        ],
+        [
+          "26",
+          "Police chase"
+        ],
+        [
+          "31",
+          "Wild Animal"
+        ],
+        [
+          "32",
+          "Telecommunications black spot"
+        ],
+        [
+          "33",
+          "Security patrol"
+        ],
+        [
+          "34",
+          "Military facility"
+        ],
+        [
+          "35",
+          "Bar or waystation"
+        ],
+        [
+          "36",
+          "Grounded spacecraft"
+        ],
+        [
+          "41",
+          "Wild Animal"
+        ],
+        [
+          "42",
+          "Small community – quiet place to live"
+        ],
+        [
+          "43",
+          "Small community – on a trade route"
+        ],
+        [
+          "44",
+          "Small community – festival in progress"
+        ],
+        [
+          "45",
+          "Small community – in danger"
+        ],
+        [
+          "46",
+          "Small community – not what it seems"
+        ],
+        [
+          "51",
+          "Wild Animal"
+        ],
+        [
+          "52",
+          "Unusual weather"
+        ],
+        [
+          "53",
+          "Difficult terrain"
+        ],
+        [
+          "54",
+          "Unusual creature"
+        ],
+        [
+          "55",
+          "Isolated homestead – welcoming"
+        ],
+        [
+          "56",
+          "Isolated homestead – unfriendly"
+        ],
+        [
+          "61",
+          "Wild Animal"
+        ],
+        [
+          "62",
+          "Private villa"
+        ],
+        [
+          "63",
+          "Monastery or retreat"
+        ],
+        [
+          "64",
+          "Experimental farm"
+        ],
+        [
+          "65",
+          "Ruined structure"
+        ],
+        [
+          "66",
+          "Research facility"
+        ]
+      ]
+    },
+    {
+      "name": "Urban Encounters",
+      "source": "CRB",
+      "page": 96,
+      "category": "Encounters & NPCs",
+      "rollExpression": "D66",
+      "columns": [
+        "D66",
+        "Encounter"
+      ],
+      "rows": [
+        [
+          "11",
+          "Street riot in progress"
+        ],
+        [
+          "12",
+          "Travellers pass a charming restaurant"
+        ],
+        [
+          "13",
+          "Trader in illegal goods"
+        ],
+        [
+          "14",
+          "Public argument"
+        ],
+        [
+          "15",
+          "Sudden change of weather"
+        ],
+        [
+          "16",
+          "Travellers are asked for help"
+        ],
+        [
+          "21",
+          "Travellers pass a bar or pub"
+        ],
+        [
+          "22",
+          "Travellers pass a theatre or other entertainment venue"
+        ],
+        [
+          "23",
+          "Curiosity Shop"
+        ],
+        [
+          "24",
+          "Street market stall tries to sell the Travellers something"
+        ],
+        [
+          "25",
+          "Fire, dome breach or other emergency in progress"
+        ],
+        [
+          "26",
+          "Attempted robbery of Travellers"
+        ],
+        [
+          "31",
+          "Vehicle accident involving the Travellers"
+        ],
+        [
+          "32",
+          "Low-flying spacecraft flies overhead"
+        ],
+        [
+          "33",
+          "Alien or other offworlder"
+        ],
+        [
+          "34",
+          "Random character bumps into a Traveller"
+        ],
+        [
+          "35",
+          "Pickpocket"
+        ],
+        [
+          "36",
+          "Media team or journalist"
+        ],
+        [
+          "41",
+          "Security Patrol"
+        ],
+        [
+          "42",
+          "Ancient building or archive"
+        ],
+        [
+          "43",
+          "Festival"
+        ],
+        [
+          "44",
+          "Someone is following the characters"
+        ],
+        [
+          "45",
+          "Unusual cultural group or event"
+        ],
+        [
+          "46",
+          "Planetary official"
+        ],
+        [
+          "51",
+          "Travellers spot someone they recognise"
+        ],
+        [
+          "52",
+          "Public demonstration"
+        ],
+        [
+          "53",
+          "Robot or other servant passes Travellers"
+        ],
+        [
+          "54",
+          "Prospective patron"
+        ],
+        [
+          "55",
+          "Crime such as robbery or attack in progress"
+        ],
+        [
+          "56",
+          "Street preacher rants at the Travellers"
+        ],
+        [
+          "61",
+          "News broadcast on public screens"
+        ],
+        [
+          "62",
+          "Sudden curfew or other restriction on movement"
+        ],
+        [
+          "63",
+          "Unusually empty or quiet street"
+        ],
+        [
+          "64",
+          "Public announcement"
+        ],
+        [
+          "65",
+          "Sports event"
+        ],
+        [
+          "66",
+          "Imperial Dignitary"
+        ]
+      ]
+    },
+    {
+      "name": "Space Encounters",
+      "source": "CRB",
+      "page": 155,
+      "category": "Spacecraft & Salvage",
+      "rollExpression": "D106",
+      "columns": [
+        "D106",
+        "Encounter"
+      ],
+      "rows": [
+        [
+          "01",
+          "Alien Derelict (Possible Salvage)"
+        ],
+        [
+          "02",
+          "Solar Flare (1D x 100 rads)"
+        ],
+        [
+          "03",
+          "Asteroid (Empty Rock)"
+        ],
+        [
+          "04",
+          "Ore-Bearing Asteroid"
+        ],
+        [
+          "05",
+          "Alien Vessel (On a Mission)"
+        ],
+        [
+          "06",
+          "Rock Hermit (Inhabited Rock)"
+        ],
+        [
+          "11",
+          "Pirate"
+        ],
+        [
+          "12",
+          "Derelict Vessel (Possible Salvage)"
+        ],
+        [
+          "13",
+          "Space Station (1–4: Derelict, 5–6: Operational)"
+        ],
+        [
+          "14",
+          "Comet (May be Ancient Derelict at its Core)"
+        ],
+        [
+          "15",
+          "Ore-Bearing Asteroid"
+        ],
+        [
+          "16",
+          "Ship in Distress (Roll Again for Type)"
+        ],
+        [
+          "21",
+          "Pirate"
+        ],
+        [
+          "22",
+          "Free Trader"
+        ],
+        [
+          "23",
+          "Micrometeorite Storm (Collision!)"
+        ],
+        [
+          "24",
+          "Hostile Vessel (Roll Again for Type)"
+        ],
+        [
+          "25",
+          "Mining Ship"
+        ],
+        [
+          "26",
+          "Scout Ship"
+        ],
+        [
+          "31",
+          "Alien Vessel (1–3: Trader, 4–6: Explorer, 6: Spy)"
+        ],
+        [
+          "32",
+          "Space Junk (Possible Salvage)"
+        ],
+        [
+          "33",
+          "Far Trader"
+        ],
+        [
+          "34",
+          "Derelict (Possible Salvage)"
+        ],
+        [
+          "35",
+          "Safari or Science Vessel"
+        ],
+        [
+          "36",
+          "Escape Pod"
+        ],
+        [
+          "41",
+          "Passenger Liner"
+        ],
+        [
+          "42",
+          "Ship In Distress (Roll Again for Type)"
+        ],
+        [
+          "43",
+          "Colony Ship or Passenger Liner"
+        ],
+        [
+          "44",
+          "Scout Ship"
+        ],
+        [
+          "45",
+          "Space Station"
+        ],
+        [
+          "46",
+          "X-Boat Courier"
+        ],
+        [
+          "51",
+          "Hostile Vessel (Roll Again for Type)"
+        ],
+        [
+          "52",
+          "Garbage Ejected From a Ship"
+        ],
+        [
+          "53",
+          "Medical Ship or Hospital"
+        ],
+        [
+          "54",
+          "Lab Ship or Scout"
+        ],
+        [
+          "55",
+          "Patron"
+        ],
+        [
+          "56",
+          "Police Ship"
+        ],
+        [
+          "61",
+          "Unusually Daring Pirate"
+        ],
+        [
+          "62",
+          "Noble Yacht"
+        ],
+        [
+          "63",
+          "Warship"
+        ],
+        [
+          "64",
+          "Cargo Vessel"
+        ],
+        [
+          "65",
+          "Navigational Buoy or Beacon"
+        ],
+        [
+          "66",
+          "Unusual Ship"
+        ],
+        [
+          "71",
+          "Collision With Space Junk (Collision!)"
+        ],
+        [
+          "72",
+          "Automated Vessel"
+        ],
+        [
+          "73",
+          "Free Trader"
+        ],
+        [
+          "74",
+          "Dumped Cargo Pod (Roll on Random Trade Goods)"
+        ],
+        [
+          "75",
+          "Police Vessel"
+        ],
+        [
+          "76",
+          "Cargo Hauler"
+        ],
+        [
+          "81",
+          "Passenger Liner"
+        ],
+        [
+          "82",
+          "Orbital Factory (Roll on Random Trade Goods)"
+        ],
+        [
+          "83",
+          "Orbital Habitat"
+        ],
+        [
+          "84",
+          "Orbital Habitat"
+        ],
+        [
+          "85",
+          "Communications Satellite"
+        ],
+        [
+          "86",
+          "Defence Satellite"
+        ],
+        [
+          "91",
+          "Pleasure Craft"
+        ],
+        [
+          "92",
+          "Space Station"
+        ],
+        [
+          "93",
+          "Police Vessel"
+        ],
+        [
+          "94",
+          "Cargo Hauler"
+        ],
+        [
+          "95",
+          "System Defence Boat"
+        ],
+        [
+          "96",
+          "Grand Fleet Warship"
+        ]
+      ]
+    },
+    {
+      "name": "Salvage",
+      "source": "CRB",
+      "page": 156,
+      "category": "Spacecraft & Salvage",
+      "rollExpression": "2D",
+      "columns": [
+        "2D",
+        "Salvage"
+      ],
+      "rows": [
+        [
+          "3 or less",
+          "Hazard! The ship’s reactor is damaged, the ship is about to break up, there is a virus loose aboard ship, an alien monster killed the crew..."
+        ],
+        [
+          "4",
+          "No Salvage: Nothing useful can be recovered."
+        ],
+        [
+          "5",
+          "Junk: Minor personal effects, spare parts, trophies and other junk."
+        ],
+        [
+          "6",
+          "Fuel: 2D x 10 tons of fuel can be extracted from the salvage (not exceeding the derelict’s maximum capacity)."
+        ],
+        [
+          "7",
+          "Equipment: Items such as vacc suits, medical supplies, weapons, with a total value of 2D x Cr2000."
+        ],
+        [
+          "8",
+          "Cargo: 2D tons of the derelict’s cargo. Roll D66 on the Trade Goods table (page 244) to determine the type."
+        ],
+        [
+          "9",
+          "Considerable Cargo: 2D x 10 tons of cargo (up to the derelict’s maximum cargo)."
+        ],
+        [
+          "10",
+          "Interesting Artefact: An alien relic, useful personal data, mail cannister or other adventure hook – or maybe a survivor in a low berth."
+        ],
+        [
+          "11",
+          "Fittings: Weapons turrets, ship’s computers or air/raft, with a total value of 2D x Cr250000."
+        ],
+        [
+          "12",
+          "Ship: The ship is potentially repairable."
+        ]
+      ]
+    },
+    {
+      "name": "Spacecraft Quirks",
+      "source": "CRB",
+      "page": 188,
+      "category": "Spacecraft & Salvage",
+      "rollExpression": "2D",
+      "columns": [
+        "2D",
+        "Trader",
+        "Military",
+        "Other"
+      ],
+      "rows": [
+        [
+          "2",
+          "Black-listed: Trader will be impounded in several systems. DM-1 to all Broker checks.",
+          "Severely Damaged: -1 Hull.",
+          "Leaky Reactor Core: Roll 2D when the ship jumps. On a 12, all crew receive 2D x 20 rads."
+        ],
+        [
+          "3",
+          "Well Maintained: Reduce all maintenance costs by 50%.",
+          "Upgrade sensors to next best type.",
+          "Luxurious Starship: DM+1 to all Steward checks."
+        ],
+        [
+          "4",
+          "Vessel contains concealed smuggling compartments.",
+          "Vessel is equipped with an extra turret, if possible.",
+          "Library computer contains erroneous information."
+        ],
+        [
+          "5",
+          "Cargo bay is tainted by chemical spills and leaks. Vulnerable cargoes may be damaged in transit.",
+          "Vessel was involved in a notorious battle and has enemies who wish to destroy it.",
+          "Vessel contains disturbing psionic echoes."
+        ],
+        [
+          "6",
+          "Damaged Sensors: DM-1 to all Electronics (sensors) checks.",
+          "Damaged Sensors: DM-1 to all Electronics (sensors) checks.",
+          "Damaged Sensors: DM-1 to all Electronics (sensors) checks."
+        ],
+        [
+          "7",
+          "DM-1 to all repair attempts.",
+          "DM-1 to all repair attempts.",
+          "DM-1 to all repair attempts."
+        ],
+        [
+          "8",
+          "Double maintenance costs.",
+          "Double maintenance costs.",
+          "Double maintenance costs."
+        ],
+        [
+          "9",
+          "Severely Damaged: -10% Hull.",
+          "Severely Damaged: -10% Hull.",
+          "Severely Damaged: -10% Hull."
+        ],
+        [
+          "10",
+          "Damaged Thrusters: DM-1 to all Pilot checks.",
+          "Damaged Thrusters: DM-1 to all Pilot checks.",
+          "Damaged Thrusters: DM-1 to all Pilot checks."
+        ],
+        [
+          "11",
+          "Ship is a famous and respected trader, with a good reputation.",
+          "Ship served with distinction, and has a good reputation in the navy.",
+          "Library computer contains secret or unusual information."
+        ],
+        [
+          "12",
+          "Upgrade computer to next best type.",
+          "Add a weapon costing up to MCr2.",
+          "Upgrade sensors to next best type."
+        ]
+      ]
+    },
+    {
+      "name": "Random Passenger",
+      "source": "CRB",
+      "page": 240,
+      "category": "Trade",
+      "rollExpression": "D66",
+      "columns": [
+        "D66",
+        "Passenger"
+      ],
+      "rows": [
+        [
+          "11",
+          "Refugee – Political"
+        ],
+        [
+          "12",
+          "Refugee – Economic"
+        ],
+        [
+          "13",
+          "Starting a New Life Offworld"
+        ],
+        [
+          "14",
+          "Mercenary"
+        ],
+        [
+          "15",
+          "Spy"
+        ],
+        [
+          "16",
+          "Corporate Executive"
+        ],
+        [
+          "21",
+          "Out to See the Universe"
+        ],
+        [
+          "22",
+          "Tourist (1–3: Irritating, 4–6: Charming)"
+        ],
+        [
+          "23",
+          "Wide-Eyed Yokel"
+        ],
+        [
+          "24",
+          "Adventurer"
+        ],
+        [
+          "25",
+          "Explorer"
+        ],
+        [
+          "26",
+          "Claustrophobic"
+        ],
+        [
+          "31",
+          "Expectant Mother"
+        ],
+        [
+          "32",
+          "Wants to Stowaway or Join the Crew"
+        ],
+        [
+          "33",
+          "Possesses Something Dangerous or Illegal"
+        ],
+        [
+          "34",
+          "Causes Trouble (1–3: Drunkard, 4–5: Violent, 6: Insane)"
+        ],
+        [
+          "35",
+          "Unusually Pretty or Handsome"
+        ],
+        [
+          "36",
+          "Engineer (Mechanic and Engineer 1D–1 each)"
+        ],
+        [
+          "41",
+          "Ex-Scout"
+        ],
+        [
+          "42",
+          "Wanderer"
+        ],
+        [
+          "43",
+          "Thief or Other Criminal"
+        ],
+        [
+          "44",
+          "Scientist"
+        ],
+        [
+          "45",
+          "Journalist or Researcher"
+        ],
+        [
+          "46",
+          "Entertainer (Steward and Perform 1D–1 each)"
+        ],
+        [
+          "51",
+          "Gambler (Gambler 1D–1)"
+        ],
+        [
+          "52",
+          "Rich Noble – Complains a Lot"
+        ],
+        [
+          "53",
+          "Rich Noble – Eccentric"
+        ],
+        [
+          "54",
+          "Rich Noble – Raconteur"
+        ],
+        [
+          "55",
+          "Diplomat on a Mission"
+        ],
+        [
+          "56",
+          "Agent on a Mission"
+        ],
+        [
+          "61",
+          "Patron"
+        ],
+        [
+          "62",
+          "Alien"
+        ],
+        [
+          "63",
+          "Bounty Hunter"
+        ],
+        [
+          "64",
+          "On the Run"
+        ],
+        [
+          "65",
+          "Wants to be on Board the Travellers’ Ship for Some Reason"
+        ],
+        [
+          "66",
+          "Hijacker or Pirate Agent"
+        ]
+      ]
+    },
+    {
+      "name": "Trade Goods",
+      "source": "CRB",
+      "page": 244,
+      "category": "Trade",
+      "rollExpression": "D66",
+      "columns": [
+        "D66",
+        "Type",
+        "Availability",
+        "Tons",
+        "Base Price",
+        "Purchase DM",
+        "Sale DM",
+        "Examples"
+      ],
+      "rows": [
+        [
+          "11",
+          "Common Electronics",
+          "All",
+          "2D x 10",
+          "Cr20000",
+          "Industrial +2, High Tech +3, Rich +1",
+          "Non-Industrial +2, Low Tech +1, Poor +1",
+          "Simple electronics including basic computers up to TL10"
+        ],
+        [
+          "12",
+          "Common Industrial Goods",
+          "All",
+          "2D x 10",
+          "Cr10000",
+          "Non-Agricultural +2, Industrial +5",
+          "Non-Industrial +3, Agricultural +2",
+          "Machine components and spare parts for common machinery"
+        ],
+        [
+          "13",
+          "Common Manufactured Goods",
+          "All",
+          "2D x 10",
+          "Cr20000",
+          "Non-Agricultural +2, Industrial +5",
+          "Non-Industrial +3, High Population +2",
+          "Household appliances, clothing and so forth"
+        ],
+        [
+          "14",
+          "Common Raw Materials",
+          "All",
+          "2D x 20",
+          "Cr5000",
+          "Agricultural +3, Garden +2",
+          "Industrial +2, Poor +2",
+          "Metal, plastics, chemicals and other basic materials"
+        ],
+        [
+          "15",
+          "Common Consumables",
+          "All",
+          "2D x 20",
+          "Cr500",
+          "Agricultural +3, Water World +2, Garden +1, Asteroid -4",
+          "Asteroid +1, Fluid Oceans +1, Ice-Capped +1, High Population +1",
+          "Food, drink and other agricultural products"
+        ],
+        [
+          "16",
+          "Common Ore",
+          "All",
+          "2D x 20",
+          "Cr1000",
+          "Asteroid +4",
+          "Industrial +3, Non-Industrial +1",
+          "Ore bearing common metals"
+        ],
+        [
+          "21",
+          "Advanced Electronics",
+          "Industrial, High Tech",
+          "1D x 5",
+          "Cr100000",
+          "Industrial +2, High Tech +3",
+          "Non-Industrial +1, Rich +2, Asteroid +3",
+          "Advanced sensors, computers and other electronics up to TL15"
+        ],
+        [
+          "22",
+          "Advanced Machine Parts",
+          "Industrial, High Tech",
+          "1D x 5",
+          "Cr75000",
+          "Industrial +2, High Tech +1",
+          "Asteroid +2, Non-Industrial +1",
+          "Machine components and spare parts, including gravitic components"
+        ],
+        [
+          "23",
+          "Advanced Manufactured Goods",
+          "Industrial, High Tech",
+          "1D x 5",
+          "Cr100000",
+          "Industrial +1",
+          "High Population +1, Rich +2",
+          "Devices and clothing incorporating advanced technologies"
+        ],
+        [
+          "24",
+          "Advanced Weapons",
+          "Industrial, High Tech",
+          "1D x 5",
+          "Cr150000",
+          "High Tech +2",
+          "Poor +1, Amber Zone +2, Red Zone +4",
+          "Firearms, explosives, ammunition, artillery and other military-grade weaponry"
+        ],
+        [
+          "25",
+          "Advanced Vehicles",
+          "Industrial, High Tech",
+          "1D x 5",
+          "Cr180000",
+          "High Tech +2",
+          "Asteroid +2, Rich +2",
+          "Air/rafts, spacecraft, grav tanks and other vehicles up to TL15"
+        ],
+        [
+          "26",
+          "Biochemicals",
+          "Agricultural, Water World",
+          "1D x 5",
+          "Cr50000",
+          "Agricultural +1, Water World +2",
+          "Industrial +2",
+          "Biofuels, organic chemicals, extracts"
+        ],
+        [
+          "31",
+          "Crystals & Gems",
+          "Asteroid, Desert, Ice-Capped",
+          "1D x 5",
+          "Cr20000",
+          "Asteroid +2, Desert +1, Ice-Capped +1",
+          "Industrial +3, Rich +2",
+          "Diamonds, synthetic or natural gemstones"
+        ],
+        [
+          "32",
+          "Cybernetics",
+          "High-Tech",
+          "1D",
+          "Cr250000",
+          "High Tech +1",
+          "Asteroid +1, Ice-Capped +1, Rich +2",
+          "Cybernetic components, replacement limbs"
+        ],
+        [
+          "33",
+          "Live Animals",
+          "Agricultural, Garden",
+          "1D x 10",
+          "Cr10000",
+          "Agricultural +2",
+          "Low Population +3",
+          "Riding animals, beasts of burden, exotic pets"
+        ],
+        [
+          "34",
+          "Luxury Consumables",
+          "Agricultural, Garden, Water World",
+          "1D x 10",
+          "Cr20000",
+          "Agricultural +2, Water World +1",
+          "Rich +2, High Population +2",
+          "Rare foods, fine liquors"
+        ],
+        [
+          "35",
+          "Luxury Goods",
+          "High Pop",
+          "1D",
+          "Cr200000",
+          "High Population +1",
+          "Rich +4",
+          "Rare or extremely high-quality manufactured goods"
+        ],
+        [
+          "36",
+          "Medical Supplies",
+          "High Tech, High Pop",
+          "1D x 5",
+          "Cr50000",
+          "High Tech +2",
+          "Industrial +2, Poor +1, Rich +1",
+          "Diagnostic equipment, basic drugs, cloning technology"
+        ],
+        [
+          "41",
+          "Petrochemicals",
+          "Desert, Fluid Oceans, Ice-Capped, Water World",
+          "1D x 10",
+          "Cr10000",
+          "Desert +2",
+          "Industrial +2, Agricultural +1, Low Tech +2",
+          "Oil, liquid fuels"
+        ],
+        [
+          "42",
+          "Pharmaceuticals",
+          "Asteroid, Desert, High Pop, Water World",
+          "1D",
+          "Cr100000",
+          "Asteroid +2, High Population +1",
+          "Rich +2, Low Tech +1",
+          "Drugs, medical supplies, anagathics, fast or slow drugs"
+        ],
+        [
+          "43",
+          "Polymers",
+          "Industrial",
+          "1D x 10",
+          "Cr7000",
+          "Industrial +1",
+          "Rich +2, Non-Industrial +1",
+          "Plastics and other synthetics"
+        ],
+        [
+          "44",
+          "Precious Metals",
+          "Asteroid, Desert, Ice-Capped, Fluid Oceans",
+          "1D",
+          "Cr50000",
+          "Asteroid +3, Desert +1, Ice-Capped +2",
+          "Rich +3, Industrial +2, High Tech +1",
+          "Gold, silver, platinum, rare elements"
+        ],
+        [
+          "45",
+          "Radioactives",
+          "Asteroid, Desert, Low Pop",
+          "1D",
+          "MCr1",
+          "Asteroid +2, Low Population +2",
+          "Industrial +3, High Tech +1, Non-Industrial -2, Agricultural -3",
+          "Uranium, plutonium, unobtanium, rare elements"
+        ],
+        [
+          "46",
+          "Robots",
+          "Industrial",
+          "1D x 5",
+          "Cr400000",
+          "Industrial +1",
+          "Agricultural +2, High Tech +1",
+          "Industrial and personal robots and drones"
+        ],
+        [
+          "51",
+          "Spices",
+          "Garden, Desert, Water World",
+          "1D x 10",
+          "Cr6000",
+          "Desert +2",
+          "High Population +2, Rich +3, Poor +3",
+          "Preservatives, luxury food additives, natural drugs"
+        ],
+        [
+          "52",
+          "Textiles",
+          "Agricultural, Non-Industrial",
+          "1D x 20",
+          "Cr3000",
+          "Agricultural +7",
+          "High Population +3, Non-Agricultural +2",
+          "Clothing and fabrics"
+        ],
+        [
+          "53",
+          "Uncommon Ore",
+          "Asteroid, Ice-Capped",
+          "1D x 20",
+          "Cr5000",
+          "Asteroid +4",
+          "Industrial +3, Non-Industrial +1",
+          "Ore containing precious or valuable metals"
+        ],
+        [
+          "54",
+          "Uncommon Raw Materials",
+          "Agricultural, Desert, Water World",
+          "1D x 10",
+          "Cr20000",
+          "Agricultural +2, Water World +1",
+          "Industrial +2, High Tech +1",
+          "Valuable metals like titanium, rare elements"
+        ],
+        [
+          "55",
+          "Wood",
+          "Agricultural, Garden",
+          "1D x 20",
+          "Cr1000",
+          "Agricultural +6",
+          "Rich +2, Industrial +1",
+          "Hard or beautiful woods and plant extracts"
+        ],
+        [
+          "56",
+          "Vehicles",
+          "Industrial, High Tech",
+          "1D x 10",
+          "Cr15000",
+          "Industrial +2, High Tech +1",
+          "Non-Industrial +2, High Population +1",
+          "Wheeled, tracked and other vehicles from TL10 or lower"
+        ],
+        [
+          "61",
+          "Illegal Biochemicals",
+          "Agricultural, Water World",
+          "1D x 5",
+          "Cr50000",
+          "Water World +2",
+          "Industrial +6",
+          "Dangerous chemicals, extracts from endangered species"
+        ],
+        [
+          "62",
+          "Cybernetics, Illegal",
+          "High Tech",
+          "1D",
+          "Cr250000",
+          "High Tech +1",
+          "Asteroid +4, Ice-Capped +4, Rich +8, Amber Zone +6, Red Zone +6",
+          "Combat cybernetics, illegal enhancements"
+        ],
+        [
+          "63",
+          "Drugs, Illegal",
+          "Asteroid, Desert, High Pop, Water World",
+          "1D",
+          "Cr100000",
+          "Asteroid +1, Desert +1, Garden +1, Water World +1",
+          "Rich +6, High Population +6",
+          "Addictive drugs, combat drugs"
+        ],
+        [
+          "64",
+          "Luxuries, Illegal",
+          "Agricultural, Garden, Water World",
+          "1D",
+          "Cr50000",
+          "Agricultural +2, Water World +1",
+          "Rich +6, High Population +4",
+          "Debauched or addictive luxuries"
+        ],
+        [
+          "65",
+          "Weapons, Illegal",
+          "Industrial, High Tech",
+          "1D x 5",
+          "Cr150000",
+          "High Tech +2",
+          "Poor +6, Amber Zone +8, Red Zone +10",
+          "Weapons of mass destruction, naval weapons"
+        ],
+        [
+          "66",
+          "Exotics",
+          "Exotic goods",
+          "—",
+          "—",
+          "—",
+          "—",
+          "Alien relics, prototype technology, unique plant or animal life, priceless treasures"
+        ]
+      ]
+    },
+    {
+      "name": "Cultural Differences",
+      "source": "CRB",
+      "page": 254,
+      "category": "World Generation",
+      "rollExpression": "D66",
+      "columns": [
+        "D66",
+        "Culture"
+      ],
+      "rows": [
+        [
+          "11",
+          "Sexist – one gender is considered subservient or inferior to the other."
+        ],
+        [
+          "12",
+          "Religious – culture is heavily influenced by a religion or belief systems, possibly one unique to this world."
+        ],
+        [
+          "13",
+          "Artistic – art and culture are highly prized. Aesthetic design is important in all artefacts produced on world."
+        ],
+        [
+          "14",
+          "Ritualised – social interaction and trade is highly formalised. Politeness and adherence to traditional forms is considered very important."
+        ],
+        [
+          "15",
+          "Conservative – the culture resists change and outside influences."
+        ],
+        [
+          "16",
+          "Xenophobic – the culture distrusts outsiders and alien influences. Offworlders will face considerable prejudice."
+        ],
+        [
+          "21",
+          "Taboo – a particular topic is forbidden and cannot be discussed. Travellers who unwittingly mention this topic will be ostracised."
+        ],
+        [
+          "22",
+          "Deceptive – trickery and equivocation are considered acceptable. Honesty is a sign of weakness."
+        ],
+        [
+          "23",
+          "Liberal – the culture welcomes change and offworld influence. Travellers who bring new and strange ideas will be welcomed."
+        ],
+        [
+          "24",
+          "Honourable – one’s word is one’s bond in the culture. Lying is both rare and despised."
+        ],
+        [
+          "25",
+          "Influenced – the culture is heavily influenced by another, neighbouring world. Roll again for a cultural quirk that has been inherited from the culture."
+        ],
+        [
+          "26",
+          "Fusion – the culture is a merger of two distinct cultures. Roll again twice to determine the quirks inherited from these cultures."
+        ],
+        [
+          "31",
+          "Barbaric – physical strength and combat prowess are highly valued in the culture."
+        ],
+        [
+          "32",
+          "Remnant – the culture is a surviving remnant of a once-great and vibrant civilisation, clinging to its former glory."
+        ],
+        [
+          "33",
+          "Degenerate – the culture is falling apart and is on the brink of war or economic collapse."
+        ],
+        [
+          "34",
+          "Progressive – the culture is expanding and vibrant. Fortunes are being made in trade; science is forging bravely ahead."
+        ],
+        [
+          "35",
+          "Recovering – a recent trauma, such as a plague, war, disaster or despotic regime has left scars on the culture."
+        ],
+        [
+          "36",
+          "Nexus – members of many different cultures and species visit here."
+        ],
+        [
+          "41",
+          "Tourist Attraction – some aspect of the culture or the planet draws visitors from all over civilised space."
+        ],
+        [
+          "42",
+          "Violent – physical conflict is common, taking the form of duels, brawls or other contests. Trial by combat is a part of their judicial system."
+        ],
+        [
+          "43",
+          "Peaceful – physical conflict is almost unheard-of. Forceful Travellers will be ostracised."
+        ],
+        [
+          "44",
+          "Obsessed – everyone is obsessed with or addicted to a substance, personality, act or item."
+        ],
+        [
+          "45",
+          "Fashion – fine clothing and decoration are considered vitally important in the culture."
+        ],
+        [
+          "46",
+          "At war – the culture is at war, either with another planet or polity, or is troubled by terrorists or rebels."
+        ],
+        [
+          "51",
+          "Unusual Custom: Offworlders – space travellers hold a unique position in the culture’s mythology or beliefs."
+        ],
+        [
+          "52",
+          "Unusual Custom: Starport – the planet’s starport is more than a commercial centre; it might be a religious temple or surrounded by protestors."
+        ],
+        [
+          "53",
+          "Unusual Custom: Media – news agencies and telecommunications channels are especially strange here."
+        ],
+        [
+          "54",
+          "Unusual Customs: Technology – telecommunications might be banned, robots might have civil rights or cyborgs might be property."
+        ],
+        [
+          "55",
+          "Unusual Customs: Lifecycle – mandatory age of termination or anagathics widely used; state-raised children or cloning."
+        ],
+        [
+          "56",
+          "Unusual Customs: Social Standings – the culture has a distinct caste system."
+        ],
+        [
+          "61",
+          "Unusual Customs: Trade – odd attitude towards commerce, such as expected gifts or family monopolies."
+        ],
+        [
+          "62",
+          "Unusual Customs: Nobility – nobles are blinded, live in gilded cages or serve for a single year before exile."
+        ],
+        [
+          "63",
+          "Unusual Customs: Sex – unusual attitude towards intercourse and reproduction."
+        ],
+        [
+          "64",
+          "Unusual Customs: Eating – food and drink occupies an unusual place in the culture."
+        ],
+        [
+          "65",
+          "Unusual Customs: Travel – Travellers may be distrusted or feted, or the culture frowns on those who leave their homes."
+        ],
+        [
+          "66",
+          "Unusual Custom: Conspiracy – something strange is going on. The government is being subverted by another group or agency."
+        ]
+      ]
+    },
+    {
+      "name": "Law Enforcement Response",
+      "source": "CSC",
+      "page": 6,
+      "category": "Equipment Availability",
+      "rollExpression": "2D",
+      "columns": [
+        "2D - Effect - Law Level",
+        "Response"
+      ],
+      "rows": [
+        [
+          "-6 or lower",
+          "Apprehend"
+        ],
+        [
+          "-2 to -5",
+          "Investigate"
+        ],
+        [
+          "0 or higher",
+          "Check"
+        ]
+      ]
+    },
+    {
+      "name": "Sentencing",
+      "source": "CSC",
+      "page": 7,
+      "category": "Equipment Availability",
+      "rollExpression": "1D",
+      "columns": [
+        "1D+DMs",
+        "Sentence"
+      ],
+      "rows": [
+        [
+          "0 or less",
+          "Dismissed or trivial"
+        ],
+        [
+          "1–2",
+          "Fine of 1D x Cr1000 (per item)"
+        ],
+        [
+          "3–4",
+          "Fine of 2D x Cr5000 (per item)"
+        ],
+        [
+          "5–6",
+          "Exile or a fine of 2D x Cr10000 (per item)"
+        ],
+        [
+          "7–8",
+          "Imprisonment for 1D months, exile or fine of 2D x Cr20000 (per item)"
+        ],
+        [
+          "9–10",
+          "Imprisonment for 1D years or exile"
+        ],
+        [
+          "11–12",
+          "Imprisonment for 2D years or exile"
+        ],
+        [
+          "13–14",
+          "Life imprisonment"
+        ],
+        [
+          "15 or more",
+          "Death"
+        ]
+      ]
+    },
+    {
+      "name": "Prototech Quirks",
+      "source": "CSC",
+      "page": 11,
+      "category": "Equipment Availability",
+      "rollExpression": "1D",
+      "columns": [
+        "1D",
+        "Quirk"
+      ],
+      "rows": [
+        [
+          "1",
+          "Unreliable after prolonged use: After any skill check resulting in 2, or a result of 2 or less on 2D after every 24 hours of use, the item becomes unreliable until ‘cooled down’ or repaired. If already unreliable, apply DM-1 to task checks and halve any time interval between periodic failure checks."
+        ],
+        [
+          "2",
+          "Especially massive: Double the item’s mass."
+        ],
+        [
+          "3",
+          "Especially expensive: Double the item’s cost."
+        ],
+        [
+          "4",
+          "Especially difficult to operate or repair: Skill checks suffer an additional DM-1."
+        ],
+        [
+          "5",
+          "Item is ‘noisy’: The item is either very noticeable with DM+2 on Recon or sensor checks to detect, or its operation causes discomfort to the operator and others nearby because of noise, smell or visual effects, causing DM-2 to task checks from all nearby personnel without appropriate sensory protection."
+        ],
+        [
+          "6",
+          "Item is not durable: After one year, the item becomes permanently unreliable. If already unreliable, subtract a further DM-1 to task checks and halve any time interval between failures."
+        ]
+      ]
+    },
+    {
+      "name": "Weapon Hazard Levels",
+      "source": "FC",
+      "page": 6,
+      "category": "Combat",
+      "columns": [
+        "Hazard DM",
+        "Example"
+      ],
+      "rows": [
+        [
+          "-1",
+          "Poorly made conventional firearms prone to stoppages and ammunition mishaps"
+        ],
+        [
+          "-2",
+          "Stable explosives (e.g. launched grenades), high-discharge energy systems (laser/gauss powerpacks)"
+        ],
+        [
+          "-3",
+          "Very poor conventional firearms likely to injure the user"
+        ],
+        [
+          "-4",
+          "Possibly unstable explosives (ageing dynamite, high-yield explosives)"
+        ],
+        [
+          "-6",
+          "Flammable materials (flamethrower fuel, cryogenic fluids)"
+        ],
+        [
+          "-8",
+          "Well-protected plasma generation chamber (well-made plasma gun)"
+        ],
+        [
+          "-10",
+          "Well-protected plasma fusion chamber (well-made fusion gun) or poorly engineered plasma generation"
+        ],
+        [
+          "-12",
+          "Poorly engineered plasma fusion chamber (improvised fusion weapons)"
+        ]
+      ]
+    },
+    {
+      "name": "Flammability",
+      "source": "FC",
+      "page": 7,
+      "category": "Combat",
+      "columns": [
+        "Material Type",
+        "Example",
+        "Difficulty"
+      ],
+      "rows": [
+        [
+          "Highly Flammable",
+          "Liquid fuel",
+          "Simple (2+)"
+        ],
+        [
+          "Flammable",
+          "Straw, some clothing",
+          "Routine (6+)"
+        ],
+        [
+          "Non-Flammable",
+          "Skin, military uniform",
+          "Average (8+)"
+        ],
+        [
+          "Fire Resistant",
+          "Vacc suit",
+          "Difficult (10+)"
+        ],
+        [
+          "Highly Fire Resistant",
+          "Metals",
+          "Formidable (14+)"
+        ]
+      ]
+    },
+    {
+      "name": "Malfunction",
+      "source": "FC",
+      "page": 8,
+      "category": "Combat",
+      "rollExpression": "2D",
+      "columns": [
+        "2D+DMs",
+        "Result"
+      ],
+      "rows": [
+        [
+          "0-",
+          "Breech explosion or disaster; weapon is ruined and user takes its normal damage"
+        ],
+        [
+          "1–3",
+          "Critical component breaks; weapon out of action until repaired in a workshop"
+        ],
+        [
+          "4–6",
+          "Component breaks or ammunition jams; out of action until fixed in a few minutes (no workshop needed)"
+        ],
+        [
+          "7–9",
+          "Ammunition misfeed or minor fault; 1 Significant Action to clear/ready"
+        ],
+        [
+          "10+",
+          "Minor fault wastes shot only; weapon remains functional"
+        ]
+      ]
+    },
+    {
+      "name": "Artillery Accuracy",
+      "source": "FC",
+      "page": 12,
+      "category": "Combat",
+      "columns": [
+        "Range",
+        "Difficulty"
+      ],
+      "rows": [
+        [
+          "1/4 Maximum or less",
+          "Average (8+)"
+        ],
+        [
+          "1/2 Maximum or less",
+          "Difficult (10+)"
+        ],
+        [
+          "3/4 Maximum or less",
+          "Very Difficult (12+)"
+        ],
+        [
+          "3/4 to Maximum",
+          "Formidable (14+)"
+        ]
+      ]
+    },
+    {
+      "name": "Hits and Near Misses",
+      "source": "FC",
+      "page": 12,
+      "category": "Combat",
+      "rollExpression": "2D",
+      "columns": [
+        "2D",
+        "Effect"
+      ],
+      "rows": [
+        [
+          "12+",
+          "Doubled Damage; direct hit"
+        ],
+        [
+          "8+",
+          "Normal Damage; close hit (primary radius)"
+        ],
+        [
+          "7-",
+          "Halved damage; nearby hit (secondary radius)"
+        ],
+        [
+          "2",
+          "No Damage"
+        ]
+      ]
+    },
+    {
+      "name": "Weapon Heating Effects",
+      "source": "FC",
+      "page": 14,
+      "category": "Combat",
+      "columns": [
+        "Factor",
+        "Heat Per Autofire Attack",
+        "Heat Dissipation per Round",
+        "Overheating Threshold (12+, no DM)",
+        "Danger Threshold (9+, DM -2)",
+        "Disaster Threshold (6+, DM -4)"
+      ],
+      "rows": [
+        [
+          "Handgun Receiver",
+          "Damage Dice",
+          "2",
+          "10",
+          "15",
+          "20"
+        ],
+        [
+          "Assault Weapon Receiver",
+          "Damage Dice",
+          "4",
+          "15",
+          "30",
+          "45"
+        ],
+        [
+          "Longarm Receiver",
+          "Damage Dice",
+          "6",
+          "20",
+          "40",
+          "60"
+        ],
+        [
+          "Light Support Weapon Receiver",
+          "Damage Dice",
+          "8",
+          "25",
+          "50",
+          "75"
+        ],
+        [
+          "Support Weapon Receiver",
+          "Damage Dice",
+          "10",
+          "30",
+          "60",
+          "90"
+        ],
+        [
+          "Heavy Barrel",
+          "Damage Dice",
+          "+2",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "Multi-Barrel Weapon",
+          "Damage Dice",
+          "+1 per additional barrel",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "RF Weapon",
+          "Damage Dice x2",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "VRF Weapon",
+          "Damage Dice x3",
+          "—",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "Destructive Weapon",
+          "Damage Dice x10",
+          "—",
+          "—",
+          "—",
+          "—"
+        ]
+      ]
+    },
+    {
+      "name": "Avoiding Damage From Area Fire",
+      "source": "FC",
+      "page": 15,
+      "category": "Combat",
+      "columns": [
+        "Activity/Protection Level",
+        "Difficulty"
+      ],
+      "rows": [
+        [
+          "No activity, under hard cover",
+          "No check required"
+        ],
+        [
+          "Good cover (firing from a bunker)",
+          "Simple (2+)"
+        ],
+        [
+          "Adequate cover (firing or observing from a trench)",
+          "Easy (4+)"
+        ],
+        [
+          "Scanty cover (firing position among big rocks)",
+          "Routine (6+)"
+        ],
+        [
+          "In the open acting defensively (dashing between cover, staying down)",
+          "Average (8+)"
+        ],
+        [
+          "Little or no cover (moving in the open, operating unprotected support weapon)",
+          "Difficult (10+)"
+        ]
+      ]
+    },
+    {
+      "name": "Intensity of Area Attacks",
+      "source": "FC",
+      "page": 15,
+      "category": "Combat",
+      "columns": [
+        "Type",
+        "Example",
+        "DM"
+      ],
+      "rows": [
+        [
+          "Feeble",
+          "Scattered light artillery at Standoff or a few automatic weapons at Battlefield",
+          "+4"
+        ],
+        [
+          "Weak",
+          "Low-intensity artillery at Standoff or a few support weapons at Battlefield",
+          "+2"
+        ],
+        [
+          "Typical",
+          "Typical artillery at Standoff or well-supported suppressing fire at Battlefield",
+          "—"
+        ],
+        [
+          "Intense",
+          "Intense artillery fire or area swept by Rapid-Fire weapons",
+          "-2"
+        ],
+        [
+          "Highly Intense",
+          "Maximum artillery strike or area swept by VRF weapons",
+          "-4"
+        ]
+      ]
+    },
+    {
+      "name": "Defence Targets",
+      "source": "FC",
+      "page": 17,
+      "category": "Combat",
+      "columns": [
+        "Target",
+        "Difficulty"
+      ],
+      "rows": [
+        [
+          "Artillery Shell",
+          "Formidable (14+)"
+        ],
+        [
+          "Fast or Small Missile",
+          "Very Difficult (12+)"
+        ],
+        [
+          "Typical Missile",
+          "Difficult (10+)"
+        ],
+        [
+          "Personnel or Vehicles",
+          "As normal combat"
+        ]
+      ]
+    },
+    {
+      "name": "Final Penetration",
+      "source": "FC",
+      "page": 18,
+      "category": "Combat",
+      "columns": [
+        "Penetration",
+        "Effect",
+        "Traits and Damage Modification"
+      ],
+      "rows": [
+        [
+          "-4",
+          "Extremely Poor vs Armour",
+          "Lo-Pen 5"
+        ],
+        [
+          "-3",
+          "Highly Poor vs Armour",
+          "Lo-Pen 4"
+        ],
+        [
+          "-2",
+          "Very Poor vs Armour",
+          "Lo-Pen 3"
+        ],
+        [
+          "-1",
+          "Poor vs Armour",
+          "Lo-Pen 2"
+        ],
+        [
+          "0",
+          "Standard Performance",
+          "—"
+        ],
+        [
+          "+1",
+          "Semi-Armour-Piercing",
+          "AP 1 per full dice of damage"
+        ],
+        [
+          "+2",
+          "Armour-Piercing",
+          "AP 1 plus 1 per full dice of damage, -1 damage per 2 full dice of damage"
+        ],
+        [
+          "+3",
+          "High Armour-Piercing",
+          "AP 3 plus 3 per 2 full dice of damage, -2 damage per 3 full dice of damage"
+        ],
+        [
+          "+4",
+          "Extreme Armour-Piercing",
+          "AP 5 plus 2 per full dice of damage, -1 damage per dice of damage"
+        ]
+      ]
+    },
+    {
+      "name": "Signature Effects",
+      "source": "FC",
+      "page": 19,
+      "category": "Combat",
+      "columns": [
+        "Level of Signature",
+        "DM"
+      ],
+      "rows": [
+        [
+          "Minimal",
+          "-6"
+        ],
+        [
+          "Small",
+          "-4"
+        ],
+        [
+          "Low",
+          "-2"
+        ],
+        [
+          "Normal",
+          "0"
+        ],
+        [
+          "High",
+          "+2"
+        ],
+        [
+          "Very High",
+          "+4"
+        ],
+        [
+          "Extreme",
+          "+6"
+        ]
+      ]
+    },
+    {
+      "name": "Weapon Effects on Quickdraw",
+      "source": "FC",
+      "page": 21,
+      "category": "Combat",
+      "columns": [
+        "Weapon Type",
+        "Quickdraw"
+      ],
+      "rows": [
+        [
+          "Handgun",
+          "+8"
+        ],
+        [
+          "Submachinegun",
+          "+4"
+        ],
+        [
+          "Short Shotgun",
+          "+2"
+        ],
+        [
+          "Lightweight Assault Rifle",
+          "+0"
+        ],
+        [
+          "Battle Rifle",
+          "-2"
+        ],
+        [
+          "Light Machinegun",
+          "-4"
+        ],
+        [
+          "Anti-Materiel Rifle",
+          "-8"
+        ]
+      ]
+    },
+    {
+      "name": "Mishap Threshold",
+      "source": "FC",
+      "page": 22,
+      "category": "Combat",
+      "columns": [
+        "Weapon Type",
+        "Mishap Threshold"
+      ],
+      "rows": [
+        [
+          "Flamethrowers and hazardous-substance weapons",
+          "Tech Level/2"
+        ],
+        [
+          "Lasers and precision-aligned weapons",
+          "Tech Level"
+        ],
+        [
+          "Gauss, plasma, fusion and complex robust weapons",
+          "Tech Level +4"
+        ],
+        [
+          "Conventional firearms and mechanical devices",
+          "Tech Level +8"
+        ],
+        [
+          "Hand weapons and low-moving-part items",
+          "Tech Level +12"
+        ]
+      ]
+    },
+    {
+      "name": "Distraction Devices",
+      "source": "FC",
+      "page": 23,
+      "category": "Combat",
+      "columns": [
+        "Type",
+        "Example",
+        "Difficulty"
+      ],
+      "rows": [
+        [
+          "Small",
+          "Pistol or Rifle-Fired Distraction Round",
+          "Easy (4+)"
+        ],
+        [
+          "Minor",
+          "Shotgun-Fired Distraction Round",
+          "Routine (6+)"
+        ],
+        [
+          "Typical",
+          "Flashbang Grenade",
+          "Average (8+)"
+        ],
+        [
+          "Potent",
+          "Enhanced Distraction Grenade",
+          "Difficult (10+)"
+        ],
+        [
+          "Overwhelming",
+          "Extreme Noise, Flashing Lights",
+          "Very Difficult (12+)"
+        ]
+      ]
+    },
+    {
+      "name": "Gas Weapon Potency",
+      "source": "FC",
+      "page": 24,
+      "category": "Combat",
+      "columns": [
+        "Potency",
+        "Difficulty"
+      ],
+      "rows": [
+        [
+          "Feeble",
+          "Simple (2+)"
+        ],
+        [
+          "Weak",
+          "Easy (4+)"
+        ],
+        [
+          "Low",
+          "Routine (6+)"
+        ],
+        [
+          "Standard",
+          "Average (8+)"
+        ],
+        [
+          "High",
+          "Difficult (10+)"
+        ],
+        [
+          "Potent",
+          "Very Difficult (12+)"
+        ],
+        [
+          "Overwhelming",
+          "Formidable (14+)"
+        ]
+      ]
+    },
+    {
+      "name": "EMP Disruption",
+      "source": "FC",
+      "page": 26,
+      "category": "Combat",
+      "rollExpression": "2D",
+      "columns": [
+        "2D+DMs",
+        "Result"
+      ],
+      "rows": [
+        [
+          "2-4",
+          "System shuts down for 1D minutes and must reboot"
+        ],
+        [
+          "5-7",
+          "Severe disruption/whiteout imposes DM-6 on all tasks using the system for 1D minutes"
+        ],
+        [
+          "8-10",
+          "Disruption imposes DM-4 on all tasks using the system for 1D minutes"
+        ],
+        [
+          "11-13",
+          "Disruption imposes DM-2 on all tasks using the system for 1D minutes"
+        ],
+        [
+          "14+",
+          "No Effect"
+        ]
+      ]
+    },
+    {
+      "name": "Demolition of Objects",
+      "source": "FC",
+      "page": 26,
+      "category": "Combat",
+      "columns": [
+        "Object",
+        "Protection",
+        "Structure"
+      ],
+      "rows": [
+        [
+          "Small Kitchen Appliance",
+          "+0",
+          "4"
+        ],
+        [
+          "Personal Computer, Monitor or similar device",
+          "+0",
+          "6"
+        ],
+        [
+          "Wooden chair",
+          "+2",
+          "8"
+        ],
+        [
+          "Typical bar-room table",
+          "+2",
+          "12"
+        ],
+        [
+          "Wooden door (normal)",
+          "+1",
+          "6"
+        ],
+        [
+          "Wooden door (reinforced)",
+          "+2",
+          "8"
+        ],
+        [
+          "Wooden fence (2m section)",
+          "+1",
+          "8"
+        ],
+        [
+          "Internal Plastic Door",
+          "+2",
+          "5"
+        ],
+        [
+          "Brick Wall",
+          "+4",
+          "16"
+        ],
+        [
+          "Starship Internal Partition or Door",
+          "+6",
+          "20"
+        ],
+        [
+          "Concrete Wall",
+          "+8",
+          "24"
+        ],
+        [
+          "Reinforced Concrete Wall",
+          "+10",
+          "28"
+        ],
+        [
+          "Small Boulder",
+          "+10",
+          "40"
+        ],
+        [
+          "Large Boulder",
+          "+10",
+          "60"
+        ],
+        [
+          "Steel Hatch",
+          "+8",
+          "50"
+        ],
+        [
+          "Steel Blast Door",
+          "+12",
+          "150"
+        ]
+      ]
+    },
+    {
+      "name": "Receiver Characteristics",
+      "source": "FC",
+      "page": 31,
+      "category": "Weapon Design",
+      "columns": [
+        "Receiver Type",
+        "Base Cost",
+        "Base Weight",
+        "Base Ammunition Capacity",
+        "Base Quickdraw"
+      ],
+      "rows": [
+        [
+          "Handgun",
+          "Cr175",
+          "0.8kg",
+          "10",
+          "+4"
+        ],
+        [
+          "Assault Weapon",
+          "Cr300",
+          "2kg",
+          "20",
+          "+2"
+        ],
+        [
+          "Longarm",
+          "Cr400",
+          "2.5kg",
+          "30",
+          "+0"
+        ],
+        [
+          "Light Support Weapon",
+          "Cr1500",
+          "5kg",
+          "50",
+          "-4"
+        ],
+        [
+          "Heavy Weapon",
+          "Cr3000",
+          "10kg",
+          "50",
+          "-8"
+        ],
+        [
+          "Gauss Weapon",
+          "x2",
+          "x1.25",
+          "x3",
+          "—"
+        ]
+      ]
+    },
+    {
+      "name": "Increased Auto Rate",
+      "source": "FC",
+      "page": 34,
+      "category": "Weapon Design",
+      "columns": [
+        "Auto Increase",
+        "Cost",
+        "Weight"
+      ],
+      "rows": [
+        [
+          "+1",
+          "+10%",
+          "+5%"
+        ],
+        [
+          "+2",
+          "+25%",
+          "+10%"
+        ],
+        [
+          "+3",
+          "+50%",
+          "+20%"
+        ],
+        [
+          "+4",
+          "+100%",
+          "+40%"
+        ],
+        [
+          "+5",
+          "+200%",
+          "+60%"
+        ],
+        [
+          "+6",
+          "+300%",
+          "+80%"
+        ]
+      ]
+    },
+    {
+      "name": "Degrees of Low Quality",
+      "source": "FC",
+      "page": 34,
+      "category": "Weapon Design",
+      "columns": [
+        "Degree",
+        "Receiver Cost Reduction",
+        "Deficiency Points"
+      ],
+      "rows": [
+        [
+          "Low Quality",
+          "-10%",
+          "1"
+        ],
+        [
+          "Very Low Quality",
+          "-20%",
+          "2"
+        ],
+        [
+          "Extremely Low Quality",
+          "-40%",
+          "3"
+        ],
+        [
+          "Appalling Quality",
+          "-60%",
+          "5"
+        ],
+        [
+          "Piece of Junk",
+          "-80%",
+          "8"
+        ]
+      ]
+    },
+    {
+      "name": "Recoil Effects",
+      "source": "FC",
+      "page": 36,
+      "category": "Weapon Design",
+      "columns": [
+        "Ammunition",
+        "Handgun",
+        "Assault Weapon",
+        "Longarm"
+      ],
+      "rows": [
+        [
+          "Small Smoothbore",
+          "Bulky",
+          "—",
+          "—"
+        ],
+        [
+          "Light Smoothbore",
+          "Very Bulky",
+          "Bulky",
+          "—"
+        ],
+        [
+          "Standard Smoothbore",
+          "Not Possible",
+          "Very Bulky",
+          "Bulky"
+        ],
+        [
+          "Heavy Smoothbore",
+          "Not Possible",
+          "Not Possible",
+          "Very Bulky"
+        ]
+      ]
+    },
+    {
+      "name": "Conventional Firearms Ammunition",
+      "source": "FC",
+      "page": 39,
+      "category": "Weapon Design",
+      "columns": [
+        "Type",
+        "Base Damage",
+        "Cost per 100 rounds",
+        "Base Capacity Variation",
+        "Base Range",
+        "Traits",
+        "Signature",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Archaic Pistol",
+          "2D-3",
+          "Cr10",
+          "—",
+          "20m",
+          "Unreliable (2), Slow Loader (6)",
+          "Physical (very high)",
+          "Penetration -2"
+        ],
+        [
+          "Archaic Smoothbore*",
+          "3D-3",
+          "Cr25",
+          "—",
+          "40m/10m",
+          "Unreliable (2), Slow Loader (8)",
+          "Physical (very high)",
+          "Penetration -2"
+        ],
+        [
+          "Archaic Rifle",
+          "3D-3",
+          "Cr25",
+          "—",
+          "150m",
+          "Unreliable (2), Slow Loader (12)",
+          "Physical (very high)",
+          "Penetration -2"
+        ],
+        [
+          "Light Handgun",
+          "2D",
+          "Cr60",
+          "+20%",
+          "40m",
+          "—",
+          "Physical (low)",
+          "—"
+        ],
+        [
+          "Medium Handgun",
+          "3D-3",
+          "Cr75",
+          "—",
+          "50m",
+          "—",
+          "Physical (normal)",
+          "—"
+        ],
+        [
+          "Heavy Handgun",
+          "3D-1",
+          "Cr100",
+          "-20%",
+          "60m",
+          "—",
+          "Physical (normal)",
+          "—"
+        ],
+        [
+          "Small Smoothbore",
+          "3D-2",
+          "Cr100",
+          "+40%",
+          "60m/15m",
+          "Inaccurate (-2)",
+          "Physical (high)",
+          "Penetration -1"
+        ],
+        [
+          "Light Smoothbore*",
+          "4D-4",
+          "Cr125",
+          "+20%",
+          "80m/20m",
+          "Inaccurate (-2)",
+          "Physical (high)",
+          "Penetration -1"
+        ],
+        [
+          "Standard Smoothbore*",
+          "4D",
+          "Cr150",
+          "—",
+          "100m/25m",
+          "Inaccurate (-2)",
+          "Physical (high)",
+          "Penetration -1"
+        ],
+        [
+          "Heavy Smoothbore*",
+          "4D+4",
+          "Cr175",
+          "-20%",
+          "120m/30m",
+          "Inaccurate (-2)",
+          "Physical (high)",
+          "Penetration -1"
+        ],
+        [
+          "Light Rifle",
+          "2D",
+          "Cr40",
+          "+20%",
+          "150m",
+          "—",
+          "Physical (low)",
+          "—"
+        ],
+        [
+          "Intermediate Rifle",
+          "3D",
+          "Cr50",
+          "0",
+          "250m",
+          "—",
+          "Physical (normal)",
+          "—"
+        ],
+        [
+          "Battle Rifle",
+          "3D+3",
+          "Cr100",
+          "-20%",
+          "300m",
+          "—",
+          "Physical (normal)",
+          "—"
+        ],
+        [
+          "Heavy Rifle",
+          "4D",
+          "Cr250",
+          "-40%",
+          "400m",
+          "—",
+          "Physical (high)",
+          "—"
+        ],
+        [
+          "Anti-Materiel",
+          "5D",
+          "Cr1500",
+          "-60%",
+          "1000m",
+          "Bulky",
+          "Physical (extreme)",
+          "—"
+        ],
+        [
+          "Heavy Anti-Materiel",
+          "6D",
+          "Cr3000",
+          "-80%",
+          "1200m",
+          "Very Bulky",
+          "Physical (extreme)",
+          "—"
+        ],
+        [
+          "Low-Recoil Special-Purpose (Snub)",
+          "3D-3",
+          "Cr150",
+          "-20%",
+          "40m",
+          "Inaccurate (-2), Zero-G",
+          "Physical (normal)",
+          "Penetration -1"
+        ],
+        [
+          "Rocket",
+          "As type",
+          "x2",
+          "-40%",
+          "250m",
+          "Inaccurate (-1), Zero-G",
+          "Physical (normal)",
+          "—"
+        ],
+        [
+          "Standard Gauss",
+          "4D",
+          "Cr50",
+          "—",
+          "600m",
+          "—",
+          "Emissions (normal)",
+          "Penetration +2"
+        ],
+        [
+          "Small Gauss",
+          "3D",
+          "Cr50",
+          "—",
+          "100m",
+          "—",
+          "Emissions (low)",
+          "Penetration +2"
+        ],
+        [
+          "Enhanced Gauss",
+          "5D",
+          "Cr50",
+          "—",
+          "650m",
+          "—",
+          "Emissions (high)",
+          "Penetration +2"
+        ]
+      ]
+    },
+    {
+      "name": "Barrel Lengths",
+      "source": "FC",
+      "page": 43,
+      "category": "Weapon Design",
+      "columns": [
+        "Length",
+        "Cost",
+        "Weight",
+        "Range Modification",
+        "Other Effects"
+      ],
+      "rows": [
+        [
+          "Minimal",
+          "—",
+          "—",
+          "5m",
+          "Physical Signature +2 levels, Penetration -2. Reduce damage by 1 dice for high-velocity weapons."
+        ],
+        [
+          "Short",
+          "10%",
+          "10%",
+          "-90%",
+          "Physical Signature +1 level, Penetration -1. Reduce damage by 1 dice for high-velocity weapons."
+        ],
+        [
+          "Handgun",
+          "15%",
+          "20%",
+          "-80%",
+          "Penetration -1. Reduce damage by 1 dice for high-velocity weapons."
+        ],
+        [
+          "Assault",
+          "20%",
+          "30%",
+          "-50%",
+          "—"
+        ],
+        [
+          "Carbine",
+          "25%",
+          "40%",
+          "-10%",
+          "—"
+        ],
+        [
+          "Rifle",
+          "30%",
+          "50%",
+          "—",
+          "—"
+        ],
+        [
+          "Long",
+          "+50%",
+          "+75%",
+          "+10%",
+          "—"
+        ],
+        [
+          "Very Long",
+          "+100%",
+          "+100%",
+          "+25%",
+          "—"
+        ]
+      ]
+    },
+    {
+      "name": "Furniture",
+      "source": "FC",
+      "page": 44,
+      "category": "Weapon Design",
+      "columns": [
+        "Item",
+        "Cost",
+        "Weight"
+      ],
+      "rows": [
+        [
+          "No Stock",
+          "—",
+          "—"
+        ],
+        [
+          "Folding Stock",
+          "15%",
+          "5%"
+        ],
+        [
+          "Full Stock",
+          "10%",
+          "10%"
+        ],
+        [
+          "Modularisation",
+          "20%",
+          "10%"
+        ],
+        [
+          "Bipod",
+          "10%",
+          "20%"
+        ],
+        [
+          "Detachable Bipod",
+          "15%",
+          "20%"
+        ],
+        [
+          "Support Mount",
+          "25%",
+          "100%"
+        ]
+      ]
+    },
+    {
+      "name": "Sighting Devices",
+      "source": "FC",
+      "page": 46,
+      "category": "Weapon Design",
+      "columns": [
+        "Device",
+        "TL",
+        "Cost",
+        "Weight"
+      ],
+      "rows": [
+        [
+          "Scope",
+          "5",
+          "Cr50",
+          "0.2kg"
+        ],
+        [
+          "Long-Range Scope",
+          "6",
+          "Cr500",
+          "1kg"
+        ],
+        [
+          "Low-Light Scope",
+          "6",
+          "Cr150",
+          "0.4kg"
+        ],
+        [
+          "Thermal Scope",
+          "6",
+          "Cr250",
+          "0.5kg"
+        ],
+        [
+          "Combination Scope",
+          "7",
+          "Cr400",
+          "0.5kg"
+        ],
+        [
+          "Multispectral Scope",
+          "9",
+          "Cr600",
+          "0.5kg"
+        ],
+        [
+          "Laser Pointer",
+          "8",
+          "Cr200",
+          "0.1kg"
+        ],
+        [
+          "Integrated Sighting System",
+          "10",
+          "Cr500",
+          "0.4kg"
+        ],
+        [
+          "Holographic Sight",
+          "12",
+          "Cr500",
+          "0kg"
+        ]
+      ]
+    },
+    {
+      "name": "Pellet Spread",
+      "source": "FC",
+      "page": 51,
+      "category": "Weapon Design",
+      "columns": [
+        "Barrel Length",
+        "Spread Value"
+      ],
+      "rows": [
+        [
+          "Minimal",
+          "6"
+        ],
+        [
+          "Short",
+          "5"
+        ],
+        [
+          "Handgun",
+          "4"
+        ],
+        [
+          "Assault",
+          "3"
+        ],
+        [
+          "Carbine",
+          "2"
+        ],
+        [
+          "Rifle",
+          "2"
+        ],
+        [
+          "Long",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "Ammunition Types",
+      "source": "FC",
+      "page": 52,
+      "category": "Weapon Design",
+      "columns": [
+        "Type",
+        "Cost",
+        "Effect"
+      ],
+      "rows": [
+        [
+          "Armour-Piercing",
+          "x2",
+          "Penetration +1"
+        ],
+        [
+          "Armour-Piercing, Advanced",
+          "x4",
+          "Penetration +2"
+        ],
+        [
+          "Distraction",
+          "x4",
+          "Minor or Small Distraction"
+        ],
+        [
+          "Enhanced Wounding",
+          "x2",
+          "Penetration -2, Damage +2 per dice"
+        ],
+        [
+          "Explosive",
+          "x6",
+          "Penetration -1, Damage +1D, Damage +1D per 3 full dice of damage, Physical Signature +1 level"
+        ],
+        [
+          "Flechette",
+          "x1",
+          "Range reduced to 10m, Damage reduced to D3s, DM+4 to attack within 5m"
+        ],
+        [
+          "Gas",
+          "x6",
+          "Gas effects"
+        ],
+        [
+          "HEAP",
+          "x10",
+          "Penetration +2, Physical Signature +1 level"
+        ],
+        [
+          "Incendiary",
+          "x6",
+          "Incendiary"
+        ],
+        [
+          "Low-Penetration",
+          "x1",
+          "Reduced Damage, Penetration -1 to -4"
+        ],
+        [
+          "Pellet",
+          "x1",
+          "Spread 1-4, Penetration reduced by Spread"
+        ],
+        [
+          "Smart",
+          "x6",
+          "Guidance"
+        ]
+      ]
+    },
+    {
+      "name": "Grenade Weapons",
+      "source": "FC",
+      "page": 57,
+      "category": "Weapon Design",
+      "columns": [
+        "Type",
+        "TL",
+        "Mini",
+        "Hand"
+      ],
+      "rows": [
+        [
+          "Aerosol, Antilaser",
+          "9",
+          "Cr10, 0.3kg, Blast 6",
+          "Cr15, 0.5kg, Blast 9"
+        ],
+        [
+          "Aerosol, Corrosive",
+          "10",
+          "—",
+          "Cr100, 0.75kg, Blast 9, 3D, Corrosive"
+        ],
+        [
+          "Anti-Armour",
+          "6",
+          "—",
+          "Cr50, 0.1kg, 4D, AP 8, Blast 1"
+        ],
+        [
+          "Battlechem",
+          "8",
+          "Cr75, 0.3kg, Blast 4",
+          "Cr125, 0.5kg, Blast 9"
+        ],
+        [
+          "Baton",
+          "7",
+          "Cr5, 0.3kg, Stun 1D",
+          "Cr10, 0.5kg, Stun 2D"
+        ],
+        [
+          "Breacher",
+          "8",
+          "Cr25, 0.3kg, 2D, Blast 1, AP 4",
+          "Cr60, 0.5kg, 4D, AP 12, Blast 1"
+        ],
+        [
+          "Corrosive",
+          "10",
+          "—",
+          "Cr75, 0.5kg, 2D, Blast 4, Corrosive"
+        ],
+        [
+          "Cryogenic",
+          "14",
+          "—",
+          "Cr150, 0.6kg, 5D, Blast 5"
+        ],
+        [
+          "Distraction",
+          "7",
+          "Cr25, 0.3kg, Typical Distraction",
+          "Cr60, 0.6kg, Potent Distraction"
+        ],
+        [
+          "Electromagnetic Pulse (EMP)",
+          "9",
+          "—",
+          "Cr100, 0.5kg, Pulse Intensity 9"
+        ],
+        [
+          "Electromagnetic Pulse (EMP), Advanced",
+          "12",
+          "—",
+          "Cr150, 0.75kg, Pulse Intensity 12"
+        ],
+        [
+          "Fire Suppression",
+          "8",
+          "Cr10, 0.4kg, Blast 2",
+          "Cr15, 0.8kg, Blast 3"
+        ],
+        [
+          "Fragmentation",
+          "6",
+          "Cr20, 0.3kg, 3D, Blast 4, Lo-Pen 2",
+          "Cr30, 0.5kg, 5D, Blast 9, Lo-Pen 2"
+        ],
+        [
+          "Gas, Incapacitant",
+          "7",
+          "—",
+          "Cr50, 0.5kg, Blast 3"
+        ],
+        [
+          "Gas, Toxin",
+          "9",
+          "—",
+          "Cr250, 0.5kg, Blast 3"
+        ],
+        [
+          "Incendiary, Antipersonnel",
+          "8",
+          "—",
+          "Cr75, 0.5kg, 2D, Blast 15, Incendiary 1, Burn 2"
+        ],
+        [
+          "Incendiary, Demolition",
+          "6",
+          "Cr50, 0.6kg, 2D, Blast 1, Incendiary 4, Burn 6",
+          "Cr80, 1.2kg, 3D, Blast 2, Incendiary 6, Burn 6"
+        ],
+        [
+          "Microgrenade",
+          "8",
+          "—",
+          "Cr150, 0.75kg, 2D, Blast 3, Lo-Pen 3"
+        ],
+        [
+          "Multiple Projectile",
+          "6",
+          "Cr10, 0.4kg, 5D, Lo-Pen 3, Spread 2",
+          "Cr15, 0.9kg, 6D, Lo-Pen 3, Spread 4"
+        ],
+        [
+          "Plasma",
+          "12",
+          "—",
+          "Cr200, 0.8kg, 8D, Blast 6, Lo-Pen 2, Incendiary 4"
+        ],
+        [
+          "Plasma, Anti-Armour",
+          "12",
+          "—",
+          "Cr250, 0.9kg, 8D, Blast 3, AP 6, Incendiary 4"
+        ],
+        [
+          "Smoke",
+          "6",
+          "—",
+          "Cr15, 0.5kg, Blast 9"
+        ],
+        [
+          "Stun",
+          "7",
+          "—",
+          "Cr30, 0.5kg, 3D, Blast 9, Stun"
+        ]
+      ]
+    },
+    {
+      "name": "Tube Launcher Receivers",
+      "source": "FC",
+      "page": 58,
+      "category": "Weapon Design",
+      "columns": [
+        "Receiver",
+        "Cost",
+        "Weight",
+        "Base Range",
+        "Base Ammunition Capacity",
+        "Traits"
+      ],
+      "rows": [
+        [
+          "Single shot, Light",
+          "Cr200",
+          "1.5kg",
+          "200m",
+          "1",
+          "Bulky"
+        ],
+        [
+          "Single shot, Standard",
+          "Cr300",
+          "2kg",
+          "300m",
+          "1",
+          "Bulky"
+        ],
+        [
+          "Semi-Automatic, Light",
+          "Cr400",
+          "2.5kg",
+          "200m",
+          "3",
+          "Bulky"
+        ],
+        [
+          "Semi-Automatic, Standard",
+          "Cr500",
+          "3.5kg",
+          "300m",
+          "3",
+          "Very Bulky"
+        ],
+        [
+          "Support, Light",
+          "Cr2000",
+          "10kg",
+          "200m",
+          "Varies",
+          "—"
+        ],
+        [
+          "Support, Standard",
+          "Cr2000",
+          "15kg",
+          "300m",
+          "Varies",
+          "—"
+        ]
+      ]
+    },
+    {
+      "name": "Reusable Launchers",
+      "source": "FC",
+      "page": 59,
+      "category": "Weapon Design",
+      "columns": [
+        "Launcher",
+        "Cost",
+        "Weight",
+        "Base Range",
+        "Base Ammunition Capacity",
+        "Traits"
+      ],
+      "rows": [
+        [
+          "Single shot, Light",
+          "Cr500",
+          "10kg",
+          "1,000m",
+          "1",
+          "Bulky"
+        ],
+        [
+          "Single shot, Heavy",
+          "Cr1000",
+          "15kg",
+          "1,200m",
+          "1",
+          "Bulky"
+        ],
+        [
+          "Magazine-Fed, Light",
+          "Cr750",
+          "12kg",
+          "1,000m",
+          "3",
+          "Bulky"
+        ],
+        [
+          "Magazine-Fed, Heavy",
+          "Cr500",
+          "20kg",
+          "1,200m",
+          "3",
+          "Very Bulky"
+        ],
+        [
+          "Field Launcher, Light, 2-Tube",
+          "Cr25000",
+          "25kg",
+          "3,000m",
+          "2",
+          "—"
+        ],
+        [
+          "Field Launcher, Light, 4-Tube",
+          "Cr40000",
+          "35kg",
+          "3,000m",
+          "4",
+          "—"
+        ],
+        [
+          "Field Launcher, Heavy 2-Tube",
+          "Cr50000",
+          "40kg",
+          "10,000m",
+          "2",
+          "—"
+        ],
+        [
+          "Field Launcher, Heavy 4-Tube",
+          "Cr70000",
+          "50kg",
+          "10,000m",
+          "4",
+          "—"
+        ]
+      ]
+    },
+    {
+      "name": "Projector Types",
+      "source": "FC",
+      "page": 61,
+      "category": "Weapon Design",
+      "columns": [
+        "Type",
+        "Weight",
+        "Maximum Weight",
+        "Cost",
+        "Blast"
+      ],
+      "rows": [
+        [
+          "Large",
+          "30% of payload",
+          "20kg",
+          "Cr50 per kg of total weight",
+          "3"
+        ],
+        [
+          "Compact",
+          "20% of payload",
+          "10kg",
+          "Cr100 per kg of total weight",
+          "2"
+        ],
+        [
+          "Hand",
+          "10% of payload",
+          "2kg",
+          "Cr25 per kg",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "Propellant",
+      "source": "FC",
+      "page": 61,
+      "category": "Weapon Design",
+      "columns": [
+        "Type",
+        "TL",
+        "Attacks Per Kg",
+        "Cost per kg",
+        "Effective Range"
+      ],
+      "rows": [
+        [
+          "Compressed Gas",
+          "4",
+          "4",
+          "Cr100",
+          "20m"
+        ],
+        [
+          "Supercompressed Gas",
+          "7",
+          "6",
+          "Cr250",
+          "25m"
+        ],
+        [
+          "Generated Gas",
+          "9",
+          "10",
+          "Cr500 per kg (machinery), Cr200 per kg (propellant)",
+          "30m"
+        ]
+      ]
+    },
+    {
+      "name": "Fuel",
+      "source": "FC",
+      "page": 62,
+      "category": "Weapon Design",
+      "columns": [
+        "Type",
+        "TL",
+        "Damage",
+        "Cost",
+        "Traits"
+      ],
+      "rows": [
+        [
+          "Liquid",
+          "4",
+          "4D",
+          "Cr75 per kg",
+          "Burn 1, Incendiary 1"
+        ],
+        [
+          "Jellied",
+          "5",
+          "4D",
+          "Cr75 per kg",
+          "Burn D3+1, Incendiary 1"
+        ],
+        [
+          "Irritant",
+          "6",
+          "Incapacitant",
+          "Cr25 per kg or Cr60 per kg",
+          "—"
+        ],
+        [
+          "Suppressant",
+          "6",
+          "2D",
+          "Cr25 per kg",
+          "—"
+        ],
+        [
+          "Battlechem",
+          "8",
+          "Battlechem",
+          "Cr300 per kg",
+          "—"
+        ],
+        [
+          "Advanced",
+          "9",
+          "5D",
+          "Cr150 per kg",
+          "Burn D3+1, Incendiary D3+1"
+        ],
+        [
+          "Cryogenic",
+          "10",
+          "4D",
+          "Cr100 per kg",
+          "—"
+        ]
+      ]
+    },
+    {
+      "name": "Powerpack Ratings",
+      "source": "FC",
+      "page": 63,
+      "category": "Weapon Design",
+      "columns": [
+        "TL",
+        "Power per Kilogram",
+        "Cartridge Maximum Output"
+      ],
+      "rows": [
+        [
+          "8",
+          "100",
+          "—"
+        ],
+        [
+          "9",
+          "300",
+          "Weak"
+        ],
+        [
+          "10",
+          "500",
+          "Light"
+        ],
+        [
+          "11",
+          "700",
+          "Standard"
+        ],
+        [
+          "12",
+          "1,000",
+          "Heavy"
+        ]
+      ]
+    },
+    {
+      "name": "Powerpack Costs",
+      "source": "FC",
+      "page": 63,
+      "category": "Weapon Design",
+      "columns": [
+        "Type",
+        "Cost Per kg"
+      ],
+      "rows": [
+        [
+          "Weak",
+          "Cr500"
+        ],
+        [
+          "Light",
+          "Cr1000"
+        ],
+        [
+          "Standard",
+          "Cr1500"
+        ],
+        [
+          "Heavy",
+          "Cr2500"
+        ]
+      ]
+    },
+    {
+      "name": "Energy Weapon Cartridges",
+      "source": "FC",
+      "page": 64,
+      "category": "Weapon Design",
+      "columns": [
+        "Type",
+        "Cost",
+        "Weight"
+      ],
+      "rows": [
+        [
+          "Weak",
+          "Cr5",
+          "0.01kg"
+        ],
+        [
+          "Light",
+          "Cr8",
+          "0.01kg"
+        ],
+        [
+          "Standard",
+          "Cr10",
+          "0.02kg"
+        ],
+        [
+          "Heavy",
+          "Cr15",
+          "0.025kg"
+        ]
+      ]
+    },
+    {
+      "name": "Energy Weapon Receivers",
+      "source": "FC",
+      "page": 64,
+      "category": "Weapon Design",
+      "columns": [
+        "Type",
+        "Base Cost",
+        "Base Weight",
+        "Base Range",
+        "Maximum Power"
+      ],
+      "rows": [
+        [
+          "Minimal",
+          "Cr400",
+          "0.5kg",
+          "50m",
+          "Weak"
+        ],
+        [
+          "Small",
+          "Cr800",
+          "1.5kg",
+          "100m",
+          "Light"
+        ],
+        [
+          "Medium",
+          "Cr2500",
+          "3kg",
+          "200m",
+          "Standard"
+        ],
+        [
+          "Large",
+          "Cr5000",
+          "8kg",
+          "500m",
+          "Heavy"
+        ]
+      ]
+    },
+    {
+      "name": "Portable Computer Size Progression",
+      "source": "CSC",
+      "page": 67,
+      "category": "Equipment",
+      "columns": [
+        "Tech Level",
+        "Kg",
+        "Size",
+        "Cost"
+      ],
+      "rows": [
+        [
+          "+1",
+          "0.25",
+          "Tablet",
+          "x0.5"
+        ],
+        [
+          "+2",
+          "—",
+          "Mobile Comm",
+          "x0.25"
+        ],
+        [
+          "+3",
+          "—",
+          "Computer Chip",
+          "x0.125"
+        ],
+        [
+          "+4",
+          "—",
+          "Microscopic Chip",
+          "x0.0625"
+        ]
+      ]
+    },
+    {
+      "name": "Expert Skill Packages",
+      "source": "CSC",
+      "page": 70,
+      "category": "Equipment",
+      "columns": [
+        "Expert Package",
+        "TL",
+        "Cost"
+      ],
+      "rows": [
+        [
+          "Admin",
+          "8",
+          "Cr100"
+        ],
+        [
+          "Advocate",
+          "10",
+          "Cr500"
+        ],
+        [
+          "Animals (veterinary)",
+          "9",
+          "Cr200"
+        ],
+        [
+          "Astrogation",
+          "12",
+          "Cr500"
+        ],
+        [
+          "Broker",
+          "10",
+          "Cr200"
+        ],
+        [
+          "Electronics ( )*",
+          "8",
+          "Cr100"
+        ],
+        [
+          "Engineer ( )*",
+          "9",
+          "Cr200"
+        ],
+        [
+          "Explosives",
+          "8",
+          "Cr100"
+        ],
+        [
+          "Gambler",
+          "10",
+          "Cr500"
+        ],
+        [
+          "Language ( )*",
+          "9",
+          "Cr200"
+        ],
+        [
+          "Mechanic",
+          "8",
+          "Cr100"
+        ],
+        [
+          "Medic",
+          "9",
+          "Cr200"
+        ],
+        [
+          "Navigation",
+          "8",
+          "Cr100"
+        ],
+        [
+          "Profession ( )*",
+          "9",
+          "Cr200"
+        ],
+        [
+          "Science ( )*",
+          "9",
+          "Cr200"
+        ],
+        [
+          "Steward",
+          "8",
+          "Cr100"
+        ],
+        [
+          "Survival",
+          "10",
+          "Cr200"
+        ],
+        [
+          "Tactics ( )*",
+          "8",
+          "Cr100"
+        ]
+      ],
+      "entries": [
+        "*Each speciality requires a separate package. Profession packages are only available for those skills utilising purely INT or EDU. Obscure profession or language packages may be more expensive or unavailable."
+      ]
+    },
+    {
+      "name": "Situational Modifiers",
+      "source": "FC",
+      "page": 20,
+      "category": "Concepts and Special Circumstances",
+      "columns": [
+        "Circumstance",
+        "DM"
+      ],
+      "rows": [
+        [
+          "Physical Signature DM for weapon",
+          "As applicable"
+        ],
+        [
+          "Emissions Signature DM for weapon",
+          "As applicable"
+        ],
+        [
+          "Shooter is in the observer’s general arc of vision",
+          "+2"
+        ],
+        [
+          "Noisy Conditions (vehicle on rough ground)",
+          "-2"
+        ],
+        [
+          "Extremely Noisy Conditions (friendly gunfire nearby or artillery in the vicinity)",
+          "-4"
+        ],
+        [
+          "Cluttered Terrain (forest, jumbled boulders)",
+          "-2"
+        ],
+        [
+          "Bad location Conditions (sound echoing from buildings or cliffs)",
+          "-4"
+        ]
+      ]
+    }
+  ]
+}
